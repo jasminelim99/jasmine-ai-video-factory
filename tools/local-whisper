@@ -53,6 +53,8 @@ def cut_network():
         os.environ[k] = dead
     os.environ.pop("NO_PROXY", None)
     os.environ.pop("no_proxy", None)
+    import urllib.request  # rebuild urllib's cached opener so it picks up the dead proxy
+    urllib.request.install_opener(urllib.request.build_opener())
 
 
 def model_file(name):
@@ -140,7 +142,9 @@ def main():
         wav = Path(tmp) / "audio.wav"
         extract_audio(src, wav)
         try:
-            model = whisper.load_model(a.model)
+            model = whisper.load_model(a.model)   # with --allow-download, the only network use
+            if a.allow_download:
+                cut_network()                      # transcription itself always runs offline
             if lang == "auto":
                 audio = whisper.pad_or_trim(whisper.load_audio(str(wav)))
                 mel = whisper.log_mel_spectrogram(audio, n_mels=model.dims.n_mels).to(model.device)
