@@ -12,6 +12,9 @@ All audio and video transcription in this project runs locally with **`tools/loc
 - Do not use other transcription engines (`whisper` CLI directly, `npx hyperframes transcribe`)
   for project work; use `tools/local-whisper` so models, defaults and outputs stay consistent.
   For HyperFrames captions, build caption words from the `words` in local-whisper's JSON.
+- **Remotion captions:** never run `remotion whisper transcribe` or add `@remotion/whisper-webgpu`.
+  Transcribe with `tools/local-whisper`, then import its `<name>.srt` into Remotion
+  (see the remotion-captions skill's "import SRT captions" guide) or map its JSON `words`.
 - Do not download a missing Whisper model without asking the user first.
 
 ### Usage
