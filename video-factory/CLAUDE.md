@@ -35,6 +35,18 @@ local machine. Markdown, logos, screenshots and project files are committed.
 
 Nothing in this workflow requires a video to exist before folders or plans are created.
 
+### Before editing: ask first
+
+When Jasmine provides a talking-head video, ask these two questions before doing anything else:
+
+1. **Language:** Chinese, English or mixed? (If she is not sure, auto-detect.)
+2. **Target length** of the final video, e.g. 30-60 s for Reels/Shorts? (If she does not say,
+   suggest a length based on the strongest highlights, and confirm it.)
+
+Record both answers at the top of the project's `plan.md`.
+
+### Steps
+
 1. **Intake.** Jasmine places the original video in `sources/`.
    Name: `YYYY-MM-DD_short-topic.ext` (lowercase, hyphens, no spaces).
 2. **Create the project.** Make `edit/YYYY-MM-DD_short-topic/` with:
@@ -42,19 +54,35 @@ Nothing in this workflow requires a video to exist before folders or plans are c
    edit/YYYY-MM-DD_short-topic/
    ├── plan.md          edit plan: goal, platform, hook, structure, references used
    ├── transcript/      Local Whisper output (txt, json, srt)
-   ├── working/         intermediate files, project files, captions
+   ├── working/         intermediate files, project files
+   │   └── captions/    caption files built from Local Whisper word timings
    └── output/          final renders
    ```
    Do not copy the source video into the project; refer to it by its path in `sources/`.
 3. **Transcribe** with Local Whisper only:
    `tools/local-whisper video-factory/sources/<file> --out-dir video-factory/edit/<project>/transcript`
-   If it fails, report the error and stop.
-4. **Plan.** Write `plan.md` from `brand-sheet.md` and any relevant reports in
-   `reference-analysis/`. List any `TBD` or unapproved choices and get Jasmine's go-ahead.
-5. **Edit** in `working/`. Captions come from Local Whisper's `words` / `.srt`.
-6. **Render** to `output/`. Name: `YYYY-MM-DD_short-topic_<platform>_v<N>.mp4`.
-   Never overwrite an earlier version; increase `v<N>`.
-7. **Review.** Report what was made, where, and any deviations from `brand-sheet.md`.
+   Add `--language zh|en` from Jasmine's answer (omit it to auto-detect). The default
+   `--model auto` uses Turbo only if it is already downloaded, otherwise Base. Do not
+   download Turbo (or any model) without Jasmine's approval. If it fails, report the
+   error and stop.
+4. **Plan** in `plan.md`, using `brand-sheet.md` and any relevant reports in
+   `reference-analysis/`:
+   - **Hooks and highlights:** the 3-5 strongest opening lines and key moments, with
+     timecodes from the transcript.
+   - **Rough cut list:** every cut as `in -> out` with a reason (long pause, repeated take,
+     false start, filler). Use the JSON word timings for exact times.
+   - **Captions:** style taken from `brand-sheet.md`.
+   - **9:16 output plan:** crop and framing, caption position, resolution (1080x1920 unless
+     `brand-sheet.md` says otherwise).
+   - **Open questions:** any `TBD` or unapproved choices.
+5. **Approval.** Show Jasmine the plan and wait for her approval before editing and rendering.
+6. **Edit** in `working/`. Build captions from Local Whisper's JSON `words` (or the `.srt`)
+   into `working/captions/`.
+7. **Render** to `output/` with the tools already installed (FFmpeg, HyperFrames or Remotion).
+   Do not install new dependencies for a single video.
+   Name: `YYYY-MM-DD_short-topic_<platform>_v<N>.mp4`. Never overwrite an earlier version;
+   increase `v<N>`.
+8. **Review.** Report what was made, where, and any deviations from `brand-sheet.md`.
 
 ## Reference video analysis
 
@@ -86,7 +114,7 @@ One or two sentences on what the video is and why it works.
 
 ## 2. Hook (0-3 s)
 - Visual: 
-- Spoken line: 
+- Spoken line (exact words): 
 - On-screen text: 
 - Why it stops the scroll: 
 
@@ -97,7 +125,7 @@ One or two sentences on what the video is and why it works.
 
 ## 4. Pacing and editing
 - Average shot length / cut frequency: 
-- Jump cuts, zooms, punch-ins: 
+- Pauses removed? Jump cuts, zooms, punch-ins: 
 - Transitions: 
 
 ## 5. Captions and on-screen text

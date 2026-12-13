@@ -13,19 +13,23 @@ Last approved: TBD
 - Languages (spoken / on-screen text): TBD
 - Audience: TBD
 - Tone and personality on screen: TBD
+- Words or phrases you often use: TBD
+- Words or phrases to avoid: TBD
 
 ## 2. Format
 - Aspect ratio and resolution: TBD
-- Typical length: TBD
+- Typical length per platform: TBD
+- Framing preference for 9:16 (e.g. face centred, top third): TBD
 - Frame rate: TBD
 - Safe areas / UI zones to keep clear: TBD
 
 ## 3. Captions and on-screen text
-- Caption style (word-by-word, phrase, full sentence): TBD
+- Caption style (word-by-word, phrase, full sentence, none): TBD
+- Caption language (Chinese, English, both): TBD
 - Fonts (headline / caption / Chinese font): TBD
 - Size, weight, outline, shadow: TBD
 - Position on screen: TBD
-- Highlight / keyword emphasis rules: TBD
+- Highlight / keyword emphasis rules (incl. highlight colour): TBD
 - Emoji use: TBD
 
 ## 4. Colors
@@ -38,7 +42,8 @@ Last approved: TBD
 - Title / hook text treatment: TBD
 
 ## 6. Pacing and cuts
-- Cut rhythm (jump cuts, silence removal, pauses kept): TBD
+- Cut rhythm (jump cuts, how tightly pauses are cut): TBD
+- Keep or remove filler words (e.g. 嗯, 呃, um): TBD
 - Zoom-ins / punch-ins: TBD
 - Transitions: TBD
 
@@ -59,6 +64,11 @@ Last approved: TBD
 - Call to action wording: TBD
 
 ## 10. Things to avoid
+- TBD
+
+## 11. Reference videos to follow
+Files in `assets/references/` (with reports in `reference-analysis/`) whose style to follow,
+and what to take from each:
 - TBD
 
 ## Change log
