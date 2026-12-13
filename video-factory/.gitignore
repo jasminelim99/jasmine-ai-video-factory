@@ -1,0 +1,28 @@
+# Keep large media out of Git. Folders stay in the repo through their .gitkeep files;
+# text files (transcripts, edit plans, captions, notes) are still committed.
+
+# Video
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.mts
+*.MTS
+
+# Audio
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.flac
+
+# Render scratch and caches
+*.tmp
+*.part
+.DS_Store
