@@ -17,15 +17,21 @@ All audio and video transcription in this project runs locally with **`tools/loc
 ### Usage
 
 ```bash
-tools/local-whisper INPUT                     # Turbo model, auto-detect Chinese/English
+tools/local-whisper INPUT                     # auto model, auto-detect Chinese/English
 tools/local-whisper INPUT --language zh       # force Simplified Chinese
 tools/local-whisper INPUT --language en
-tools/local-whisper INPUT --model base        # backup model (faster, less accurate)
+tools/local-whisper INPUT --model turbo       # best accuracy (must be downloaded)
+tools/local-whisper INPUT --model base        # faster, less accurate
 tools/local-whisper INPUT --out-dir DIR --formats txt,json,srt
 ```
 
-- **Models:** `turbo` (default, best accuracy) and `base` (backup). Both live in `~/.cache/whisper/`.
-  If the chosen model is not downloaded, the tool stops and says so; it only downloads with
+In cloud sessions the setup script links the global `local-whisper` command (and the
+local-whisper skill's script path) to this same file, so both commands behave identically.
+
+- **Models:** `--model auto` (default) uses `turbo` if it is already downloaded, otherwise `base`.
+  The setup script pre-loads only `base`, so fresh sessions use Base; Turbo (about 1.5 GB) is
+  optional and is not downloaded automatically. Models live in `~/.cache/whisper/`.
+  If a chosen model is not downloaded, the tool stops and says so; it only downloads with
   `--allow-download`, which needs the user's approval.
 - **Inputs:** OGG, MP3, M4A, WAV and other audio, plus MP4/MOV and other video. FFmpeg extracts
   the audio (16 kHz mono) before transcription.
