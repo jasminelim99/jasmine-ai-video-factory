@@ -40,5 +40,11 @@ local-whisper skill's script path) to this same file, so both commands behave id
   the audio (16 kHz mono) before transcription.
 - **Outputs** (default `./transcripts/<input name>/`): `<name>.txt`, `<name>.timestamped.txt`,
   `<name>.json` (text, phrases, segments, word timings), `<name>.srt`.
-- The tool cuts off its own network access while transcribing, so audio cannot leave the machine.
+- **Network isolation, in this order:** (1) check that the chosen model file exists;
+  (2) only if it is missing *and* `--allow-download` was given, download it from Whisper's model
+  server (`openaipublic.azureedge.net`) and verify its SHA-256 — if the download or check fails,
+  the tool deletes the partial file, reports the error and stops; (3) cut off the process's network
+  (proxy variables pointed at a dead port, and every non-local socket connection and DNS lookup
+  refused); (4) extract audio, load the model and transcribe fully offline. Transcription never
+  has network access, with or without `--allow-download`, so audio cannot leave the machine.
 - Chinese output is steered to Simplified characters; still check names and slang by ear.

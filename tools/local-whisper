@@ -14,6 +14,11 @@ downloaded on this machine, otherwise Base. Fresh sessions only have Base, so
 they use Base; Turbo is optional and is used once it has been downloaded
 (with the user's approval). Choosing a model is local; nothing goes online.
 
+Network: a missing model is never downloaded unless --allow-download is given.
+With it, the model is downloaded and its SHA-256 verified FIRST; if that fails,
+the tool stops. Then network access is cut for this process, and audio
+extraction, model loading and transcription always run fully offline.
+
 INPUT can be audio (ogg, mp3, m4a, wav, ...) or video (mp4, mov, ...).
 FFmpeg extracts/converts the audio to 16 kHz mono WAV first.
 
@@ -46,8 +51,18 @@ def fail(msg, code=1):
     sys.exit(code)
 
 
+class NetworkBlocked(OSError):
+    pass
+
+
 def cut_network():
-    """Point every proxy variable at a dead port so nothing in this process can reach the internet."""
+    """Cut this process off from the network before any transcription work starts.
+
+    1. Every proxy variable points at a dead port (also inherited by the ffmpeg subprocess).
+    2. Python's socket layer refuses every non-local (non AF_UNIX) connection and DNS lookup,
+       so nothing in this process can reach the internet even without a proxy.
+    """
+    import socket
     dead = "http://127.0.0.1:9"
     for k in ("HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "https_proxy", "http_proxy", "all_proxy"):
         os.environ[k] = dead
@@ -55,6 +70,45 @@ def cut_network():
     os.environ.pop("no_proxy", None)
     import urllib.request  # rebuild urllib's cached opener so it picks up the dead proxy
     urllib.request.install_opener(urllib.request.build_opener())
+
+    def refuse(*_a, **_k):
+        raise NetworkBlocked("network access is disabled during local transcription")
+
+    orig_connect, orig_connect_ex = socket.socket.connect, socket.socket.connect_ex
+
+    def connect(self, address):
+        if self.family == getattr(socket, "AF_UNIX", None):
+            return orig_connect(self, address)
+        refuse()
+
+    def connect_ex(self, address):
+        if self.family == getattr(socket, "AF_UNIX", None):
+            return orig_connect_ex(self, address)
+        refuse()
+
+    socket.socket.connect = connect
+    socket.socket.connect_ex = connect_ex
+    socket.create_connection = refuse
+    socket.getaddrinfo = refuse
+    socket.gethostbyname = refuse
+
+
+def download_model(name, mfile):
+    """Download a missing model (only with --allow-download) and verify it, BEFORE going offline."""
+    import whisper
+    url = whisper._MODELS[name]
+    print(f"local-whisper: downloading the '{name}' model from {url.split('/')[2]} "
+          f"(one-time, approved with --allow-download) ...", file=sys.stderr)
+    try:
+        # whisper._download writes to CACHE and checks the file's SHA-256 against the one in the URL.
+        whisper._download(url, str(CACHE), in_memory=False)
+    except Exception as e:
+        if mfile.exists():  # never leave a partial or corrupt model behind
+            mfile.unlink()
+        fail(f"downloading the '{name}' model failed: {e}")
+    if not mfile.exists() or mfile.stat().st_size == 0:
+        fail(f"the '{name}' model download did not produce {mfile}.")
+    print(f"local-whisper: '{name}' model downloaded and checksum verified ({mfile}).", file=sys.stderr)
 
 
 def model_file(name):
@@ -125,12 +179,16 @@ def main():
     if a.model == "auto":
         a.model = PREFERRED_MODEL if model_file(PREFERRED_MODEL).exists() else BACKUP_MODEL
     mfile = model_file(a.model)
-    if not mfile.exists() and not a.allow_download:
-        hint = f" The backup model is available: --model {BACKUP_MODEL}." if model_file(BACKUP_MODEL).exists() and a.model != BACKUP_MODEL else ""
-        fail(f"the '{a.model}' model is not downloaded on this machine ({mfile}).{hint} "
-             f"Ask the user before downloading it (then rerun with --allow-download).")
-    if not a.allow_download:
-        cut_network()
+    # Step 1: make sure the model file is on this machine (the ONLY step that may use the network).
+    if not mfile.exists():
+        if not a.allow_download:
+            hint = f" The backup model is available: --model {BACKUP_MODEL}." if model_file(BACKUP_MODEL).exists() and a.model != BACKUP_MODEL else ""
+            fail(f"the '{a.model}' model is not downloaded on this machine ({mfile}).{hint} "
+                 f"Ask the user before downloading it (then rerun with --allow-download).")
+        download_model(a.model, mfile)
+    # Step 2: go offline. Everything after this point (ffmpeg, model load, transcription) runs without network,
+    # whether or not a download just happened.
+    cut_network()
 
     import whisper
 
@@ -142,9 +200,7 @@ def main():
         wav = Path(tmp) / "audio.wav"
         extract_audio(src, wav)
         try:
-            model = whisper.load_model(a.model)   # with --allow-download, the only network use
-            if a.allow_download:
-                cut_network()                      # transcription itself always runs offline
+            model = whisper.load_model(a.model)   # offline: the network was cut before this point
             if lang == "auto":
                 audio = whisper.pad_or_trim(whisper.load_audio(str(wav)))
                 mel = whisper.log_mel_spectrogram(audio, n_mels=model.dims.n_mels).to(model.device)
