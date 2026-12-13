@@ -1,0 +1,35 @@
+# Jasmine AI Video Factory
+
+## Transcription policy: Local Whisper ONLY
+
+All audio and video transcription in this project runs locally with **`tools/local-whisper`**.
+
+- **Never** use the `openai-whisper-api` skill, `api.openai.com`, or any other online or paid
+  transcription service (Groq, Deepgram, AssemblyAI, Google Speech, ElevenLabs, etc.).
+  The skill is denied in `.claude/settings.json` and a PreToolUse hook blocks these calls.
+- **No fallback.** If Local Whisper fails, report the error to the user and stop. Never switch
+  to an online service, and never use a paid service silently.
+- Do not use other transcription engines (`whisper` CLI directly, `npx hyperframes transcribe`)
+  for project work; use `tools/local-whisper` so models, defaults and outputs stay consistent.
+  For HyperFrames captions, build caption words from the `words` in local-whisper's JSON.
+- Do not download a missing Whisper model without asking the user first.
+
+### Usage
+
+```bash
+tools/local-whisper INPUT                     # Turbo model, auto-detect Chinese/English
+tools/local-whisper INPUT --language zh       # force Simplified Chinese
+tools/local-whisper INPUT --language en
+tools/local-whisper INPUT --model base        # backup model (faster, less accurate)
+tools/local-whisper INPUT --out-dir DIR --formats txt,json,srt
+```
+
+- **Models:** `turbo` (default, best accuracy) and `base` (backup). Both live in `~/.cache/whisper/`.
+  If the chosen model is not downloaded, the tool stops and says so; it only downloads with
+  `--allow-download`, which needs the user's approval.
+- **Inputs:** OGG, MP3, M4A, WAV and other audio, plus MP4/MOV and other video. FFmpeg extracts
+  the audio (16 kHz mono) before transcription.
+- **Outputs** (default `./transcripts/<input name>/`): `<name>.txt`, `<name>.timestamped.txt`,
+  `<name>.json` (text, phrases, segments, word timings), `<name>.srt`.
+- The tool cuts off its own network access while transcribing, so audio cannot leave the machine.
+- Chinese output is steered to Simplified characters; still check names and slang by ear.

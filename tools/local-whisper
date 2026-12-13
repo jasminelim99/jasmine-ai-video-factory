@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""local-whisper: the AI Video Factory's ONLY transcription engine.
+
+Runs OpenAI's open-source Whisper model on this machine. It never calls an
+online or paid transcription service and has no fallback to one: if local
+transcription fails, it prints the error and exits non-zero.
+
+Usage:
+  local-whisper INPUT [--model turbo|base] [--language auto|zh|en]
+                [--out-dir DIR] [--formats txt,json,srt] [--allow-download]
+
+INPUT can be audio (ogg, mp3, m4a, wav, ...) or video (mp4, mov, ...).
+FFmpeg extracts/converts the audio to 16 kHz mono WAV first.
+
+Outputs (in --out-dir, default ./transcripts/<input name>/):
+  <name>.txt              plain transcript
+  <name>.timestamped.txt  one timed phrase per line
+  <name>.json             text, language, model, phrases, segments, words
+  <name>.srt              subtitles, one phrase per cue
+"""
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import warnings
+from pathlib import Path
+
+DEFAULT_MODEL = "turbo"          # primary
+BACKUP_MODEL = "base"            # backup, chosen explicitly with --model base
+CACHE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "whisper"
+ZH_PROMPT = "以下是普通话的句子，使用简体中文。"
+PUNCT = set(",，。.!！?？;；:：、…")
+
+
+def fail(msg, code=1):
+    print(f"local-whisper: ERROR: {msg}", file=sys.stderr)
+    print("local-whisper: stopped. No online transcription service was used.", file=sys.stderr)
+    sys.exit(code)
+
+
+def cut_network():
+    """Point every proxy variable at a dead port so nothing in this process can reach the internet."""
+    dead = "http://127.0.0.1:9"
+    for k in ("HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "https_proxy", "http_proxy", "all_proxy"):
+        os.environ[k] = dead
+    os.environ.pop("NO_PROXY", None)
+    os.environ.pop("no_proxy", None)
+
+
+def model_file(name):
+    import whisper
+    if name not in whisper._MODELS:
+        fail(f"unknown model '{name}'. Use 'turbo' (default) or 'base' (backup).")
+    return CACHE / whisper._MODELS[name].split("/")[-1]
+
+
+def extract_audio(src, dst):
+    if not shutil.which("ffmpeg"):
+        fail("ffmpeg is not installed.")
+    r = subprocess.run(
+        ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src), "-vn", "-ac", "1", "-ar", "16000", "-f", "wav", str(dst)],
+        capture_output=True, text=True)
+    if r.returncode != 0 or not dst.exists() or dst.stat().st_size < 100:
+        fail(f"ffmpeg could not extract audio from {src} (no audio track or unsupported file).\n{r.stderr.strip()}")
+
+
+def phrases_from(result, lang):
+    max_chars = 16 if lang in ("zh", "ja", "ko", "yue") else 42
+    out, cur = [], []
+    for seg in result["segments"]:
+        for w in seg.get("words") or []:
+            cur.append(w)
+            text = "".join(x["word"] for x in cur).strip()
+            if w["word"].strip()[-1:] in PUNCT or len(text) >= max_chars:
+                out.append(cur)
+                cur = []
+        if cur:
+            out.append(cur)
+            cur = []
+    return [{"start": round(p[0]["start"], 2), "end": round(p[-1]["end"], 2),
+             "text": "".join(x["word"] for x in p).strip()} for p in out if "".join(x["word"] for x in p).strip()]
+
+
+def srt_time(t):
+    ms = int(round(t * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02}:{m:02}:{s:02},{ms:03}"
+
+
+def main():
+    p = argparse.ArgumentParser(prog="local-whisper", description="Local-only transcription (no online/paid services).")
+    p.add_argument("input")
+    p.add_argument("-m", "--model", default=DEFAULT_MODEL, help="turbo (default) or base (backup)")
+    p.add_argument("-l", "--language", default="auto", help="auto (default), zh or en")
+    p.add_argument("-o", "--out-dir", default=None)
+    p.add_argument("-f", "--formats", default="txt,json,srt", help="comma list of txt,json,srt")
+    p.add_argument("--allow-download", action="store_true",
+                   help="allow a one-time download of a missing model file (only with the user's approval)")
+    a = p.parse_args()
+
+    src = Path(a.input).expanduser().resolve()
+    if not src.is_file():
+        fail(f"input file not found: {src}")
+    formats = {f.strip().lower() for f in a.formats.split(",") if f.strip()}
+    if not formats <= {"txt", "json", "srt"}:
+        fail(f"unsupported format(s): {', '.join(sorted(formats - {'txt', 'json', 'srt'}))}")
+    lang = a.language.lower()
+    if lang not in ("auto", "zh", "en"):
+        fail("language must be auto, zh or en")
+
+    warnings.filterwarnings("ignore")
+    mfile = model_file(a.model)
+    if not mfile.exists() and not a.allow_download:
+        hint = f" The backup model is available: --model {BACKUP_MODEL}." if model_file(BACKUP_MODEL).exists() and a.model != BACKUP_MODEL else ""
+        fail(f"the '{a.model}' model is not downloaded on this machine ({mfile}).{hint} "
+             f"Ask the user before downloading it (then rerun with --allow-download).")
+    if not a.allow_download:
+        cut_network()
+
+    import whisper
+
+    out_dir = Path(a.out_dir) if a.out_dir else Path.cwd() / "transcripts" / src.stem
+    out_dir.mkdir(parents=True, exist_ok=True)
+    name = src.stem
+
+    with tempfile.TemporaryDirectory() as tmp:
+        wav = Path(tmp) / "audio.wav"
+        extract_audio(src, wav)
+        try:
+            model = whisper.load_model(a.model)
+            if lang == "auto":
+                audio = whisper.pad_or_trim(whisper.load_audio(str(wav)))
+                mel = whisper.log_mel_spectrogram(audio, n_mels=model.dims.n_mels).to(model.device)
+                _, probs = model.detect_language(mel)
+                lang = max(probs, key=probs.get)
+            result = model.transcribe(str(wav), language=lang, word_timestamps=True, fp16=False, verbose=None,
+                                      initial_prompt=ZH_PROMPT if lang == "zh" else None)
+        except Exception as e:  # report and stop; never fall back to an online service
+            fail(f"Whisper failed: {e}")
+
+    phrases = phrases_from(result, lang)
+    text = result["text"].strip()
+    written = []
+    if "txt" in formats:
+        (out_dir / f"{name}.txt").write_text(text + "\n", encoding="utf-8")
+        (out_dir / f"{name}.timestamped.txt").write_text(
+            "".join(f"[{x['start']:06.2f}s -> {x['end']:06.2f}s] {x['text']}\n" for x in phrases), encoding="utf-8")
+        written += [f"{name}.txt", f"{name}.timestamped.txt"]
+    if "json" in formats:
+        data = {
+            "engine": "local-whisper (openai-whisper, offline)", "model": a.model, "language": lang,
+            "source": str(src), "text": text, "phrases": phrases,
+            "segments": [{"start": s["start"], "end": s["end"], "text": s["text"].strip(),
+                          "words": [{"text": w["word"].strip(), "start": round(w["start"], 2), "end": round(w["end"], 2)}
+                                    for w in s.get("words") or []]} for s in result["segments"]],
+        }
+        (out_dir / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        written.append(f"{name}.json")
+    if "srt" in formats:
+        (out_dir / f"{name}.srt").write_text(
+            "\n".join(f"{i}\n{srt_time(x['start'])} --> {srt_time(x['end'])}\n{x['text']}\n" for i, x in enumerate(phrases, 1)),
+            encoding="utf-8")
+        written.append(f"{name}.srt")
+
+    for x in phrases:
+        print(f"[{x['start']:06.2f}s -> {x['end']:06.2f}s] {x['text']}")
+    print(f"\nlocal-whisper: model={a.model} language={lang} engine=local (offline)", file=sys.stderr)
+    print(f"local-whisper: wrote {', '.join(written)} to {out_dir}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
