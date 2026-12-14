@@ -221,6 +221,15 @@ Her own 剪映 effects are in `assets/sfx/day-n/` (see README). Use SFX only at 
 - "以前我…" flashback: `03_kacha-shutter`, with the old photo or clip in a white frame.
 - A key point, or a sad moment: `02_shuidi-waterdrop`.
 - Moving to the next story or section: `01_page-flip` (翻书).
+- Typed text on screen: `06_typing`.
+- Key point: `07_bo-keypoint` or `08_ding-keypoint` (also `02_shuidi-waterdrop`).
+- Something goes wrong or an error: `09_system-error`.
+- Showing a screen (e.g. skills): `10_mouse-click`.
+- From one clip to another: `11_transition`.
+- Big or heavy news: `12_big-news`.
+- Items appearing on a slide or list: `13_list-click-a`, `14_list-click-b`.
+- Highlight teaser at the start, then the video begins: `15_teaser-bleep`.
+- A "哈？" reaction: `16_ha-reaction`.
 - Captions stay in F4 style; the reference's orange glow text is not used.
 
 ## F7. Mix with other content (Jasmine's plan, 2026-12-14)
