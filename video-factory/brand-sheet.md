@@ -77,12 +77,34 @@ Last approved: 2026-12-14 (provisional)
 | B8 | Accent colour | **Lime #9BF634**, highlight words only, 1 term per caption. Chosen over matcha #B8E986 because highlights must be bright |
 | B9 | Section numbers | Not used (ref-01 has none) |
 
+# Part D: Cover (Jasmine likes the @cindywanggo cover formula, 2026-12-14)
+
+Source: `assets/screenshots/cindywanggo_reels-grid_2026-12-14.png` (6 covers, identical formula).
+Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
+
+- Background: same as the video (#F3F1ED), soft accent-colour glow across the top 25 %
+- Kicker: Jasmine's brand name in small caps, letter-spaced, centred at 16 % of height, ~28 px
+  (brand name TBD; never "CINDY GO LAB")
+- Big word: 1 keyword or number (e.g. "3D", "7", "100%"), black heavy sans with a black-to-grey
+  vertical gradient, 19 % to 40 % of height, up to 80 % of width
+- Person: Jasmine cut out, chest up, smiling at camera, centred; head overlaps the big word
+  (big word behind the head) from about 35 % of height down
+- Icon: 1 app icon in a white rounded square (~18 % of width), right of the head, at 47 % to 58 % of height
+- Title card: white rounded card, 72 % of width, 69 % to 84 % of height, soft shadow;
+  title 4 to 6 Chinese characters, heavy sans, one key term underlined in the accent colour;
+  subtitle 1 line, 8 to 14 characters, small bold sans
+- Keep everything inside the centre 1080x1440 so the 3:4 profile-grid crop shows it all
+- Do not copy her signature items: the green knit hat, her brand name, her exact photo poses
+- Output: 1080x1920 PNG per video, saved in `edit/<project>/output/`
+
 # Part C: Still to decide
 
 - Mock app screens (browser windows, task lists, terminals, comment boxes): both Reels use them;
   your rule bans "fake app screens". Allowed as clearly labelled illustrations, or not at all?
 - 3D objects (ref-02 knife, ref-01 "Easy" sticker): allowed, or "over-animated"?
 - Logo files and placement: TBD (assets/logos/ is empty)
+- Brand name for the cover kicker: TBD
+- Accent colour: keep lime #9BF634, or switch to gold #F5C451 to look less like @cindywanggo?
 - Music genre and source: TBD (no music files in the project)
 
 ## Change log
@@ -92,3 +114,4 @@ Last approved: 2026-12-14 (provisional)
 | 2026-12-14 | Combined draft from ref-01 + ref-02 | Not approved |
 | 2026-12-14 | Part B decided: ref-01 style, Simplified Chinese, lime #9BF634 | Jasmine (Part B only) |
 | 2026-12-14 | Style provisionally approved (暂定) | Jasmine |
+| 2026-12-14 | Part D cover formula added | Jasmine (likes it; draft) |
