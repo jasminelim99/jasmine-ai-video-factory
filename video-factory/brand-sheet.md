@@ -98,6 +98,78 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 - Do not copy her signature items: the green knit hat, her brand name, her exact photo poses
 - Output: 1080x1920 PNG per video, saved in `edit/<project>/output/`
 
+# Part E: AI-topic formula (Jasmine, 2026-12-14)
+
+Jasmine: "以后我讲到 AI 的东西，就用这个 formula、音乐、editing format."
+Use this for every video about AI. Reference build: `edit/2026-12-14_claude-skills-website/` (reels_v7, cover_v6).
+
+## E1. Format
+- Voice only: Jasmine records audio, and no person appears on screen in the video.
+- Her photo appears only on the cover (see E6).
+- 1080x1920, 30 fps, about 20-25 s.
+
+## E2. Script shape
+| Time | Beat | Example |
+|------|------|---------|
+| 0-2.5 s | Hook: the result first, plus the number | "我只给Claude装了七个Skills" |
+| 2.5-4.5 s | Quick flip: before, then after | "从这样变成这样" |
+| next | Before, then after | the after shown as a real screen recording |
+| next | One concrete proof point | e.g. the AI Solutions page |
+| next | Takeaway line | "同样是Claude，Skills不同，结果就不同" |
+| next | CTA: comment keyword | "留言Skills我把清单传给你" |
+| last | Follow line | "关注我一起学习AI" |
+
+The final card holds for about 1 s.
+
+## E3. Audio
+- **Voice:**
+  - Cut pauses over 0.25 s down to about 0.15 s, and trim the lead-in.
+  - Denoise: `highpass=f=80,afftdn=nr=10:nf=-40`.
+- **Music bed:** the track Jasmine chose on 2026-12-14.
+  - Source: a video she uploaded on 2026-12-14. Its music-only stretch is 7.8-21.7 s (13.9 s), with no voice in it.
+  - Stored at `edit/2026-12-14_claude-skills-website/working/music/bgm_extract_7.8-21.7s.m4a`. Audio is gitignored, so in a new session ask Jasmine to upload the music source again.
+  - Loop it with a 0.6 s crossfade, then fade out over the last 1.2 s.
+  - Set it to -23.5 LUFS, about 9.5 dB under the voice.
+- **Mix:** -14 LUFS, true peak no higher than -1 dBFS.
+- **Licence:** this track's licence is not cleared. Always offer a no-music version as well, so she can add the same song from the IG music library when posting.
+
+## E4. Visuals
+- **Background:** #F3F1ED.
+- **Image cards:** real screenshots on white rounded cards (radius 22 px, soft shadow).
+  - Single card: 1000 px wide, top at y=560.
+  - Stacked pair: 840 px wide, tops at y=330 and y=900. Before on top, after below.
+- **Card labels:** before = dark pill "装之前"; after = lime pill "装之后".
+- **Top chip:** a white pill at y=196 naming the topic ("同一个网站", "AI 方案页", ...).
+- **Changes:** every 0.6-0.9 s, using left-to-right wipes of 0.3-0.4 s with a lime leading edge.
+- **Keywords:** pop in as lime pills at the moment they are spoken (e.g. 配色 / 字体 / 排版).
+- **Hook:** tool or skill names pop in as white chips with lime dots, 0.2 s apart.
+- **CTA card:** list card, then the comment keyword typed letter by letter in a lime pill.
+- **End card:** "关注我" plus "一起学习 AI", with a lime underline on "AI".
+- **Screen captures:** use real, deterministic site captures (Playwright, 1280x800 at 1.5x). If the site has animated characters, pause them on an eyes-open frame.
+
+## E5. Captions
+- Follow Part B: 江城圆体 700W, white on a #333333 pill, one lime key term.
+- Size 54 px, pill centred at y=1498 (78 %).
+- Text follows the approved script; timings come from Local Whisper word timings.
+
+## E6. Cover
+- Follow Part D, with Jasmine's own photo cut out from `founder-original.jpg` (website repo).
+- **Keyword:** huge gradient keyword (e.g. "SKILLS", 255 px) at about 20-32 %. Her hair overlaps only the bottom edge of the keyword, which must stay readable.
+- **Middle:** a before→after card pair sits in front of her chest.
+- **Bottom:** her body fades out just above the title card.
+- **Title card:** white; title of 4-6 characters with a lime underline, plus a subtitle.
+- Put the cover as frame 0 of the video, and send the PNG separately for "Edit cover" in IG.
+
+## E7. Reusable files
+`edit/2026-12-14_claude-skills-website/working/render/`:
+- `index.html`: scene template
+- `capture.js`: frame-by-frame renderer
+- `cover.html` + `cover.js`
+- `founder-cutout.py` / `founder-cutout.png`
+- `cuts.json` + `timeline.json`: data format
+
+Copy them into the new project and change the scenes, the timeline and the images.
+
 # Part C: Still to decide
 
 - Mock app screens (browser windows, task lists, terminals, comment boxes): both Reels use them;
@@ -105,7 +177,7 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 - 3D objects (ref-02 knife, ref-01 "Easy" sticker): allowed, or "over-animated"?
 - Logo files and placement: TBD (assets/logos/ is empty)
 - Brand name for the cover kicker: TBD
-- Music genre and source: TBD (no music files in the project)
+- Music genre and source: for AI topics, see Part E3. Other topics: TBD
 
 ## Change log
 | Date | Change | Approved by |
@@ -118,3 +190,4 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 | 2026-12-14 | Lime #9BF634 confirmed as the only accent colour | Jasmine |
 | 2026-12-14 | No English line; caption font must be heavy and rounded | Jasmine |
 | 2026-12-14 | Caption font: 江城圆体 700W | Jasmine |
+| 2026-12-14 | Part E: AI-topic formula (voice-only edit, music bed, cover with photo) from the claude-skills-website video | Jasmine |
