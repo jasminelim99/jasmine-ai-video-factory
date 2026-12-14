@@ -1,7 +1,7 @@
 # Reference Analysis: "AI Agent 有限公司" (5 AI agents as 5 employees)
 
 - File: assets/references/ref-01.mp4 (uploaded 2026-12-14, from SnapInsta)
-- Source / creator: Not recorded (speaker in green knit hat)
+- Source / creator: Instagram @cindywanggo ("Cindy Go Lab"), identified from Jasmine's screenshot `assets/screenshots/cindywanggo_reels-grid_2026-12-14.png`
 - URL (if any): one of the two Reels Jasmine sent (DgbYcZOI2P8 or Dg4885HR6hm); not confirmed which
 - Platform: Instagram Reels
 - Length: 79.15 s, 720x1280, 30 fps
