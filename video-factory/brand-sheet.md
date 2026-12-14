@@ -178,7 +178,7 @@ The final card holds for about 1 s.
 
 Copy them into the new project and change the scenes, the timeline and the images.
 
-# Part F: "茉莉AI创业 Day N" series (DRAFT, measured 2026-12-14; awaiting Jasmine's confirmation)
+# Part F: "茉莉AI创业 Day N" series (measured 2026-12-14; captions confirmed, rest draft)
 
 From her own Day 3 and Day 4 posts (`reference-analysis/jasminelim99_day-*.md`). She wants future videos edited this way, with one industry layer added per episode.
 
@@ -202,11 +202,11 @@ From her own Day 3 and Day 4 posts (`reference-analysis/jasminelim99_day-*.md`).
 - Speech 5.9-6.2 characters per second.
 - Trim pauses to about 0.15-0.2 s (her posts have a 0.18-0.34 s median).
 
-## F4. Captions (her Day N style, measured)
+## F4. Captions (CONFIRMED by Jasmine, 2026-12-14)
+- Use her own Day N style, not Part B. The #333 pill, 江城圆体 and lime key term do not apply to Day N.
 - Heavy white sans-serif with a thin black outline and shadow, no box.
-- Chunks of 2-6 characters.
-- At about 17-20 % of height over screens, about 80 % over selfies.
-- OPEN QUESTION: keep this style for Day N, or switch to the Part B style (#333 pill, 江城圆体, lime key term)?
+- Caption timing follows her speech. Each chunk appears as she says it and breaks where she breaks, so the text "stops where her talking stops". In practice that is 2-6 characters per chunk, cut on the word timings from Local Whisper JSON.
+- Position: about 17-20 % of height over screens, about 80 % over selfies.
 
 ## F5. Screens
 Prefer clean screen recordings or captures with detail zooms (Part E4) over the phone filming the iPad. Keep her finger-pointing shots when they add realism.
@@ -248,3 +248,4 @@ Monetised services: websites and automation.
 | 2026-12-14 | Part E4: username button @jasminelim_99 on the end card | Jasmine |
 | 2026-12-14 | Part E4: detail zoom on spoken details; slower before/after comparisons (reels v10–v12) | Jasmine |
 | 2026-12-14 | Part F draft: Day N series style measured from her own Day 3/4 posts | Not yet approved |
+| 2026-12-14 | Part F4 confirmed: Day N uses her white-with-outline captions, chunked to follow speech | Jasmine |
