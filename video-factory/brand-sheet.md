@@ -30,7 +30,7 @@ Last approved: 2026-12-14 (provisional)
 - One caption per spoken phrase, changing exactly on the phrase. No word-by-word karaoke
 - 6 to 11 characters per caption (English word = 1); never over 14
 - About 1.5 s per caption on average (both Reels: 1.47 s); 1.0 to 3.0 s each
-- Bold, upright, sans-serif; centred
+- Caption font 江城圆体 700W (B1b), heavy and rounded; centred
 - Highlight 1 key term per caption (usually the product name, role or English term) on 3 to 4 of every 5 captions (73 % / 83 %)
 - Position: 77 to 78 % of height when graphics fill the screen; above the face when the face card is on screen
 - Caption box height ~83 px at 1080x1920 (pill or highlight box; same in both)
@@ -68,7 +68,7 @@ Last approved: 2026-12-14 (provisional)
 | # | Topic | Rule |
 |---|-------|------|
 | B1 | Caption background | Dark charcoal pill #333333 behind every caption, fully rounded ends |
-| B1b | Caption font | Heavy, rounded Chinese font (Jasmine: preview font too thin). Candidate: 江城圆体 700W (OFL). Final pick TBD |
+| B1b | Caption font | **江城圆体 700W** (`assets/fonts/JiangChengYuanTi-700W.ttf`, OFL), white on the pill, key term in lime. No outline |
 | B2 | Highlight style | 1 key term in accent-coloured text (no box, no size change, no animation) |
 | B3 | English line under captions | **No.** Chinese only (Jasmine, 2026-12-14) |
 | B4 | Chinese script | **Simplified** |
@@ -117,3 +117,4 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 | 2026-12-14 | Part D cover formula added | Jasmine (likes it; draft) |
 | 2026-12-14 | Lime #9BF634 confirmed as the only accent colour | Jasmine |
 | 2026-12-14 | No English line; caption font must be heavy and rounded | Jasmine |
+| 2026-12-14 | Caption font: 江城圆体 700W | Jasmine |
