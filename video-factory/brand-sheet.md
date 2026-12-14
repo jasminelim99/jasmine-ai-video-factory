@@ -68,8 +68,9 @@ Last approved: 2026-12-14 (provisional)
 | # | Topic | Rule |
 |---|-------|------|
 | B1 | Caption background | Dark charcoal pill #333333 behind every caption, fully rounded ends |
+| B1b | Caption font | Heavy, rounded Chinese font (Jasmine: preview font too thin). Candidate: 江城圆体 700W (OFL). Final pick TBD |
 | B2 | Highlight style | 1 key term in accent-coloured text (no box, no size change, no animation) |
-| B3 | English line under captions | Yes, every caption: white, ~26 px at 1080x1920, dark outline, sentence case |
+| B3 | English line under captions | **No.** Chinese only (Jasmine, 2026-12-14) |
 | B4 | Chinese script | **Simplified** |
 | B5 | Face on screen | 100 %: face card at the bottom (first 15 to 20 %), then a circle on the right, 26 % of width, centred at 65 % of height, 6 px white ring. Never off for more than 0.5 s |
 | B6 | Cuts | No hard cuts in the layout; jump cuts hidden under the same framing; 0.3 to 0.5 s pastel diagonal wipe between sections |
@@ -115,3 +116,4 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 | 2026-12-14 | Style provisionally approved (暂定) | Jasmine |
 | 2026-12-14 | Part D cover formula added | Jasmine (likes it; draft) |
 | 2026-12-14 | Lime #9BF634 confirmed as the only accent colour | Jasmine |
+| 2026-12-14 | No English line; caption font must be heavy and rounded | Jasmine |
