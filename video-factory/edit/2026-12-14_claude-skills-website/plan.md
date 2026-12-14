@@ -92,3 +92,4 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **Source:** `working/pdf/skills-guide.html`, exported with `make-pdf.js`.
   - **Fonts:** 江城圆体 700W/400W, embedded. The 400W file comes from the npm package extracted in the scratchpad, so re-extract it in a new session.
   - **v1 (no suffix):** the "安装指令" heading was orphaned at the bottom of page 1 and the PDF ran to 3 pages; v2 fixes both.
+- **2026-12-14 lead-magnet PDF v3:** step 1 now says "先订阅 Claude Pro" instead of "需要 Claude 付费方案" (Jasmine asked). `cta-dm.md` is updated to match.

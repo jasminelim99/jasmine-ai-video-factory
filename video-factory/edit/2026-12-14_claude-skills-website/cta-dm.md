@@ -20,7 +20,7 @@ The skill sources were checked on 2026-12-14 against `jasminelim99/jasmine-ai-so
 7. ui-ux-pro-max：UI/UX 设计规则和检查
 
 怎么用（3 步）：
-① 打开 Claude Code（需要 Claude 付费方案），新建一个空文件夹放你的网站
+① 先订阅 Claude Pro，然后打开 Claude Code，新建一个空文件夹放你的网站
 ② 把下一则的「安装指令」整段贴给 Claude，它会自己把 7 个 Skills 装好
 ③ 再把第三则的「网站 Prompt」填好你的资料，贴给 Claude，它就会开始帮你做网站
 
