@@ -101,7 +101,7 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 # Part E: AI-topic formula (Jasmine, 2026-12-14)
 
 Jasmine: "以后我讲到 AI 的东西，就用这个 formula、音乐、editing format."
-Use this for every video about AI. Reference build: `edit/2026-12-14_claude-skills-website/` (reels_v8, cover_v6).
+Use this for every video about AI. Reference build: `edit/2026-12-14_claude-skills-website/` (reels_v12, cover_v6).
 
 ## E1. Format
 - Voice only: Jasmine records audio, and no person appears on screen in the video.
@@ -145,6 +145,14 @@ The final card holds for about 1 s.
 - **Hook:** tool or skill names pop in as white chips with lime dots, 0.2 s apart.
 - **CTA card:** list card, then the comment keyword typed letter by letter in a lime pill.
 - **End card:** "关注我" plus "一起学习 AI", with a lime underline on "AI", and below them a username button: a #333 pill with a lime "+" circle and "@jasminelim_99" in white, which pops in as she says "关注".
+- **Detail zoom (approved with v10):** when the voice names a detail, zoom to that exact spot at the moment it is spoken, then come back out. Examples: 配色 → buttons and colours; 字体 → the headline; 客户流程 → pan along the flow steps.
+  - The card frame can grow taller (up to about 1000x960) during a zoom.
+  - Transitions take 0.34 s; a slow zoom takes 0.6 s.
+  - Only move the camera when the words name the thing.
+- **Comparison pacing (approved with v12):** give before/after screenshots time to be read.
+  - Once a Before/After pair is on screen, do not move the cards again; shift attention by dimming (the other card to 35 %) or by zooming in place.
+  - Use at most 2 pairs within about 3 s.
+  - This overrides Part A's "new thing every 0.6–0.9 s" for screenshot comparisons.
 - **Screen captures:** use real, deterministic site captures (Playwright, 1280x800 at 1.5x). If the site has animated characters, pause them on an eyes-open frame.
 
 ## E5. Captions
@@ -192,3 +200,4 @@ Copy them into the new project and change the scenes, the timeline and the image
 | 2026-12-14 | Caption font: 江城圆体 700W | Jasmine |
 | 2026-12-14 | Part E: AI-topic formula (voice-only edit, music bed, cover with photo) from the claude-skills-website video | Jasmine |
 | 2026-12-14 | Part E4: username button @jasminelim_99 on the end card | Jasmine |
+| 2026-12-14 | Part E4: detail zoom on spoken details; slower before/after comparisons (reels v10–v12) | Jasmine |

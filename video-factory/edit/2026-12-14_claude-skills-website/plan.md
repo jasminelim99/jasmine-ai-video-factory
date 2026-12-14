@@ -109,3 +109,7 @@ After 加入 Skills 之后，效果竟然变成这样！
 - **2026-12-14 reels_v12:** calmer opening (2–7 s); Jasmine said 13–16 s is now fine but the start was still a bit fast.
   - **What changed:** once the Before/After pair appears at "变成这样", the cards no longer move. At "没装Skills之前" the After dims to 35 %, and at "是这个网站" the Before zooms in place on its headline. Previously the Before grew back to a single card only 0.6 s after the pair appeared.
   - **Transition:** the next scene's After card wipes over both cards while they fade out.
+
+## Final, updated (Jasmine approved the pacing, 2026-12-14)
+- **Video:** `output/2026-12-14_claude-skills-website_reels_v12.mp4`. It replaces v8 as the version to post.
+- **Cover:** `output/2026-12-14_claude-skills-website_cover_v6.png`.
