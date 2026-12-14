@@ -113,6 +113,30 @@ function slot(id, seq, t, x, y, w, wipe = 0.35) {
   card(id, key, x, y, w, cur === 0 && seq[0][2] !== "wipe" ? 1 : inOut(p), 2);
 }
 
+// ---------- zoom card: frame g = {x,y,w,h} showing image crop starting at (x0,y0), cw image px wide ----------
+function fullG(key, x, y, w) { const m = IMG[key]; return {x, y, w, h: cardH(key, w), x0: 0, y0: m.top, cw: m.w}; }
+const mixG = (a, b, q) => Object.fromEntries(Object.keys(a).map(k => [k, a[k] + (b[k] - a[k]) * q]));
+function zc(id, key, g, z = 2, reveal = 1) {
+  const m = IMG[key];
+  const c = el("zc:" + id, () => {
+    const d = document.createElement("div"); d.className = "card";
+    const im = document.createElement("img"); im.src = m.src; d.appendChild(im);
+    const tg = document.createElement("div"); tg.className = "tag " + (key[0] === "b" ? "b" : "a");
+    tg.textContent = key[0] === "b" ? "装之前" : "装之后"; d.appendChild(tg);
+    const ed = document.createElement("div"); ed.className = "edge"; d.appendChild(ed);
+    return d;
+  });
+  const sc = g.w / g.cw;
+  Object.assign(c.style, {left: g.x + "px", top: g.y + "px", width: g.w + "px", height: g.h + "px", zIndex: z});
+  Object.assign(c.firstChild.style, {width: (m.w * sc) + "px", left: (-g.x0 * sc) + "px", top: (-g.y0 * sc) + "px"});
+  const p = clamp(reveal);
+  c.style.clipPath = p >= 1 ? "none" : `inset(0 ${(1 - p) * 100}% 0 0 round 22px)`;
+  c.lastChild.style.display = p > 0 && p < 1 ? "" : "none"; c.lastChild.style.left = (p * g.w - 8) + "px";
+  return c;
+}
+// Before home, zoomed on its old serif headline + green buttons ("是这个网站")
+const B_ZOOM = () => { const f = fullG("b1", 40, 560, 1000); return Object.assign(f, {x0: 200, y0: 340, cw: 1100}); };
+
 // ---------- caption ----------
 function caption(t) {
   const c = CAPS.find(c => t >= c.s && t < c.e);
@@ -147,14 +171,23 @@ async function render(t) {
         x += ws[k] + 16;
       });
     });
-  } else if (t < E(4.45)) {
-    // "网站就从这样 / 变成这样"
-    div("top1", "top", "同一个网站");
-    slot("flip", [[E(2.50), "a1"], [E(3.22), "b1"], [E(3.94), "a1"]], t, X1, 560, W1, 0.3);
   } else if (t < E(6.95)) {
-    // "没装Skills之前是这个网站"
+    // "网站就从这样 / 变成这样 / 没装Skills之前是这个网站"
+    // before alone -> before (top) + after (bottom) together -> before alone -> slow zoom on its headline
     div("top1", "top", "同一个网站");
-    slot("bef", [[E(4.45), "a1"], [E(4.56), "b1"], [E(5.42), "b2"], [E(6.20), "b4"]], t, X1, 560, W1, 0.35);
+    const single = fullG("b1", X1, 560, W1), topS = fullG("b1", X2, pairTop, W2), zoom = B_ZOOM();
+    const k1 = E(3.94) - 0.04, k2 = E(4.56) - 0.04, k3 = E(6.02) - 0.04;
+    let gb = single;
+    if (t >= k3) gb = mixG(single, zoom, inOut((t - k3) / 0.6));
+    else if (t >= k2) gb = mixG(topS, single, inOut((t - k2) / 0.36));
+    else if (t >= k1) gb = mixG(single, topS, inOut((t - k1) / 0.36));
+    if (t < E(2.50) + 0.35) card("hookunder", "a1", X1, 560, W1, 1, 1);
+    zc("bmain", "b1", gb, 2, inOut((t - E(2.50)) / 0.35));
+    if (t >= E(3.94) && t < k2 + 0.36) {
+      const ga = fullG("a1", X2, pairBot, W2);
+      const c = zc("amid", "a1", ga, 3, inOut((t - E(3.94)) / 0.3));
+      c.style.opacity = 1 - clamp((t - k2) / 0.3);
+    }
   } else if (t < E(10.50)) {
     // "装了之后，它的配色、字体、排版全部都换了"
     // zoom in on what is being said: 配色 -> purple button + lavender, 字体 -> headline,
@@ -192,7 +225,7 @@ async function render(t) {
     const rp = clamp((t - E(6.95)) / 0.35), rv = inOut(rp);
     z.style.clipPath = rp >= 1 ? "none" : `inset(0 ${(1 - rv) * 100}% 0 0 round 22px)`;
     z.lastChild.style.display = rp > 0 && rp < 1 ? "" : "none"; z.lastChild.style.left = (rv * W1 - 8) + "px";
-    if (rp < 1) card("bef", "b4", X1, 560, W1, 1, 1);
+    if (rp < 1) zc("bmain", "b1", B_ZOOM(), 1, 1);
     // keyword pills: the one being spoken is lime, earlier ones turn white
     const kws = [["配色", 8.04], ["字体", 8.72], ["排版", 9.20]];
     kws.forEach(([w, o], i) => {
@@ -234,8 +267,8 @@ async function render(t) {
   } else if (t < E(16.30)) {
     // "同样是Claude，Skills不同"
     div("top3", "top", "同样是 Claude");
-    slot("p_b", [[E(14.25), "b2", "wipe"], [E(15.04), "b4"]], t, X2, pairTop, W2, 0.3);
-    slot("p_a", [[E(14.40), "a2", "wipe"], [E(15.20), "a4"]], t, X2, pairBot, W2, 0.3);
+    slot("p_b", [[E(14.25), "b4", "wipe"]], t, X2, pairTop, W2, 0.35);
+    slot("p_a", [[E(15.04), "a4", "wipe"]], t, X2, pairBot, W2, 0.35);
   } else if (t < E(17.45)) {
     // "结果就不同"
     div("top4", "top", "Skills 不同，结果就不同");

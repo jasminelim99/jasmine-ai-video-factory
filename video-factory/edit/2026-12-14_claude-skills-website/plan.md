@@ -102,3 +102,7 @@ After 加入 Skills 之后，效果竟然变成这样！
 - **2026-12-14 reels_v10:** v9, plus a second detail zoom for "真实的客户流程".
   - From "的" onward, the After AI-page card grows from its pair slot into a 1000x560 frame, and the Before card fades out.
   - The frame then pans along the 4-step example flow and ends on "Appointment confirmed" (crop width 1200 px, pan x0 60→680).
+- **2026-12-14 reels_v11:** slower pacing; Jasmine found the before/after and 13–16 s parts too fast.
+  - **2.5–7 s:** a single Before card for "网站就从这样". At "变成这样" the Before moves to the top slot and the After wipes in below it. At "没装Skills之前" the Before grows back. At "是这个网站" it zooms slowly into the old serif headline and green buttons, and the After zoom card wipes over it. This cuts the flips from 6 to 3; the old website and About pages were dropped here.
+  - **13–16 s:** one About pair (Before at "同样是Claude", After at "Skills不同") in place of the website pair followed by the About pair. Then the home pair for "结果就不同", as before.
+  - **Rule change:** this overrides the brand sheet's "new thing every 0.6–0.9 s" for screenshot comparisons, because Jasmine wants time to read them.
