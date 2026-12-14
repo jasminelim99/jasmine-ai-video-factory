@@ -135,7 +135,7 @@ function zc(id, key, g, z = 2, reveal = 1) {
   return c;
 }
 // Before home, zoomed on its old serif headline + green buttons ("是这个网站")
-const B_ZOOM = () => { const f = fullG("b1", 40, 560, 1000); return Object.assign(f, {x0: 200, y0: 340, cw: 1100}); };
+const B_ZOOM = () => { const f = fullG("b1", 120, 330, 840); return Object.assign(f, {x0: 200, y0: 340, cw: 1100}); };
 
 // ---------- caption ----------
 function caption(t) {
@@ -173,20 +173,19 @@ async function render(t) {
     });
   } else if (t < E(6.95)) {
     // "网站就从这样 / 变成这样 / 没装Skills之前是这个网站"
-    // before alone -> before (top) + after (bottom) together -> before alone -> slow zoom on its headline
+    // before alone -> before (top) + after (bottom) stay together; after dims at "没装之前";
+    // before zooms in place on its headline at "是这个网站"
     div("top1", "top", "同一个网站");
     const single = fullG("b1", X1, 560, W1), topS = fullG("b1", X2, pairTop, W2), zoom = B_ZOOM();
-    const k1 = E(3.94) - 0.04, k2 = E(4.56) - 0.04, k3 = E(6.02) - 0.04;
+    const k1 = E(3.94) - 0.04, k2 = E(4.56), k3 = E(6.02) - 0.04;
     let gb = single;
-    if (t >= k3) gb = mixG(single, zoom, inOut((t - k3) / 0.6));
-    else if (t >= k2) gb = mixG(topS, single, inOut((t - k2) / 0.36));
-    else if (t >= k1) gb = mixG(single, topS, inOut((t - k1) / 0.36));
+    if (t >= k3) gb = mixG(topS, zoom, inOut((t - k3) / 0.6));
+    else if (t >= k1) gb = mixG(single, topS, inOut((t - k1) / 0.4));
     if (t < E(2.50) + 0.35) card("hookunder", "a1", X1, 560, W1, 1, 1);
-    zc("bmain", "b1", gb, 2, inOut((t - E(2.50)) / 0.35));
-    if (t >= E(3.94) && t < k2 + 0.36) {
-      const ga = fullG("a1", X2, pairBot, W2);
-      const c = zc("amid", "a1", ga, 3, inOut((t - E(3.94)) / 0.3));
-      c.style.opacity = 1 - clamp((t - k2) / 0.3);
+    zc("bmain", "b1", gb, 2, inOut((t - E(2.50)) / 0.35)).style.opacity = 1;
+    if (t >= E(3.94)) {
+      const c = zc("amid", "a1", fullG("a1", X2, pairBot, W2), 3, inOut((t - E(3.94)) / 0.35));
+      c.style.opacity = 1 - 0.65 * inOut((t - k2) / 0.35);
     }
   } else if (t < E(10.50)) {
     // "装了之后，它的配色、字体、排版全部都换了"
@@ -225,7 +224,10 @@ async function render(t) {
     const rp = clamp((t - E(6.95)) / 0.35), rv = inOut(rp);
     z.style.clipPath = rp >= 1 ? "none" : `inset(0 ${(1 - rv) * 100}% 0 0 round 22px)`;
     z.lastChild.style.display = rp > 0 && rp < 1 ? "" : "none"; z.lastChild.style.left = (rv * W1 - 8) + "px";
-    if (rp < 1) zc("bmain", "b1", B_ZOOM(), 1, 1);
+    if (rp < 1) {
+      zc("bmain", "b1", B_ZOOM(), 1, 1).style.opacity = 1 - rv;
+      zc("amid", "a1", fullG("a1", X2, pairBot, W2), 1, 1).style.opacity = 0.35 * (1 - rv);
+    }
     // keyword pills: the one being spoken is lime, earlier ones turn white
     const kws = [["配色", 8.04], ["字体", 8.72], ["排版", 9.20]];
     kws.forEach(([w, o], i) => {

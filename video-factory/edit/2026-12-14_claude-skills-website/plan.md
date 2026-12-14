@@ -106,3 +106,6 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **2.5–7 s:** a single Before card for "网站就从这样". At "变成这样" the Before moves to the top slot and the After wipes in below it. At "没装Skills之前" the Before grows back. At "是这个网站" it zooms slowly into the old serif headline and green buttons, and the After zoom card wipes over it. This cuts the flips from 6 to 3; the old website and About pages were dropped here.
   - **13–16 s:** one About pair (Before at "同样是Claude", After at "Skills不同") in place of the website pair followed by the About pair. Then the home pair for "结果就不同", as before.
   - **Rule change:** this overrides the brand sheet's "new thing every 0.6–0.9 s" for screenshot comparisons, because Jasmine wants time to read them.
+- **2026-12-14 reels_v12:** calmer opening (2–7 s); Jasmine said 13–16 s is now fine but the start was still a bit fast.
+  - **What changed:** once the Before/After pair appears at "变成这样", the cards no longer move. At "没装Skills之前" the After dims to 35 %, and at "是这个网站" the Before zooms in place on its headline. Previously the Before grew back to a single card only 0.6 s after the pair appeared.
+  - **Transition:** the next scene's After card wipes over both cards while they fade out.
