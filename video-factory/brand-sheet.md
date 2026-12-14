@@ -215,13 +215,13 @@ Prefer clean screen recordings or captures with detail zooms (Part E4) over the 
 - A continuous music bed only a few dB under the voice (her posts).
 - Mix to -14 LUFS.
 
-## F8. Sound effects (Jasmine asked for these, 2026-12-14; draft until she hears a sample)
-From `reference-analysis/ref-sfx-transitions.md`. Use SFX only at meaning changes, 2-4 per video, about 6-10 dB under the voice:
-- "以前我…": camera shutter "咔嚓", with the old photo or clip shown in a white frame.
-- "但是今天…": a short whoosh, optionally with a light-leak flash (0.3 s).
-- Hook text typed on screen: soft typing ticks (optional).
+## F8. Sound effects (uses confirmed by Jasmine, 2026-12-14; draft until she hears a sample)
+Her own 剪映 effects are in `assets/sfx/day-n/` (see README). Use SFX only at meaning changes, 2-4 per video, about 6-10 dB under the voice.
+- Episode or vlog opening: `04_vlog-intro-a` or `05_vlog-intro-b`.
+- "以前我…" flashback: `03_kacha-shutter`, with the old photo or clip in a white frame.
+- A key point, or a sad moment: `02_shuidi-waterdrop`.
+- `01_unconfirmed`: ask Jasmine before using it.
 - Captions stay in F4 style; the reference's orange glow text is not used.
-- SFX source: to be decided. Jasmine's own files, or simple ones made locally. Do not download SFX packs without asking.
 
 ## F7. Mix with other content (Jasmine's plan, 2026-12-14)
 Per 10 posts:
