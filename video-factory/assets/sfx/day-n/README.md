@@ -22,7 +22,7 @@ File names follow Jasmine's own labels. These small files are force-added to git
 | 09_system-error | 0.82 s | system error | something goes wrong, an error |
 | 10_mouse-click | 0.27 s | mouse click | showing a screen, e.g. the skills |
 | 11_transition | 2.08 s | transition | moving from one clip to another |
-| 12_big-news | 1.06 s | heavy boom | big or heavy news |
+| 12_big-news | 1.06 s | heavy "咚" boom | big or heavy news, or a low point (低谷) |
 | 13_list-click-a | 0.16 s | click | items appearing on a slide or list |
 | 14_list-click-b | 0.11 s | click | items appearing on a slide or list |
 | 15_teaser-bleep | 0.67 s | bleep (哔/嘟) | after a highlight teaser at the start, before the video begins |

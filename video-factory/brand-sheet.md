@@ -226,7 +226,7 @@ Her own 剪映 effects are in `assets/sfx/day-n/` (see README). Use SFX only at 
 - Something goes wrong or an error: `09_system-error`.
 - Showing a screen (e.g. skills): `10_mouse-click`.
 - From one clip to another: `11_transition`.
-- Big or heavy news: `12_big-news`.
+- Big or heavy news, or a low point (低谷): `12_big-news` (a heavy "咚").
 - Items appearing on a slide or list: `13_list-click-a`, `14_list-click-b`.
 - Highlight teaser at the start, then the video begins: `15_teaser-bleep`.
 - A "哈？" reaction: `16_ha-reaction`.
