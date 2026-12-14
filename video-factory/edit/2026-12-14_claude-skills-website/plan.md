@@ -93,3 +93,9 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **Fonts:** 江城圆体 700W/400W, embedded. The 400W file comes from the npm package extracted in the scratchpad, so re-extract it in a new session.
   - **v1 (no suffix):** the "安装指令" heading was orphaned at the bottom of page 1 and the PDF ran to 3 pages; v2 fixes both.
 - **2026-12-14 lead-magnet PDF v3:** step 1 now says "先订阅 Claude Pro" instead of "需要 Claude 付费方案" (Jasmine asked). `cta-dm.md` is updated to match.
+- **2026-12-14 reels_v9:** zooms synced to the words in "它的配色、字体、排版全部都换了" (Jasmine asked).
+  - **配色:** the card grows to 1000x960 and zooms to the purple nav button and lavender arch.
+  - **字体:** zooms to the headline.
+  - **排版:** zooms back out to the full page; then the real scroll plays for "全部都换了".
+  - **Keyword pills:** the word being spoken is lime and earlier ones turn white; the pills are smaller and moved up to clear the caption.
+  - Everything else is the same as v8.
