@@ -34,7 +34,21 @@ From `jasminelim99/jasmine-ai-solutions`, branch `claude/jasmine-ai-website-desi
 Checked: the branch's `index.html` contains "Running a Business Shouldn't Be This Complicated."
 and its CSS uses purple #3B2785, matching the After recording.
 
-## Script (from Jasmine, 2026-12-14)
+## Script (approved by Jasmine, 2026-12-14; hook option A)
+我只给 Claude 装了 7 个 Skills，
+网站就从这样……变成这样。
+没装 Skills 之前，是这个网站。
+装了之后，配色、字体、排版全部换了，
+连 AI 方案这一页，都变成真实的客户流程。
+同样是 Claude，Skills 不同，结果就不同。
+这 7 个 Skills 我整理好了，
+留言「SKILLS」，我把清单传给你。
+关注我，一起学 AI！
+
+Notes: open on the After at 0 s; "从这样……变成这样" = Before → After flip. CTA means Jasmine DMs the
+7-skill list to commenters. Do not call the After "better looking".
+
+## Original script (superseded)
 今天用 Claude 设计网站的时候，我发现一个很有趣的东西！
 Before 加入 Skills，做出来的网站是这样的。
 After 加入 Skills 之后，效果竟然变成这样！
