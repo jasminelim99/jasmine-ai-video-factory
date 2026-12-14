@@ -99,3 +99,6 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **排版:** zooms back out to the full page; then the real scroll plays for "全部都换了".
   - **Keyword pills:** the word being spoken is lime and earlier ones turn white; the pills are smaller and moved up to clear the caption.
   - Everything else is the same as v8.
+- **2026-12-14 reels_v10:** v9, plus a second detail zoom for "真实的客户流程".
+  - From "的" onward, the After AI-page card grows from its pair slot into a 1000x560 frame, and the Before card fades out.
+  - The frame then pans along the 4-step example flow and ends on "Appointment confirmed" (crop width 1200 px, pan x0 60→680).

@@ -207,8 +207,30 @@ async function render(t) {
   } else if (t < E(14.25)) {
     // "连AI方案这一页都变成真实的客户流程"
     div("top2", "top", "AI 方案页");
-    slot("ai_b", [[E(10.50), "b3", "wipe"]], t, X2, pairTop, W2, 0.35);
-    slot("ai_a", [[E(12.34), "a3", "wipe"]], t, X2, pairBot, W2, 0.4);
+    const zS = E(12.94);          // "真实的客户流程": zoom into the real customer flow
+    if (t < zS) {
+      slot("ai_b", [[E(10.50), "b3", "wipe"]], t, X2, pairTop, W2, 0.35);
+      slot("ai_a", [[E(12.34), "a3", "wipe"]], t, X2, pairBot, W2, 0.4);
+    } else {
+      // after card grows from its pair slot into a big frame, then pans along the 4 flow steps
+      const S0 = {x: X2, y: pairBot, w: W2, h: W2 * 0.625, x0: 0, y0: 0, cw: 1920};
+      const S1 = {x: 40, y: 592, w: 1000, h: 560, x0: 60, y0: 528, cw: 1200};
+      const S2 = Object.assign({}, S1, {x0: 680});
+      const mix = (a, b, q) => Object.fromEntries(Object.keys(a).map(k => [k, a[k] + (b[k] - a[k]) * q]));
+      const q1 = inOut((t - zS) / 0.36);
+      const q2 = inOut((t - (zS + 0.40)) / (E(14.08) - 0.04 - (zS + 0.40)));
+      const g = q2 > 0 ? mix(S1, S2, q2) : mix(S0, S1, q1);
+      const bc = card("ai_b", "b3", X2, pairTop, W2, 1, 1); bc.style.opacity = 1 - q1;
+      const z = el("aizoom", () => {
+        const d = document.createElement("div"); d.className = "card";
+        const im = document.createElement("img"); im.src = IMG.a3.src; d.appendChild(im);
+        const tg = document.createElement("div"); tg.className = "tag a"; tg.textContent = "装之后"; d.appendChild(tg);
+        return d;
+      });
+      const sc = g.w / g.cw;
+      Object.assign(z.style, {left: g.x + "px", top: g.y + "px", width: g.w + "px", height: g.h + "px", zIndex: 3});
+      Object.assign(z.firstChild.style, {width: (1920 * sc) + "px", left: (-g.x0 * sc) + "px", top: (-g.y0 * sc) + "px"});
+    }
   } else if (t < E(16.30)) {
     // "同样是Claude，Skills不同"
     div("top3", "top", "同样是 Claude");
