@@ -4,7 +4,7 @@
 > Combined from 2 reference Reels: `reference-analysis/ref-01.md` (AI Agent 有限公司, 79 s)
 > and `reference-analysis/ref-02.md` (5 Claude Code plugins, 61 s).
 > Part A = what both Reels share (numbers are the range across both).
-> Part B = where they differ: Jasmine picks one. Claude does not edit with this sheet until approved.
+> Part B = where they differ: decided by Jasmine (follow ref-01, Simplified Chinese, lime). Claude does not edit with this sheet until approved.
 
 Last approved: TBD
 
@@ -47,7 +47,7 @@ Last approved: TBD
 
 ## 6. Colors
 - Light warm off-white background (#F3F1ED / #EEE4E2) with soft glows
-- One saturated accent colour for highlights and active states (ref-01 lime #9BF634, ref-02 magenta #D92399)
+- One saturated accent colour for highlights and active states: lime #9BF634 (B8)
 - Near-black text on light; face footage natural and warm, no heavy grade
 
 ## 7. Audio
@@ -63,19 +63,19 @@ Last approved: TBD
 - Over-animated images; italic serif fonts; camera moves that don't serve the words; fake app screens
 - Pauses over 0.3 s; captions over 14 characters
 
-# Part B: Choose one (the Reels differ)
+# Part B: Decided (Jasmine, 2026-12-14): follow ref-01, with Simplified Chinese
 
-| # | Topic | Option A: ref-01 | Option B: ref-02 |
-|---|-------|------------------|------------------|
-| B1 | Caption background | Dark pill #333333 behind every caption | No pill; dark text on light / white on dark |
-| B2 | Highlight style | Key term in accent-coloured text | Key term in an accent box with white text |
-| B3 | English line under captions | Yes, every caption, ~26 px | No; English terms inline |
-| B4 | Chinese script | Traditional | Simplified (matches the project's Whisper output) |
-| B5 | Face on screen | 100 % (small circle on the right, 26 % width, during graphics) | ~30 %; graphics alone up to 18 s |
-| B6 | Cuts | 0 hard cuts; 0.3 to 0.5 s pastel wipes between sections | ~2 hard cuts per 10 s; light/dark section switches |
-| B7 | Background music | Continuous quiet bed, 7 to 10 dB under the voice | No bed (silence in pauses) |
-| B8 | Accent colour | Lime #9BF634 | Magenta #D92399 |
-| B9 | Section numbers | None | "01"-"05" (ref-02 uses italic serif: banned by your rules → upright sans) |
+| # | Topic | Rule |
+|---|-------|------|
+| B1 | Caption background | Dark charcoal pill #333333 behind every caption, fully rounded ends |
+| B2 | Highlight style | 1 key term in accent-coloured text (no box, no size change, no animation) |
+| B3 | English line under captions | Yes, every caption: white, ~26 px at 1080x1920, dark outline, sentence case |
+| B4 | Chinese script | **Simplified** |
+| B5 | Face on screen | 100 %: face card at the bottom (first 15 to 20 %), then a circle on the right, 26 % of width, centred at 65 % of height, 6 px white ring. Never off for more than 0.5 s |
+| B6 | Cuts | No hard cuts in the layout; jump cuts hidden under the same framing; 0.3 to 0.5 s pastel diagonal wipe between sections |
+| B7 | Background music | Continuous quiet bed, 7 to 10 dB under the voice (music source TBD) |
+| B8 | Accent colour | **Lime #9BF634**, highlight words only, 1 term per caption. Chosen over matcha #B8E986 because highlights must be bright |
+| B9 | Section numbers | Not used (ref-01 has none) |
 
 # Part C: Still to decide
 
@@ -90,3 +90,4 @@ Last approved: TBD
 |------|--------|-------------|
 | 2026-12-14 | Draft from ref-01 | Not approved |
 | 2026-12-14 | Combined draft from ref-01 + ref-02 | Not approved |
+| 2026-12-14 | Part B decided: ref-01 style, Simplified Chinese, lime #9BF634 | Jasmine (Part B only) |
