@@ -65,3 +65,8 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **Visuals:** `working/render/index.html`, captured frame by frame by `capture.js` with Playwright. The After scroll is a real recording of the live site.
   - **Cover:** `cover_v1.png` had the keyword clipped at the edges; `cover_v2.png` is the one to review.
 - **Deviations from the brand sheet:** no person on screen (B5); no music bed, because there is no licensed source yet (B7); the cover uses the Before/After cards in place of a person cut-out, and the kicker "Jasmine AI Solutions" is unapproved (Part C).
+- **2026-12-14 reels_v3** (internal check only): music added, but the mix came out at -12.9 LUFS, above the -14 target. Fixed in v4.
+- **2026-12-14 reels_v4**: v2 picture plus a music bed, mixed to -14.0 LUFS.
+  - **Music source:** a video Jasmine uploaded on 2026-12-14. Only its music-only stretch was used (7.8–21.7 s, located with Local Whisper), saved as `working/music/bgm_extract_7.8-21.7s.m4a` (gitignored).
+  - **Music bed:** looped once with a 0.6 s crossfade, faded out over the last 1.2 s, set at -23.5 LUFS (about 9.5 dB under the voice).
+  - **Licence:** the song's licence is not cleared. Posting with the IG music library is the safer route.
