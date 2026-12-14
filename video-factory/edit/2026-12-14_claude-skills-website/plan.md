@@ -87,3 +87,8 @@ After 加入 Skills 之后，效果竟然变成这样！
 ## Final (approved by Jasmine, 2026-12-14)
 - **Video:** `output/2026-12-14_claude-skills-website_reels_v8.mp4`
 - **Cover:** `output/2026-12-14_claude-skills-website_cover_v6.png` (for "Edit cover" in IG)
+- **2026-12-14 lead-magnet PDF:** `output/jasminelim99_7-claude-skills_website-prompt_v2.pdf`, A4, 2 pages, for Jasmine's DM sequence tool.
+  - **Content:** the same text as `cta-dm.md`.
+  - **Source:** `working/pdf/skills-guide.html`, exported with `make-pdf.js`.
+  - **Fonts:** 江城圆体 700W/400W, embedded. The 400W file comes from the npm package extracted in the scratchpad, so re-extract it in a new session.
+  - **v1 (no suffix):** the "安装指令" heading was orphaned at the bottom of page 1 and the PDF ran to 3 pages; v2 fixes both.
