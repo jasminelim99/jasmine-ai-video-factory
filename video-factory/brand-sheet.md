@@ -178,6 +178,52 @@ The final card holds for about 1 s.
 
 Copy them into the new project and change the scenes, the timeline and the images.
 
+# Part F: "茉莉AI创业 Day N" series (DRAFT, measured 2026-12-14; awaiting Jasmine's confirmation)
+
+From her own Day 3 and Day 4 posts (`reference-analysis/jasminelim99_day-*.md`). She wants future videos edited this way, with one industry layer added per episode.
+
+## F1. Format
+- She appears on camera. Handheld selfie hook in the first second.
+- Mix in real-life B-roll (work, clients, daily life) and screen material.
+- 20-35 s, 9:16.
+- Series title "茉莉AI创业DAY N" visible in the first 2 s.
+
+## F2. Story shape (one industry layer per episode)
+| Beat | Time | Layer |
+|---|---|---|
+| Contrarian or benefit hook | 0-2 s | Layer 1: pain or belief |
+| "以前我…" (her real situation) | ~2-8 s | Layer 1 |
+| "但是今天…" (what she built with AI) | ~8-18 s | Layer 3: method, shown on screen |
+| "原来…" (insight or result) | ~18-25 s | Layer 4: proof |
+| CTA with keyword | last 3 s | 留言「网站」 or 「自动化」 |
+
+## F3. Pacing (measured)
+- A cut every 2.5-3.3 s on average; faster (about 1 s) in B-roll lists.
+- Speech 5.9-6.2 characters per second.
+- Trim pauses to about 0.15-0.2 s (her posts have a 0.18-0.34 s median).
+
+## F4. Captions (her Day N style, measured)
+- Heavy white sans-serif with a thin black outline and shadow, no box.
+- Chunks of 2-6 characters.
+- At about 17-20 % of height over screens, about 80 % over selfies.
+- OPEN QUESTION: keep this style for Day N, or switch to the Part B style (#333 pill, 江城圆体, lime key term)?
+
+## F5. Screens
+Prefer clean screen recordings or captures with detail zooms (Part E4) over the phone filming the iPad. Keep her finger-pointing shots when they add realism.
+
+## F6. Audio
+- A continuous music bed only a few dB under the voice (her posts).
+- Mix to -14 LUFS.
+
+## F7. Mix with other content (Jasmine's plan, 2026-12-14)
+Per 10 posts:
+- 5-6 Day N videos: industry layer plus her story.
+- 2-3 teaching carousels: layers 2-3.
+- 1-2 personal-growth image notes.
+- Stories daily for cases.
+
+Monetised services: websites and automation.
+
 # Part C: Still to decide
 
 - Mock app screens (browser windows, task lists, terminals, comment boxes): both Reels use them;
@@ -201,3 +247,4 @@ Copy them into the new project and change the scenes, the timeline and the image
 | 2026-12-14 | Part E: AI-topic formula (voice-only edit, music bed, cover with photo) from the claude-skills-website video | Jasmine |
 | 2026-12-14 | Part E4: username button @jasminelim_99 on the end card | Jasmine |
 | 2026-12-14 | Part E4: detail zoom on spoken details; slower before/after comparisons (reels v10–v12) | Jasmine |
+| 2026-12-14 | Part F draft: Day N series style measured from her own Day 3/4 posts | Not yet approved |
