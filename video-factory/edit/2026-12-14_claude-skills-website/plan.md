@@ -70,3 +70,4 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **Music source:** a video Jasmine uploaded on 2026-12-14. Only its music-only stretch was used (7.8–21.7 s, located with Local Whisper), saved as `working/music/bgm_extract_7.8-21.7s.m4a` (gitignored).
   - **Music bed:** looped once with a 0.6 s crossfade, faded out over the last 1.2 s, set at -23.5 LUFS (about 9.5 dB under the voice).
   - **Licence:** the song's licence is not cleared. Posting with the IG music library is the safer route.
+- **2026-12-14 reels_v5**: v4 with `cover_v2.png` as the very first frame (1/30 s), so phones and IG show the cover as the default thumbnail. The audio is unchanged. Jasmine approved the v4 video.
