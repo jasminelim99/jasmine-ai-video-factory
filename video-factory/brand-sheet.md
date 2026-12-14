@@ -1,12 +1,12 @@
 # Brand Sheet: Personal IP Editing Style
 
-> **Status: DRAFT. Not yet approved.**
+> **Status: PROVISIONAL (暂定). Jasmine approved using this style for now (2026-12-14); Part C still open.**
 > Combined from 2 reference Reels: `reference-analysis/ref-01.md` (AI Agent 有限公司, 79 s)
 > and `reference-analysis/ref-02.md` (5 Claude Code plugins, 61 s).
 > Part A = what both Reels share (numbers are the range across both).
-> Part B = where they differ: decided by Jasmine (follow ref-01, Simplified Chinese, lime). Claude does not edit with this sheet until approved.
+> Part B = where they differ: decided by Jasmine (follow ref-01, Simplified Chinese, lime). Claude edits with Parts A and B; Part C items are asked in each edit plan.
 
-Last approved: TBD
+Last approved: 2026-12-14 (provisional)
 
 # Part A: Shared rules (both Reels)
 
@@ -91,3 +91,4 @@ Last approved: TBD
 | 2026-12-14 | Draft from ref-01 | Not approved |
 | 2026-12-14 | Combined draft from ref-01 + ref-02 | Not approved |
 | 2026-12-14 | Part B decided: ref-01 style, Simplified Chinese, lime #9BF634 | Jasmine (Part B only) |
+| 2026-12-14 | Style provisionally approved (暂定) | Jasmine |
