@@ -55,3 +55,13 @@ After 加入 Skills 之后，效果竟然变成这样！
 同样是 Claude，加入不同的 Skills，真的会带来不一样的效果。
 这是我今天学习 AI 的一个新发现！
 如果你也想了解更多 AI 工具和实际应用，记得关注我，我们一起学习 AI！
+
+## Render log
+
+- **2026-12-14 reels_v1** (internal check only): blank card for ~0.2 s at 4.0 s. Fixed in v2.
+- **2026-12-14 reels_v2**: first draft for review. 1080x1920, 30 fps, 22.56 s, -14.4 LUFS.
+  - **Audio:** 4 pauses shortened to about 0.15 s, plus the lead-in trimmed (see `working/render/cuts.json`). Light denoise (`afftdn`), then `loudnorm` to -14 LUFS.
+  - **Captions:** `working/render/timeline.json`. Timings are from Local Whisper (Base) word timings; the text follows the approved script. Base heard "靠/Sqs/扬" for "Claude/Skills/了".
+  - **Visuals:** `working/render/index.html`, captured frame by frame by `capture.js` with Playwright. The After scroll is a real recording of the live site.
+  - **Cover:** `cover_v1.png` had the keyword clipped at the edges; `cover_v2.png` is the one to review.
+- **Deviations from the brand sheet:** no person on screen (B5); no music bed, because there is no licensed source yet (B7); the cover uses the Before/After cards in place of a person cut-out, and the kicker "Jasmine AI Solutions" is unapproved (Part C).
