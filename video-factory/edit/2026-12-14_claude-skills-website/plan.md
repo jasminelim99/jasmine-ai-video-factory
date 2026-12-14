@@ -82,3 +82,4 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **New still:** re-shot the live home page with the animation paused at 3.5 s (eyes open, looking at camera) as `working/after/after-01_home_eyes-open.png`. The old still is kept.
   - **New scroll:** re-recorded with the same pause. Frames are in the scratchpad (`rec2/frames`): 1280x800 at 1.5x, 612 frames, 1.2 s hold, then an 18 s easeInOutCubic scroll over 9813 px.
   - **Video v7:** same edit and music as v6, with the eyes-open still and scroll, and `cover_v6.png` as the first frame.
+- **2026-12-14 reels_v8:** the end card now has a username button (@jasminelim_99) in place of the grey "Claude · Skills · 网站" line. Everything else is the same as v7.
