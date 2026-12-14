@@ -71,3 +71,9 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **Music bed:** looped once with a 0.6 s crossfade, faded out over the last 1.2 s, set at -23.5 LUFS (about 9.5 dB under the voice).
   - **Licence:** the song's licence is not cleared. Posting with the IG music library is the safer route.
 - **2026-12-14 reels_v5**: v4 with `cover_v2.png` as the very first frame (1/30 s), so phones and IG show the cover as the default thumbnail. The audio is unchanged. Jasmine approved the v4 video.
+- **2026-12-14 cover_v3 → v5:** Jasmine asked for her photo on the cover (brand sheet Part D).
+  - **Source photo:** `founder-original.jpg` from her website repo (`jasmine-ai-solutions`, `assets/images/`). Cropped to head and shoulders.
+  - **Cutout:** made without any model download. `working/render/founder-cutout.py` fits the backdrop colour, flood-fills the background from the edges, removes two enclosed backdrop pockets beside the neck, then feathers the edge. Output: `working/render/founder-cutout.png`.
+  - **v3:** her head covered "IL" in the keyword. **v4:** moved her down, but the clip left hard edges above the title card. **v5:** soft fade above the title card; this is the one to review.
+  - **Layout change:** the "7" icon slot now holds the Before/After pair in front of her chest.
+- **2026-12-14 reels_v6:** v4 with `cover_v5.png` as the first frame.
