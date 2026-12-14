@@ -220,7 +220,7 @@ Her own 剪映 effects are in `assets/sfx/day-n/` (see README). Use SFX only at 
 - Episode or vlog opening: `04_vlog-intro-a` or `05_vlog-intro-b`.
 - "以前我…" flashback: `03_kacha-shutter`, with the old photo or clip in a white frame.
 - A key point, or a sad moment: `02_shuidi-waterdrop`.
-- `01_unconfirmed`: ask Jasmine before using it.
+- Moving to the next story or section: `01_page-flip` (翻书).
 - Captions stay in F4 style; the reference's orange glow text is not used.
 
 ## F7. Mix with other content (Jasmine's plan, 2026-12-14)

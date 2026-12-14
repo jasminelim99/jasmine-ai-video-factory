@@ -6,7 +6,7 @@ File names follow Jasmine's own labels. These small files are force-added to git
 
 | File | Length | Sound | Use (confirmed by Jasmine, 2026-12-14) |
 |---|---|---|---|
-| 01_unconfirmed | 0.70 s | broadband noise burst with sharp clicks | not yet named by Jasmine |
+| 01_page-flip | 0.70 s | page flip (翻书) | moving to the next story or section |
 | 02_shuidi-waterdrop | 1.60 s | water drop (水滴声) | a key point, or a sad moment |
 | 03_kacha-shutter | 0.72 s | camera shutter "咔嚓" | flashback: "以前我…" |
 | 04_vlog-intro-a | 1.96 s | vlog opening sound | vlog / episode opening |
