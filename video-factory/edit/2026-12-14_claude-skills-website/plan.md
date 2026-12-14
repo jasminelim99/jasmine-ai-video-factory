@@ -77,3 +77,8 @@ After 加入 Skills 之后，效果竟然变成这样！
   - **v3:** her head covered "IL" in the keyword. **v4:** moved her down, but the clip left hard edges above the title card. **v5:** soft fade above the title card; this is the one to review.
   - **Layout change:** the "7" icon slot now holds the Before/After pair in front of her chest.
 - **2026-12-14 reels_v6:** v4 with `cover_v5.png` as the first frame.
+- **2026-12-14 reels_v7 + cover_v6:** Jasmine did not want the closed-eye cartoon on the After home page.
+  - **Cause:** the hero image on the live site is a looping animation (`assets/video/jasmine-mascot.mp4`), and the stills and scroll had caught closed-eye frames.
+  - **New still:** re-shot the live home page with the animation paused at 3.5 s (eyes open, looking at camera) as `working/after/after-01_home_eyes-open.png`. The old still is kept.
+  - **New scroll:** re-recorded with the same pause. Frames are in the scratchpad (`rec2/frames`): 1280x800 at 1.5x, 612 frames, 1.2 s hold, then an 18 s easeInOutCubic scroll over 9813 px.
+  - **Video v7:** same edit and music as v6, with the eyes-open still and scroll, and `cover_v6.png` as the first frame.
