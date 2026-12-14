@@ -11,3 +11,20 @@ File names follow Jasmine's own labels. These small files are force-added to git
 | 03_kacha-shutter | 0.72 s | camera shutter "咔嚓" | flashback: "以前我…" |
 | 04_vlog-intro-a | 1.96 s | vlog opening sound | vlog / episode opening |
 | 05_vlog-intro-b | 0.55 s | vlog opening sound (alternative) | vlog / episode opening |
+
+## Batch 2 (source/jasmine-jianying-sfx-batch2.mov, 26.1 s, uploaded 2026-12-14, no labels given)
+Cut at silence gaps. Names starting `guess-` are my reading of the spectrum, not heard. Rename once Jasmine labels them.
+
+| File | Length | Measured |
+|---|---|---|
+| 06_guess-rapid-clicks | 3.0 s | about 22 rapid transients |
+| 07_guess-short-tone | 0.23 s | short tone near 850 Hz |
+| 08_guess-long-tone | 0.86 s | tone near 790 Hz |
+| 09_guess-low-thud | 0.82 s | low energy near 65 Hz |
+| 10_guess-tiny-click | 0.27 s | quiet high click |
+| 11_guess-sparkle | 2.08 s | bright, about 3.7 kHz with harmonics |
+| 12_guess-big-boom | 1.06 s | loud sub-bass near 52 Hz |
+| 13_guess-pop | 0.16 s | short click near 900 Hz |
+| 14_guess-tick | 0.11 s | very short tick near 2.4 kHz |
+| 15_guess-bleep | 0.67 s | pure 1000 Hz tone (censor-bleep shape) |
+| 16_guess-whoosh | 0.79 s | noise swell peaking mid-way |
