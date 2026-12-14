@@ -2,7 +2,8 @@
 
 - Language: Chinese (Simplified captions) - to confirm
 - Target length: ~25 s - to confirm
-- Status: waiting for the talking-head video
+- Status: waiting for Jasmine's voice recording (audio only)
+- Review: Jasmine asked for a rendered draft (v1) to review instead of a written plan first
 
 ## Material
 - Before: `working/before/` (4 iPad screenshots, green editorial site)
@@ -11,8 +12,11 @@
   - `working/after/after-01_home.png`, `after-02_website-development.png`, `after-03_ai-solutions.png`,
     `after-04_about.png`: stills matching the 4 Before pages, for side-by-side
 - After (Jasmine's iPad recording, backup): `working/after/after_screen-recording.mp4` (16.7 s, needs iPad UI cropped)
-- Talking head: not received yet. Face shown as a small circle the whole video (Jasmine's request;
-  differs from brand sheet B5, which opens with the face card)
+- Voice: audio only (phone recording), not received yet
+- No person on screen in this video (Jasmine, 2026-12-14). Differs from brand sheet B5 (face 100 %)
+- Before/After: home pair (main, ~4 s), AI Solutions pair (main, ~3 s), Website and About pairs (~1 s each)
+- 7 skill names pop in one by one (0.2-0.3 s apart) on "After 加入 Skills"
+- Captions: 江城圆体 700W, Chinese only, #333333 pill, lime key term
 
 ## Skills used for the After site
 From `jasminelim99/jasmine-ai-solutions`, branch `claude/jasmine-ai-website-design-h1ulpb`, `.claude/skills/`:
