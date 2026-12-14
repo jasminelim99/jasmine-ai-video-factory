@@ -6,7 +6,11 @@
 
 ## Material
 - Before: `working/before/` (4 iPad screenshots, green editorial site)
-- After: `working/after/after_screen-recording.mp4` (16.7 s scroll, purple site, jasmine-ai-solutions.vercel.app)
+- After (clean, recorded by Claude from https://jasmine-ai-solutions.vercel.app/ on 2026-12-14, 1280x800 viewport at 1.5x):
+  - `working/after/after_clean-scroll_desktop.mp4`: full homepage scroll, 20.4 s, 1920x1200, 30 fps (use this)
+  - `working/after/after-01_home.png`, `after-02_website-development.png`, `after-03_ai-solutions.png`,
+    `after-04_about.png`: stills matching the 4 Before pages, for side-by-side
+- After (Jasmine's iPad recording, backup): `working/after/after_screen-recording.mp4` (16.7 s, needs iPad UI cropped)
 - Talking head: not received yet. Face shown as a small circle the whole video (Jasmine's request;
   differs from brand sheet B5, which opens with the face card)
 
