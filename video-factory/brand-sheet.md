@@ -74,7 +74,7 @@ Last approved: 2026-12-14 (provisional)
 | B5 | Face on screen | 100 %: face card at the bottom (first 15 to 20 %), then a circle on the right, 26 % of width, centred at 65 % of height, 6 px white ring. Never off for more than 0.5 s |
 | B6 | Cuts | No hard cuts in the layout; jump cuts hidden under the same framing; 0.3 to 0.5 s pastel diagonal wipe between sections |
 | B7 | Background music | Continuous quiet bed, 7 to 10 dB under the voice (music source TBD) |
-| B8 | Accent colour | **Lime #9BF634**, highlight words only, 1 term per caption. Chosen over matcha #B8E986 because highlights must be bright |
+| B8 | Accent colour | **Lime #9BF634**, the only accent colour (video and cover), highlight words only, 1 term per caption. Chosen over matcha #B8E986 (too soft) and gold #F5C451 |
 | B9 | Section numbers | Not used (ref-01 has none) |
 
 # Part D: Cover (Jasmine likes the @cindywanggo cover formula, 2026-12-14)
@@ -104,7 +104,6 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 - 3D objects (ref-02 knife, ref-01 "Easy" sticker): allowed, or "over-animated"?
 - Logo files and placement: TBD (assets/logos/ is empty)
 - Brand name for the cover kicker: TBD
-- Accent colour: keep lime #9BF634, or switch to gold #F5C451 to look less like @cindywanggo?
 - Music genre and source: TBD (no music files in the project)
 
 ## Change log
@@ -115,3 +114,4 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 | 2026-12-14 | Part B decided: ref-01 style, Simplified Chinese, lime #9BF634 | Jasmine (Part B only) |
 | 2026-12-14 | Style provisionally approved (暂定) | Jasmine |
 | 2026-12-14 | Part D cover formula added | Jasmine (likes it; draft) |
+| 2026-12-14 | Lime #9BF634 confirmed as the only accent colour | Jasmine |
