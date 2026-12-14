@@ -215,6 +215,14 @@ Prefer clean screen recordings or captures with detail zooms (Part E4) over the 
 - A continuous music bed only a few dB under the voice (her posts).
 - Mix to -14 LUFS.
 
+## F8. Sound effects (Jasmine asked for these, 2026-12-14; draft until she hears a sample)
+From `reference-analysis/ref-sfx-transitions.md`. Use SFX only at meaning changes, 2-4 per video, about 6-10 dB under the voice:
+- "以前我…": camera shutter "咔嚓", with the old photo or clip shown in a white frame.
+- "但是今天…": a short whoosh, optionally with a light-leak flash (0.3 s).
+- Hook text typed on screen: soft typing ticks (optional).
+- Captions stay in F4 style; the reference's orange glow text is not used.
+- SFX source: to be decided. Jasmine's own files, or simple ones made locally. Do not download SFX packs without asking.
+
 ## F7. Mix with other content (Jasmine's plan, 2026-12-14)
 Per 10 posts:
 - 5-6 Day N videos: industry layer plus her story.
@@ -249,3 +257,4 @@ Monetised services: websites and automation.
 | 2026-12-14 | Part E4: detail zoom on spoken details; slower before/after comparisons (reels v10–v12) | Jasmine |
 | 2026-12-14 | Part F draft: Day N series style measured from her own Day 3/4 posts | Not yet approved |
 | 2026-12-14 | Part F4 confirmed: Day N uses her white-with-outline captions, chunked to follow speech | Jasmine |
+| 2026-12-14 | Part F8 draft: transition SFX (shutter for flashback, whoosh for present) from ref-sfx-transitions | Requested by Jasmine; not yet heard |
