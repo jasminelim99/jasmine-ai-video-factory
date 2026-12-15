@@ -47,3 +47,4 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
 - v6 (2026-12-15): 24.4 s, -14.9 LUFS, v5 audio balance. Font kept (Jasmine: 字体 OK).
   - Opening shows the cake site while she says "做这个蛋糕网站我只花了两个小时" (she asked: the picture there should be the website; the cover stays her selfie, cover_v1).
   - Title "茉莉AI创业 DAY 5" types in letter by letter (0.05 s each, typing SFX); the hook line zooms in gently (0.82→1, 0.28 s) at 0.72 s.
+  - Jasmine approved v6 on 2026-12-15 ("这个版本我看了是 OK 的").
