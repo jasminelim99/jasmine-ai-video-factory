@@ -1,0 +1,93 @@
+{
+  "engine": "local-whisper (openai-whisper, offline)",
+  "model": "base",
+  "language": "zh",
+  "source": "/home/user/jasmine-ai-video-factory/video-factory/sources/2026-12-15_day-5-voiceover-cta-dm-cake.m4a",
+  "text": "如果你想要有这样子的一个网站,留言办告。",
+  "phrases": [
+    {
+      "start": 0.0,
+      "end": 2.46,
+      "text": "如果你想要有这样子的一个网站,"
+    },
+    {
+      "start": 2.82,
+      "end": 3.62,
+      "text": "留言办告。"
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.62,
+      "text": "如果你想要有这样子的一个网站,留言办告。",
+      "words": [
+        {
+          "text": "如果",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "text": "你想",
+          "start": 0.72,
+          "end": 1.06
+        },
+        {
+          "text": "要",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "text": "有",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "text": "这样",
+          "start": 1.42,
+          "end": 1.6
+        },
+        {
+          "text": "子",
+          "start": 1.6,
+          "end": 1.8
+        },
+        {
+          "text": "的",
+          "start": 1.8,
+          "end": 1.92
+        },
+        {
+          "text": "一个",
+          "start": 1.92,
+          "end": 2.06
+        },
+        {
+          "text": "网",
+          "start": 2.06,
+          "end": 2.22
+        },
+        {
+          "text": "站,",
+          "start": 2.22,
+          "end": 2.46
+        },
+        {
+          "text": "留言",
+          "start": 2.82,
+          "end": 2.98
+        },
+        {
+          "text": "办",
+          "start": 2.98,
+          "end": 3.3
+        },
+        {
+          "text": "告。",
+          "start": 3.3,
+          "end": 3.62
+        }
+      ]
+    }
+  ]
+}

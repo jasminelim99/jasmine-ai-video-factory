@@ -52,3 +52,7 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - Card text: "留言「网站」" (150 px) and "→ 我送你指令" (88 px), white with black outline, placed low over her body so it does not cover her face.
   - Each line zooms in gently (0.82→1); the second line starts 0.15 s after the first. The speech caption is hidden while the card shows.
   - A 叮 (08_ding-keypoint, +6 dB) plays at 22.14 s, mixed onto mix_v6 (alimiter level=0, so it does not auto-raise the mix). -14.8 LUFS overall.
+- v8 (2026-12-15): new CTA. Jasmine dropped "留言送指令" because yesterday's video was also "留言送清单". The CTA is now a sales lead: whoever DMs "蛋糕" gets a sales reply, not a freebie.
+  - Her new recording: sources/2026-12-15_day-5-voiceover-cta-dm-cake.m4a (4.7 s). Local Whisper heard "如果你想要有这样子的一个网站，留言办告"; she was asked to say "DM 我「蛋糕」", and the card follows that until she confirms.
+  - Cuts: working/audio/cuts_v4.json. Same v3 cuts up to 26.85 s, then the new line in place of "所以留言网站，我把指令发给你". 1.2x speed, same voice chain → voice_final_v4.wav.
+  - End card: "想要这样的网站？" from "这样子的一个网站", then "DM 我「蛋糕」" pops in with a 叮 (+6 dB). mix_v8: same recipe as v6, -14.7 LUFS. 24.7 s.
