@@ -30,7 +30,7 @@ html,body{margin:0;background:#000}
   <div id="title"><div id="tband" style="position:absolute;left:0;top:-60px;width:1080px;height:430px;background:radial-gradient(ellipse at center,rgba(0,0,0,.28),rgba(0,0,0,0) 70%);z-index:-1"></div><div id="t1" style="font-size:104px;min-height:130px">茉莉AI创业 DAY 5</div><div id="t2" style="font-size:62px;margin-top:34px;line-height:1.3">以前要几千块的网站<br>我2小时用AI做好</div></div>
   <div id="ctaCard" style="position:absolute;left:0;top:0;width:1080px;height:1920px;display:none;background:radial-gradient(ellipse 70% 22% at 50% 69%,rgba(0,0,0,.45),rgba(0,0,0,0) 100%)">
     <div id="cta1" style="position:absolute;left:0;width:1080px;top:1170px;text-align:center;font-family:Cap;font-weight:900;font-size:120px;color:#fff;-webkit-text-stroke:12px #111;paint-order:stroke fill;text-shadow:0 8px 20px rgba(0,0,0,.5)">想要这样的网站？</div>
-    <div id="cta2" style="position:absolute;left:0;width:1080px;top:1370px;text-align:center;font-family:Cap;font-weight:900;font-size:130px;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:0 8px 18px rgba(0,0,0,.5)">DM 我「蛋糕」</div>
+    <div id="cta2" style="position:absolute;left:0;width:1080px;top:1370px;text-align:center;font-family:Cap;font-weight:900;font-size:130px;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:0 8px 18px rgba(0,0,0,.5)">留言「蛋糕」</div>
   </div>
   <div class="cap" id="cap"></div>
   <div id="flash"></div>
@@ -50,7 +50,7 @@ const lerp=(a,b,t)=>a+(b-a)*t;
 const CAPS=[[0.00,'做这个蛋糕网站'],[1.14,'我只花了两个小时'],[2.48,'以前做网站'],[3.46,'需要找设计师'],[4.62,'需要等一两个月'],[5.98,'甚至还要'],[6.60,'花上几千块'],
 [7.78,'但是这边'],[8.50,'我只做了三件事'],[10.08,'第一'],[10.24,'把蛋糕店的资料'],[11.46,'丢给AI'],[12.18,'包括口味'],[13.12,'价钱'],[14.34,'甚至要提早'],[15.06,'几天预订'],
 [16.28,'第二'],[17.80,'照着这个'],[18.70,'法式甜点的'],[21.06,'设计风格'],[21.90,'来去设计'],[22.56,'第三'],[23.92,'加上购物车'],[24.96,'客人看完'],[25.58,'就可以直接下单'],
-[40.45,'如果你想要有'],[41.42,'这样子的一个网站'],[42.77,'DM 我「蛋糕」']];
+[40.45,'如果你想要有'],[41.42,'这样子的一个网站'],[42.77,'留言「蛋糕」']];
 const CAPO=CAPS.map(([t,s])=>[O(t),s]);
 const SPEECH_END=[[O(2.46),O(2.48)]]; // hide during title gap
 // screen views: image, list of [time, {x0,y0,cw}]
