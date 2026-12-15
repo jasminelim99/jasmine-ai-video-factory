@@ -2,12 +2,12 @@
 
 - Format: Day N series (brand-sheet Part F). Her own captions (white text with black outline, chunked to her speech) and her SFX (assets/sfx/day-n).
 - Length target: about 25 s.
-- Open item: fill in [X 小时] with the real time she spent.
+- Open item: fill in 两个小时 with the real time she spent.
 
 | # | 讲 | 画面 | 音效 |
 |---|---|---|---|
 | 1 | （不讲话） | 手机快速滑过做好的蛋糕店网站，1.5 秒 | |
-| 2 | "这个网站，我只花了 [X 小时]。" | 自拍 | 15 哔（讲完后） |
+| 2 | "这个网站，我只花了 两个小时。" | 自拍 | 15 哔（讲完后） |
 | 3 | （标题 茉莉AI创业 Day 5） | 自拍，或者打开电脑 | |
 | 4 | "以前做网站要找设计师、等一两个月，还要几千块。" | 旧照片或以前的画面，白框 | 3 咔嚓 |
 | 5 | "我只做了三件事。" | 自拍 | |

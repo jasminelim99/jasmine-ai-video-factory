@@ -12,11 +12,12 @@
 | 2025-01-09_broll-walking-selfie-outfit_IMG_8710.mov (5.2 s) | walking selfie, outfit | line 3 title "Day 5" |
 | 2025-01-13_broll-mirror-selfie-peace_IMG_8873.mov (10.2 s) | mirror selfie, peace sign | spare; save for future |
 | 2024-12-19_broll-wine-toast_IMG_7714.mov (12.2 s) | wine toast | line 9 ending (CTA) |
+| 2026-12-15_screenrec-ipad-open-melle-site-scroll.mov (9.5 s, 1920x1342, 120 fps) | iPad Safari: types the site address, opens it, scrolls home to footer | line 1 (finished site on a real device); not an AI-typing clip |
 
 Site screens: working/site/ (captured from melle-patisserie.vercel.app).
 
 ## Still needed
 - Her voice for the script: either the 3 talking selfies (lines 2, 5, 9) or one voice-over recording of the whole script, laid over the b-roll above.
 - 打字给 AI screen recording (line 6), or fall back to the menu page.
-- Real value for [X 小时].
+- [X 小时] = 两个小时 (Jasmine, 2026-12-15).
 - OK for line 8 (cart instead of WhatsApp).
