@@ -44,3 +44,6 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - SFX 5 dB louder than v3 (she found them too quiet).
 - v5 (2026-12-15): v4 remixed to match her Day 3 balance (she found v4's music too far under the voice, not blended).
   - Measured with the same method on both: Day 3 voice is about 10.0 dB above the music; v4 was 15.5 dB; v5 is 10.2 dB (music at 55% amplitude, about -5 dB). -14.9 LUFS.
+- v6 (2026-12-15): 24.4 s, -14.9 LUFS, v5 audio balance. Font kept (Jasmine: 字体 OK).
+  - Opening shows the cake site while she says "做这个蛋糕网站我只花了两个小时" (she asked: the picture there should be the website; the cover stays her selfie, cover_v1).
+  - Title "茉莉AI创业 DAY 5" types in letter by letter (0.05 s each, typing SFX); the hook line zooms in gently (0.82→1, 0.28 s) at 0.72 s.
