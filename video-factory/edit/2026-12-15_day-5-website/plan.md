@@ -56,3 +56,4 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - Her new recording: sources/2026-12-15_day-5-voiceover-cta-dm-cake.m4a (4.7 s). Local Whisper heard "如果你想要有这样子的一个网站，留言办告"; she was asked to say "DM 我「蛋糕」", and the card follows that until she confirms.
   - Cuts: working/audio/cuts_v4.json. Same v3 cuts up to 26.85 s, then the new line in place of "所以留言网站，我把指令发给你". 1.2x speed, same voice chain → voice_final_v4.wav.
   - End card: "想要这样的网站？" from "这样子的一个网站", then "DM 我「蛋糕」" pops in with a 叮 (+6 dB). mix_v8: same recipe as v6, -14.7 LUFS. 24.7 s.
+- v9 (2026-12-15): Jasmine asked to keep the new CTA voice line and cut its pauses too. The lead-in silence (0.45 s) is removed, and the 0.17 s pause after "网站" is cut to about 0.08 s (cuts_v5.json, voice_final_v5.wav, mix_v9.wav). No pause of 0.12 s or more is left after 19 s. 24.4 s, -14.7 LUFS.
