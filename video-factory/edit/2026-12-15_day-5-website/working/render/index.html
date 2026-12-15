@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/tmp/claude-0/s/674802076030/scratchpad/d5/cap900.css">
+<style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f3ebe3}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;display:none}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#shot{position:absolute;left:0;top:0;transform-origin:0 0}
+#pip{position:absolute;left:716px;top:1452px;width:320px;height:320px;border-radius:50%;overflow:hidden;border:9px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.28);display:none}
+#pip img{position:absolute;width:384px;height:683px;left:-50px;top:-170px}
+#bgblur{filter:blur(34px) brightness(.55) saturate(.8);transform:scale(1.15)}
+#pola{position:absolute;left:150px;top:300px;width:780px;height:1110px;background:#fff;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:rotate(-2.5deg)}
+#pola .in{position:absolute;left:28px;top:28px;width:724px;height:960px;overflow:hidden;border-radius:4px}
+#pola .in img{position:absolute;left:0;top:-160px;width:724px;height:1287px;filter:sepia(.28) saturate(.85)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#typ{position:absolute;left:40px;top:470px;width:1000px;height:823px;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(60,30,20,.22)}
+#typ img{width:1000px;height:823px}
+.cap{position:absolute;left:0;width:1080px;text-align:center;font-family:Cap;font-weight:900;font-size:86px;line-height:1.15;color:#fff;
+ -webkit-text-stroke:9px #111;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.45);letter-spacing:2px}
+#title{position:absolute;left:0;width:1080px;top:860px;text-align:center;font-family:Cap;font-weight:900;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:0 8px 18px rgba(0,0,0,.5);display:none}
+</style></head><body>
+<div id="stage">
+  <div class="layer" id="Lshot" style="display:block"><img id="shot"></div>
+  <div class="layer" id="Lvid"><img class="full" id="vid"></div>
+  <div class="layer" id="Lpast"><img class="full" id="bgblur"><div id="pola"><div class="in"><img id="pastimg"></div></div></div>
+  <div class="layer" id="Ltyp"><div id="typ"><img id="typimg"></div></div>
+  <div id="pip"><img id="pipimg"></div>
+  <div id="title"><div style="font-size:104px">茉莉AI创业 DAY 5</div><div style="font-size:66px;margin-top:34px">2小时做好一个蛋糕网站</div></div>
+  <div class="cap" id="cap"></div>
+  <div id="flash"></div>
+</div>
+<script>
+const FR='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/';
+const SITE='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-15_day-5-website/working/site/';
+const KEEP=[[0.10,2.46],[2.48,15.98],[16.24,20.55],[20.78,22.75],[22.98,26.92],[27.25,30.78]], GAP=0.70;
+function O(t){let acc=0;for(let i=0;i<KEEP.length;i++){const[a,b]=KEEP[i];if(t<a)return acc;if(t<=b)return acc+(t-a);acc+=b-a;if(i==0)acc+=GAP;}return acc;}
+const END=O(30.78)+0.6;
+const pad=n=>String(n).padStart(3,'0');
+const fr=(d,i,max)=>FR+d+'/f'+pad(Math.max(1,Math.min(max,i)))+'.jpg';
+const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
+const lerp=(a,b,t)=>a+(b-a)*t;
+// captions: [orig start, text, place] ; place 't' top (over screens) or 'b' bottom (over selfies)
+const CAPS=[[0.00,'做这个蛋糕网站'],[1.14,'我只花了两个小时'],[2.48,'以前做网站'],[3.46,'需要找设计师'],[4.62,'需要等一两个月'],[5.98,'甚至还要'],[6.60,'花上几千块'],
+[7.78,'但是这边'],[8.50,'我只做了三件事'],[10.08,'第一'],[10.24,'把蛋糕店的资料'],[11.46,'丢给AI'],[12.18,'包括口味'],[13.12,'价钱'],[14.34,'甚至要提早'],[15.06,'几天预订'],
+[16.28,'第二'],[17.80,'照着这个'],[18.70,'法式甜点的'],[21.06,'设计风格'],[21.90,'来去设计'],[22.56,'第三'],[23.92,'加上购物车'],[24.96,'客人看完'],[25.58,'就可以直接下单'],
+[27.08,'所以留言「网站」'],[28.78,'我把指令发给你']];
+const CAPO=CAPS.map(([t,s])=>[O(t),s]);
+const SPEECH_END=[[O(2.46),O(2.48)]]; // hide during title gap
+// screen views: image, list of [time, {x0,y0,cw}]
+const V=(x0,y0,cw)=>({x0,y0,cw});
+function view(keys,t){let k=keys[0];for(let i=0;i<keys.length-1;i++){const[a,va]=keys[i],[b,vb]=keys[i+1];if(t>=a&&t<b){const d=Math.min(0.45,b-a);const u=ease((t-(b-d))/d);return{x0:lerp(va.x0,vb.x0,u),y0:lerp(va.y0,vb.y0,u),cw:lerp(va.cw,vb.cw,u)};}} return keys[keys.length-1][1];}
+const $=id=>document.getElementById(id);
+async function setSrc(el,src){if(el.getAttribute('src')!==src){el.src=src;}if(!el.complete||!el.naturalWidth)await el.decode().catch(()=>{});}
+function show(id){for(const L of ['Lshot','Lvid','Lpast','Ltyp'])$(L).style.display=(L===id)?'block':'none';}
+async function shot(src,v){show('Lshot');const s=1080/v.cw;await setSrc($('shot'),src);$('shot').style.width=(1170*s)+'px';$('shot').style.transform=`translate(${-v.x0*s}px,${-v.y0*s}px)`;}
+const T={hook:O(0.10),title:O(2.46),past:O(2.48),but:O(7.78),one:O(10.08),flavor:O(12.18),early:O(14.34),two:O(16.28),french:O(18.70),three:O(22.56),cart:O(23.92),guest:O(24.96),cta:O(27.08)};
+async function render(t){
+  let pip=false, capPos='t';
+  $('title').style.display='none'; $('flash').style.opacity=0;
+  if(t<T.title){ // hook: fast scroll of finished site
+    const i=Math.round(lerp(0,150,ease(t/T.title*0.9+0.05)));
+    show('Lshot'); await setSrc($('shot'),SITE+'scroll_home/f'+pad(i)+'.jpg'); $('shot').style.width='1080px';$('shot').style.transform='translate(0,40px)';
+    pip=true;
+  } else if(t<T.past){ show('Lvid'); await setSrc($('vid'),fr('s8710',112+Math.round((t-T.title)*30),156)); $('title').style.display='block'; capPos='none';
+  } else if(t<T.but){ show('Lpast'); const i=10+Math.round((t-T.past)*30*0.95); await setSrc($('bgblur'),fr('s6017',i,147)); await setSrc($('pastimg'),fr('s6017',i,147));
+    const u=ease((t-T.past)/0.35); $('pola').style.transform=`rotate(-2.5deg) scale(${lerp(1.08,1,u)})`; $('flash').style.opacity=Math.max(0,0.85-(t-T.past)/0.18); capPos='b';
+  } else if(t<T.one){ show('Lvid'); await setSrc($('vid'),fr('s8669',100+Math.round((t-T.but)*30),203)); capPos='b';
+  } else if(t<T.flavor){ show('Ltyp'); await setSrc($('typimg'),fr('typing',52+Math.round((t-T.one)/(T.flavor-T.one)*62),114)); pip=true;
+    const u=ease((t-T.one)/0.3); $('typ').style.transform=`scale(${lerp(0.94,1,u)})`;
+  } else if(t<T.early){ await shot(SITE+'page_menu_full.png',view([[T.flavor,V(0,0,1170)],[T.flavor+1.3,V(20,1020,760)],[T.early,V(20,1020,760)]],t)); pip=true;
+  } else if(t<T.two){ await shot(SITE+'page_product_full.png',view([[T.early,V(0,1380,1170)],[T.early+0.9,V(0,2020,900)],[T.two,V(0,2020,900)]],t)); pip=true;
+  } else if(t<T.three){ await shot(SITE+'full_mobile.png',view([[T.two,V(0,0,1170)],[T.two+1.2,V(60,330,1050)],[T.french+0.6,V(60,330,1050)],[T.french+1.2,V(0,2350,1170)],[T.three,V(0,2450,1170)]],t)); pip=true;
+  } else if(t<T.cta){ let src=SITE+'cart_1_before.png'; if(t>=T.cart+0.1) src=SITE+'cart_2_click.png'; if(t>=T.cart+0.35) src=SITE+'cart_3_toast.png'; if(t>=T.guest+0.3) src=SITE+'page_cart_page.png';
+    await shot(src,V(0,0,1170)); $('shot').style.transform='translate(0,40px)'; pip=true;
+  } else { show('Lvid'); await setSrc($('vid'),fr('s7714',30+Math.round((t-T.cta)*30),365)); capPos='b'; }
+  // pip
+  $('pip').style.top=(t>=T.three&&t<T.cta)?'430px':'1452px';
+  $('pip').style.display=pip?'block':'none';
+  if(pip){ const n=Math.floor(t*30)%300; const i=n<150?20+n:20+300-n; await setSrc($('pipimg'),fr('s8669',i,203)); }
+  // caption
+  let txt=''; for(const[s,x] of CAPO){ if(t>=s-0.02) txt=x; }
+  if(capPos==='none'||t>=O(30.78)+0.4) txt='';
+  $('cap').textContent=txt; $('cap').style.top=(capPos==='b'?1500:300)+'px';
+  if(txt==='所以留言「网站」'||txt==='我把指令发给你'){ $('cap').style.top='1440px'; }
+}
+window.render=render; window.END=END; window.T=T; window.O=O;
+</script></body></html>

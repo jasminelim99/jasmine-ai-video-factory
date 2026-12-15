@@ -21,3 +21,12 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
 - Her voice for the script: either the 3 talking selfies (lines 2, 5, 9) or one voice-over recording of the whole script, laid over the b-roll above.
 - [X 小时] = 两个小时 (Jasmine, 2026-12-15).
 - OK for line 8 (cart instead of WhatsApp).
+
+## Render log
+- v1 (2026-12-15): 30.9 s, no music, -14.4 LUFS.
+  - Voice pauses trimmed (working/audio/cuts.json); 0.7 s gap after the hook for 哔 + title.
+  - Captions: Noto Sans SC Black (思源黑体), white with black outline, chunked to her speech. Chosen as the closest free match to her 剪映 font; the exact 剪映 font name is unknown.
+  - Title: "茉莉AI创业 DAY 5" plus subtitle "2小时做好一个蛋糕网站", mid-frame like her Day 3. The subtitle wording is mine, not approved.
+  - Face PiP (circle, bottom right) over all website screens, from IMG_8669. It is b-roll, so her lips do not match the voice.
+  - SFX: 15 哔, 03 咔嚓, 07 啵, 06 打字, 10 鼠标, 08 叮.
+  - The site shows no "提早几天预订" info, so that line shows the size options on the product page.
