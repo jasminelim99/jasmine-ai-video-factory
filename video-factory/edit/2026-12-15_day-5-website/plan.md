@@ -48,3 +48,7 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - Opening shows the cake site while she says "做这个蛋糕网站我只花了两个小时" (she asked: the picture there should be the website; the cover stays her selfie, cover_v1).
   - Title "茉莉AI创业 DAY 5" types in letter by letter (0.05 s each, typing SFX); the hook line zooms in gently (0.82→1, 0.28 s) at 0.72 s.
   - Jasmine approved v6 on 2026-12-15 ("这个版本我看了是 OK 的").
+- v7 (2026-12-15): v6 plus an end card for the last 2.2 s, from "我把指令发给你" to the end (Jasmine picked this from my upgrade list).
+  - Card text: "留言「网站」" (150 px) and "→ 我送你指令" (88 px), white with black outline, placed low over her body so it does not cover her face.
+  - Each line zooms in gently (0.82→1); the second line starts 0.15 s after the first. The speech caption is hidden while the card shows.
+  - A 叮 (08_ding-keypoint, +6 dB) plays at 22.14 s, mixed onto mix_v6 (alimiter level=0, so it does not auto-raise the mix). -14.8 LUFS overall.
