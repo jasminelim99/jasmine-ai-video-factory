@@ -212,7 +212,7 @@ From her own Day 3 and Day 4 posts (`reference-analysis/jasminelim99_day-*.md`).
 Prefer clean screen recordings or captures with detail zooms (Part E4) over the phone filming the iPad. Keep her finger-pointing shots when they add realism.
 
 ## F6. Audio
-- Jasmine's mix (2026-12-15): she sets voice 100 and music 20-30 in 剪映. Measured on her own Day 3 the result is voice about 10 dB above the music, which is the target (Day 5 v5). A plain -12 dB music cut (v4) was too far apart and did not blend. SFX clearly audible (v4 levels, +5 dB over v3).
+- Jasmine's mix (2026-12-15): she sets voice 100 and music 20-30 in 剪映. Measured on her own Day 3 the result is voice about 10 dB above the music, which is the target (Day 5 v5, approved by Jasmine 2026-12-15: "以后就照着这个 formula 去融合"). A plain -12 dB music cut (v4) was too far apart and did not blend. SFX clearly audible (v4 levels, +5 dB over v3).
 - A continuous music bed only a few dB under the voice (her posts).
 - Mix to -14 LUFS.
 
@@ -269,3 +269,4 @@ Monetised services: websites and automation.
 | 2026-12-14 | Part F4 confirmed: Day N uses her white-with-outline captions, chunked to follow speech | Jasmine |
 | 2026-12-14 | Part F8 draft: transition SFX (shutter for flashback, whoosh for present) from ref-sfx-transitions | Requested by Jasmine; not yet heard |
 | 2026-12-15 | F6: music 20-30 vs voice 100; SFX louder | Jasmine |
+| 2026-12-15 | F6 audio blend approved: voice ~10 dB over music (Day 5 v5) | Jasmine |
