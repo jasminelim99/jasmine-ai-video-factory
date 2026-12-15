@@ -233,6 +233,16 @@ Her own 剪映 effects are in `assets/sfx/day-n/` (see README). Use SFX only at 
 - A "哈？" reaction: `16_ha-reaction`.
 - Captions stay in F4 style; the reference's orange glow text is not used.
 
+## F9. Approved Day N format (Jasmine, 2026-12-15: "以后如果我要做 day series 的 IP video，你就帮我 save 这个 format")
+Template: Day 5 v10, `edit/2026-12-15_day-5-website/` (renderer `working/render/index.html`, audio steps in `plan.md`).
+- **Length and speed:** 22-26 s. Every pause of 0.15 s or more is cut to about 0.10 s, then the voice runs at 1.2x with her pitch kept. The pause rule also applies to any re-recorded line. She finds the pace of the steps "刚刚好".
+- **Opening (0-2 s):** show what the hook line is about (Day 5: the finished website), with face PiP. "茉莉AI创业 DAY N" types in letter by letter (0.05 s per character, `06_typing`). The hook line below zooms in gently (0.82→1 over about 0.3 s, "不用太夸张"). A soft dark shade sits behind the title. No extra gap or 哔 before the story.
+- **Cover:** her own selfie with the title (not the video's first frame).
+- **Body:** 以前 (b-roll) → 但是 (selfie b-roll) → three steps shown on real screens (screen recordings and site captures with slow zooms), with face circle PiP (320 px, white border).
+- **Captions:** F4, Noto Sans SC Black (思源黑体 Black), white with a black outline. Top over screens, low over selfies.
+- **CTA:** a keyword comment in her own voice, plus a big end card for the last 2-2.5 s. The card shows the question first ("想要这样的网站？"), then the keyword ("留言「蛋糕」") with a 叮. The card sits low, over her body, never over her face. Speech captions hide while it shows. Do not repeat the previous video's CTA type: a lead CTA ("留言「蛋糕」" → she DMs the commenter) is not the same as a freebie CTA ("留言送清单/指令").
+- **Audio:** F6 blend (voice about 10 dB over music, music volume 0.55 of her track, 1.3 s fade-out). SFX at meaning changes, clearly audible. -14 to -15 LUFS.
+
 ## F7. Mix with other content (Jasmine's plan, 2026-12-14)
 Per 10 posts:
 - 5-6 Day N videos: industry layer plus her story.
@@ -270,3 +280,4 @@ Monetised services: websites and automation.
 | 2026-12-14 | Part F8 draft: transition SFX (shutter for flashback, whoosh for present) from ref-sfx-transitions | Requested by Jasmine; not yet heard |
 | 2026-12-15 | F6: music 20-30 vs voice 100; SFX louder | Jasmine |
 | 2026-12-15 | F6 audio blend approved: voice ~10 dB over music (Day 5 v5) | Jasmine |
+| 2026-12-15 | F9: Day N IP video format approved (Day 5 v10 as template) | Jasmine |
