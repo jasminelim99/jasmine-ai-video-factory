@@ -9,7 +9,8 @@ html,body{margin:0;background:#000}
 #shot{position:absolute;left:0;top:0;transform-origin:0 0}
 #pip{position:absolute;left:716px;top:1452px;width:320px;height:320px;border-radius:50%;overflow:hidden;border:9px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.28);display:none}
 #pip img{position:absolute;width:384px;height:683px;left:-50px;top:-170px}
-#bgblur{filter:blur(34px) brightness(.55) saturate(.8);transform:scale(1.15)}
+#bgblur{filter:grayscale(1) brightness(.5) contrast(1.05)}
+.tag{position:absolute;left:140px;width:800px;text-align:center;font-family:Cap;font-weight:900;font-size:92px;color:#111;background:#fff;border-radius:22px;padding:22px 0;box-shadow:0 18px 44px rgba(0,0,0,.4);opacity:0}
 #pola{position:absolute;left:150px;top:300px;width:780px;height:1110px;background:#fff;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:rotate(-2.5deg)}
 #pola .in{position:absolute;left:28px;top:28px;width:724px;height:960px;overflow:hidden;border-radius:4px}
 #pola .in img{position:absolute;left:0;top:-160px;width:724px;height:1287px;filter:sepia(.28) saturate(.85)}
@@ -18,12 +19,12 @@ html,body{margin:0;background:#000}
 #typ img{width:1000px;height:823px}
 .cap{position:absolute;left:0;width:1080px;text-align:center;font-family:Cap;font-weight:900;font-size:86px;line-height:1.15;color:#fff;
  -webkit-text-stroke:9px #111;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.45);letter-spacing:2px}
-#title{position:absolute;left:0;width:1080px;top:860px;text-align:center;font-family:Cap;font-weight:900;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:0 8px 18px rgba(0,0,0,.5);display:none}
+#title{position:absolute;left:0;width:1080px;top:820px;text-align:center;font-family:Cap;font-weight:900;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:0 8px 18px rgba(0,0,0,.5);display:none}
 </style></head><body>
 <div id="stage">
   <div class="layer" id="Lshot" style="display:block"><img id="shot"></div>
   <div class="layer" id="Lvid"><img class="full" id="vid"></div>
-  <div class="layer" id="Lpast"><img class="full" id="bgblur"><div id="pola"><div class="in"><img id="pastimg"></div></div></div>
+  <div class="layer" id="Lpast"><img class="full" id="bgblur"><div class="tag" id="tag0" style="top:420px"></div><div class="tag" id="tag1" style="top:700px"></div><div class="tag" id="tag2" style="top:980px"></div></div>
   <div class="layer" id="Ltyp"><div id="typ"><img id="typimg"></div></div>
   <div id="pip"><img id="pipimg"></div>
   <div id="title"><div style="font-size:104px">茉莉AI创业 DAY 5</div><div style="font-size:66px;margin-top:34px">2小时做好一个蛋糕网站</div></div>
@@ -33,7 +34,7 @@ html,body{margin:0;background:#000}
 <script>
 const FR='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/';
 const SITE='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-15_day-5-website/working/site/';
-const KEEP=[[0.10,2.46],[2.48,15.98],[16.24,20.55],[20.78,22.75],[22.98,26.92],[27.25,30.78]], GAP=0.70;
+const KEEP=[[0.10,2.46],[2.48,15.98],[16.24,20.55],[20.78,22.75],[22.98,26.92],[27.25,30.78]], GAP=0.15;
 function O(t){let acc=0;for(let i=0;i<KEEP.length;i++){const[a,b]=KEEP[i];if(t<a)return acc;if(t<=b)return acc+(t-a);acc+=b-a;if(i==0)acc+=GAP;}return acc;}
 const END=O(30.78)+0.6;
 const pad=n=>String(n).padStart(3,'0');
@@ -57,14 +58,14 @@ async function shot(src,v){show('Lshot');const s=1080/v.cw;await setSrc($('shot'
 const T={hook:O(0.10),title:O(2.46),past:O(2.48),but:O(7.78),one:O(10.08),flavor:O(12.18),early:O(14.34),two:O(16.28),french:O(18.70),three:O(22.56),cart:O(23.92),guest:O(24.96),cta:O(27.08)};
 async function render(t){
   let pip=false, capPos='t';
-  $('title').style.display='none'; $('flash').style.opacity=0;
+  $('title').style.display='none';
   if(t<T.title){ // hook: fast scroll of finished site
     const i=Math.round(lerp(0,150,ease(t/T.title*0.9+0.05)));
     show('Lshot'); await setSrc($('shot'),SITE+'scroll_home/f'+pad(i)+'.jpg'); $('shot').style.width='1080px';$('shot').style.transform='translate(0,40px)';
-    pip=true;
-  } else if(t<T.past){ show('Lvid'); await setSrc($('vid'),fr('s8710',112+Math.round((t-T.title)*30),156)); $('title').style.display='block'; capPos='none';
-  } else if(t<T.but){ show('Lpast'); const i=10+Math.round((t-T.past)*30*0.95); await setSrc($('bgblur'),fr('s6017',i,147)); await setSrc($('pastimg'),fr('s6017',i,147));
-    const u=ease((t-T.past)/0.35); $('pola').style.transform=`rotate(-2.5deg) scale(${lerp(1.08,1,u)})`; $('flash').style.opacity=Math.max(0,0.85-(t-T.past)/0.18); capPos='b';
+    pip=true; $('title').style.display='block';
+  } else if(t<T.but){ show('Lpast'); const i=10+Math.round((t-T.title)*30*0.9); await setSrc($('bgblur'),fr('s6017',i,147)); capPos='b';
+    const tags=[[O(3.46),'找设计师'],[O(4.62),'等 1–2 个月'],[O(6.92),'花上几千块']];
+    for(let k=0;k<3;k++){const el=$('tag'+k);const d=t-tags[k][0];el.textContent=tags[k][1];el.style.opacity=d<0?0:Math.min(1,d/0.12);el.style.transform=`rotate(${[-3,2,-2][k]}deg) scale(${d<0?0.6:lerp(1.18,1,ease(d/0.18))})`;}
   } else if(t<T.one){ show('Lvid'); await setSrc($('vid'),fr('s8669',100+Math.round((t-T.but)*30),203)); capPos='b';
   } else if(t<T.flavor){ show('Ltyp'); await setSrc($('typimg'),fr('typing',52+Math.round((t-T.one)/(T.flavor-T.one)*62),114)); pip=true;
     const u=ease((t-T.one)/0.3); $('typ').style.transform=`scale(${lerp(0.94,1,u)})`;
