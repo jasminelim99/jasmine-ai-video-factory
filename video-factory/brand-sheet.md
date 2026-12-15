@@ -212,7 +212,7 @@ From her own Day 3 and Day 4 posts (`reference-analysis/jasminelim99_day-*.md`).
 Prefer clean screen recordings or captures with detail zooms (Part E4) over the phone filming the iPad. Keep her finger-pointing shots when they add realism.
 
 ## F6. Audio
-- Jasmine's mix rule (2026-12-15): voice at 100, music at 20-30 (剪映 volume scale), i.e. music about -12 dB (25%) under the voice. SFX clearly audible; v3 levels were too quiet, v4 is +5 dB.
+- Jasmine's mix (2026-12-15): she sets voice 100 and music 20-30 in 剪映. Measured on her own Day 3 the result is voice about 10 dB above the music, which is the target (Day 5 v5). A plain -12 dB music cut (v4) was too far apart and did not blend. SFX clearly audible (v4 levels, +5 dB over v3).
 - A continuous music bed only a few dB under the voice (her posts).
 - Mix to -14 LUFS.
 

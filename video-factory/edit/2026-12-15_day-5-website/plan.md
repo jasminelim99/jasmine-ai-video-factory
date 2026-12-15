@@ -42,3 +42,5 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - Music: assets/music/2026-12-15_day-5-bgm_from-jasmine.mov (instrumental, 35.6 s, sent by Jasmine), from 0 s, 1.3 s fade-out.
   - Her mix rule: voice 100, music 20-30 (剪映 volume). Music set to 25% amplitude (-12 dB) against the voice.
   - SFX 5 dB louder than v3 (she found them too quiet).
+- v5 (2026-12-15): v4 remixed to match her Day 3 balance (she found v4's music too far under the voice, not blended).
+  - Measured with the same method on both: Day 3 voice is about 10.0 dB above the music; v4 was 15.5 dB; v5 is 10.2 dB (music at 55% amplitude, about -5 dB). -14.9 LUFS.
