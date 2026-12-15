@@ -34,8 +34,9 @@ html,body{margin:0;background:#000}
 <script>
 const FR='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/';
 const SITE='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-15_day-5-website/working/site/';
-const KEEP=[[0.10,2.46],[2.48,15.98],[16.24,20.55],[20.78,22.75],[22.98,26.92],[27.25,30.78]], GAP=0.15;
-function O(t){let acc=0;for(let i=0;i<KEEP.length;i++){const[a,b]=KEEP[i];if(t<a)return acc;if(t<=b)return acc+(t-a);acc+=b-a;if(i==0)acc+=GAP;}return acc;}
+const KEEP=[[0.1, 2.46], [2.48, 9.99], [10.08, 14.15], [14.2, 15.96], [16.28, 16.67], [16.8, 19.67], [19.85, 20.5], [20.83, 22.7], [23.03, 23.65], [23.73, 26.85], [27.33, 27.76], [27.91, 30.11], [30.2, 30.78]], GAP=0.05, TEMPO=1.2;
+function O0(t){let acc=0;for(let i=0;i<KEEP.length;i++){const[a,b]=KEEP[i];if(t<a)return acc;if(t<=b)return acc+(t-a);acc+=b-a;if(i==0)acc+=GAP;}return acc;}
+function O(t){return O0(t)/TEMPO;}
 const END=O(30.78)+0.6;
 const pad=n=>String(n).padStart(3,'0');
 const fr=(d,i,max)=>FR+d+'/f'+pad(Math.max(1,Math.min(max,i)))+'.jpg';
@@ -65,9 +66,9 @@ async function render(t){
   } else if(t<T.one){ show('Lvid'); await setSrc($('vid'),fr('s8873',120+Math.round((t-T.but)*30),307)); capPos='b';
   } else if(t<T.flavor){ show('Ltyp'); await setSrc($('typimg'),fr('typing',52+Math.round((t-T.one)/(T.flavor-T.one)*62),114)); pip=true;
     const u=ease((t-T.one)/0.3); $('typ').style.transform=`scale(${lerp(0.94,1,u)})`;
-  } else if(t<T.early){ await shot(SITE+'page_menu_full.png',view([[T.flavor,V(0,0,1170)],[T.flavor+1.3,V(20,1020,760)],[T.early,V(20,1020,760)]],t)); pip=true;
-  } else if(t<T.two){ await shot(SITE+'page_product_full.png',view([[T.early,V(0,1380,1170)],[T.early+0.9,V(0,2020,900)],[T.two,V(0,2020,900)]],t)); pip=true;
-  } else if(t<T.three){ await shot(SITE+'full_mobile.png',view([[T.two,V(0,0,1170)],[T.two+1.2,V(60,330,1050)],[T.french+0.6,V(60,330,1050)],[T.french+1.2,V(0,2350,1170)],[T.three,V(0,2450,1170)]],t)); pip=true;
+  } else if(t<T.early){ await shot(SITE+'page_menu_full.png',view([[T.flavor,V(0,0,1170)],[T.flavor+0.8,V(20,1020,760)],[T.early,V(20,1020,760)]],t)); pip=true;
+  } else if(t<T.two){ await shot(SITE+'page_product_full.png',view([[T.early,V(0,1380,1170)],[T.early+0.6,V(0,2020,900)],[T.two,V(0,2020,900)]],t)); pip=true;
+  } else if(t<T.three){ await shot(SITE+'full_mobile.png',view([[T.two,V(0,0,1170)],[T.two+0.8,V(60,330,1050)],[T.french+0.4,V(60,330,1050)],[T.french+0.9,V(0,2350,1170)],[T.three,V(0,2450,1170)]],t)); pip=true;
   } else if(t<T.cta){ let src=SITE+'cart_1_before.png'; if(t>=T.cart+0.1) src=SITE+'cart_2_click.png'; if(t>=T.cart+0.35) src=SITE+'cart_3_toast.png'; if(t>=T.guest+0.3) src=SITE+'page_cart_page.png';
     await shot(src,V(0,0,1170)); $('shot').style.transform='translate(0,40px)'; pip=true;
   } else { show('Lvid'); await setSrc($('vid'),fr('s7714',30+Math.round((t-T.cta)*30),365)); capPos='b'; }

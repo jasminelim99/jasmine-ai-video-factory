@@ -35,3 +35,6 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - No 0.7 s gap, 哔, polaroid or 咔嚓. "以前…" is a plain colour clip (IMG_6017) with captions. "但是这边…" uses IMG_8873.
   - SFX: 05 vlog opening, 07 啵, 06 打字, 10 鼠标, 08 叮.
   - Cover: output/2026-12-15_day-5-website_cover_v1.png (first frame).
+- v3 (2026-12-15): 24.4 s, no music, -14.3 LUFS. Jasmine asked to cut the pauses and speed the voice to 1.2x.
+  - Every pause of 0.15 s or more is cut down to 0.10 s (working/audio/cuts_v3.json); then the voice runs at atempo 1.2, which keeps her pitch.
+  - Visuals and captions follow the new time map (renderer O() divides by the tempo); zoom moves shortened to fit.
