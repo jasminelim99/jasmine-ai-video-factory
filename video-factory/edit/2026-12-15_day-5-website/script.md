@@ -13,7 +13,7 @@
 | 5 | "我只做了三件事。" | 自拍 | |
 | 6 | "第一，把蛋糕店的资料丢给 AI：口味、价钱、要提早几天订。" | 屏幕录影：打字给 AI | 6 打字 |
 | 7 | "第二，叫它照法式甜点店的感觉来设计。" | 网站出来，放大配色和字体 | 10 鼠标 |
-| 8 | "第三，加一个 WhatsApp 按钮，客人看完直接下单。" | 手机按 WhatsApp 按钮 | 8 叮 |
+| 8 | "第三，加上购物车，客人看完直接下单。" | 网站画面：按 Add to Cart，跳出"已加入购物车"，再看购物车 | 8 叮 |
 | 9 | "我给 AI 的那段指令，留言「网站」，我直接发给你。" | 自拍 | |
 
 CTA delivery: commenters with 「网站」 get the website prompt by DM (existing prompt/PDF in edit/2026-12-14_claude-skills-website/cta-dm.md, adapt to the cake-shop prompt if needed).
@@ -21,6 +21,6 @@ CTA delivery: commenters with 「网站」 get the website prompt by DM (existin
 ## Footage to send
 1. Selfie: line 2 (2-3 takes), line 5, line 9 (2-3 takes). Say each line as one clip.
 2. Screen recording: typing the cake shop details to AI; the site appearing; clicking through the design.
-3. Phone: slowly scroll the finished site; tap the WhatsApp button.
+3. Site screens: captured by Claude from melle-patisserie.vercel.app (working/site/). The site has a cart, not a WhatsApp button, so line 8 now says 购物车 (pending Jasmine OK).
 4. "以前" picture: one old photo or old work clip.
 5. Optional life clips: coffee, opening the laptop, working at night.
