@@ -38,3 +38,7 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
 - v3 (2026-12-15): 24.4 s, no music, -14.3 LUFS. Jasmine asked to cut the pauses and speed the voice to 1.2x.
   - Every pause of 0.15 s or more is cut down to 0.10 s (working/audio/cuts_v3.json); then the voice runs at atempo 1.2, which keeps her pitch.
   - Visuals and captions follow the new time map (renderer O() divides by the tempo); zoom moves shortened to fit.
+- v4 (2026-12-15): v3 picture with her music. 24.4 s, -14.5 LUFS.
+  - Music: assets/music/2026-12-15_day-5-bgm_from-jasmine.mov (instrumental, 35.6 s, sent by Jasmine), from 0 s, 1.3 s fade-out.
+  - Her mix rule: voice 100, music 20-30 (剪映 volume). Music set to 25% amplitude (-12 dB) against the voice.
+  - SFX 5 dB louder than v3 (she found them too quiet).

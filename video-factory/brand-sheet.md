@@ -212,6 +212,7 @@ From her own Day 3 and Day 4 posts (`reference-analysis/jasminelim99_day-*.md`).
 Prefer clean screen recordings or captures with detail zooms (Part E4) over the phone filming the iPad. Keep her finger-pointing shots when they add realism.
 
 ## F6. Audio
+- Jasmine's mix rule (2026-12-15): voice at 100, music at 20-30 (剪映 volume scale), i.e. music about -12 dB (25%) under the voice. SFX clearly audible; v3 levels were too quiet, v4 is +5 dB.
 - A continuous music bed only a few dB under the voice (her posts).
 - Mix to -14 LUFS.
 
@@ -267,3 +268,4 @@ Monetised services: websites and automation.
 | 2026-12-14 | Part F draft: Day N series style measured from her own Day 3/4 posts | Not yet approved |
 | 2026-12-14 | Part F4 confirmed: Day N uses her white-with-outline captions, chunked to follow speech | Jasmine |
 | 2026-12-14 | Part F8 draft: transition SFX (shutter for flashback, whoosh for present) from ref-sfx-transitions | Requested by Jasmine; not yet heard |
+| 2026-12-15 | F6: music 20-30 vs voice 100; SFX louder | Jasmine |
