@@ -30,3 +30,8 @@ Site screens: working/site/ (captured from melle-patisserie.vercel.app).
   - Face PiP (circle, bottom right) over all website screens, from IMG_8669. It is b-roll, so her lips do not match the voice.
   - SFX: 15 哔, 03 咔嚓, 07 啵, 06 打字, 10 鼠标, 08 叮.
   - The site shows no "提早几天预订" info, so that line shows the size options on the product page.
+- v2 (2026-12-15): 30.4 s, no music, -14.3 LUFS. Jasmine asked to follow her original Day N flow.
+  - Opening: IMG_8669 selfie full-screen with "茉莉AI创业 DAY 5" and hook "以前要几千块的网站 / 我2小时用AI做好" (hook #1 of her two picks, chosen by Claude). Speech captions hidden while the title is up.
+  - No 0.7 s gap, 哔, polaroid or 咔嚓. "以前…" is a plain colour clip (IMG_6017) with captions. "但是这边…" uses IMG_8873.
+  - SFX: 05 vlog opening, 07 啵, 06 打字, 10 鼠标, 08 叮.
+  - Cover: output/2026-12-15_day-5-website_cover_v1.png (first frame).
