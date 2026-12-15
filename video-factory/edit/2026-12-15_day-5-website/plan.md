@@ -13,11 +13,11 @@
 | 2025-01-13_broll-mirror-selfie-peace_IMG_8873.mov (10.2 s) | mirror selfie, peace sign | spare; save for future |
 | 2024-12-19_broll-wine-toast_IMG_7714.mov (12.2 s) | wine toast | line 9 ending (CTA) |
 | 2026-12-15_screenrec-ipad-open-melle-site-scroll.mov (9.5 s, 1920x1342, 120 fps) | iPad Safari: types the site address, opens it, scrolls home to footer | line 1 (finished site on a real device); not an AI-typing clip |
+| 2026-12-15_screenrec-ipad-typing-to-claude.mp4 (12.9 s, silent) | iPad Claude app: dictates and sends "帮我做一个 AI 的网站" | line 6, cropped tight to the input box so the sidebar (other chat titles) is not shown |
 
 Site screens: working/site/ (captured from melle-patisserie.vercel.app).
 
 ## Still needed
 - Her voice for the script: either the 3 talking selfies (lines 2, 5, 9) or one voice-over recording of the whole script, laid over the b-roll above.
-- 打字给 AI screen recording (line 6), or fall back to the menu page.
 - [X 小时] = 两个小时 (Jasmine, 2026-12-15).
 - OK for line 8 (cart instead of WhatsApp).
