@@ -33,3 +33,13 @@
 **/.cache/
 .DS_Store
 video-factory/edit/2026-12-15_day-5-website/working/site/scroll_home/
+
+# Jasmine's own photos in sources/ stay local, like her videos (personal footage)
+sources/*.jpg
+sources/*.jpeg
+sources/*.JPG
+sources/*.JPEG
+sources/*.png
+sources/*.PNG
+sources/*.heic
+sources/*.HEIC
