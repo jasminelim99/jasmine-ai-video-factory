@@ -14,6 +14,19 @@
 家不只是可以回去的地方，也是让你重新找回自己的地方。
 你也是一个人在外地打拼吗？留言告诉我 🤍
 
+## Final script (Jasmine's own words, tidied; she approved it for recording on 2026-12-18)
+Format change: Jasmine will film it as a talking head (口播) and send the clips; the dad footage below is b-roll over it.
+其实我真的后悔没有早点回家。
+以前我爸爸一直叫我回 Sarawak，可是那时候我觉得，哎，KL 很多机会嘛，所以我还想 stay 在这边打拼。
+可是我发现，一个人在外面，家人都不在身边，每天就是烦业绩、烦 appointment，甚至还要学习怎么一个人在外地生存。
+很多时候，其实都是靠身边的朋友和贵人给我支持、点醒我，我才撑得下去。
+所以这次回来，爸爸看到我挺烦、挺焦虑的，他就跟我讲："不用烦啦，我年轻的时候也是这样走过来的。"
+那一刻，我整个人真的 calm down 了。
+原来不是我不够努力，是我太久没有让自己静下来，回到一个可以让我安心的地方。
+所以我觉得，家其实不只是一个可以回去的地方，而是让你重新找回自己的地方。
+如果今天你也是一个人在外面打拼，记得多回家充充电。
+- "烦钱" left out at her request. The question "你是不是也一个人在外面打拼？" goes in the IG caption, not the video.
+
 ## Footage (sources/, from Jasmine's album; 2026-12-17)
 | File | Length | What it shows |
 |---|---|---|
