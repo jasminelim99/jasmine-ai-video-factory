@@ -59,7 +59,7 @@ Ideas from real questions (use when they fit):
 3. 情况 2：客人要的资料，散在各个地方 / 价钱在 Story 精选，地址在 bio，作品在旧贴文里…… / 客人找不齐，就直接找下一家了。/ 👉 网站把所有资料放在同一个地方，一个链接全部看完。
 4. 情况 3：客人想先看作品，才会找上你 / 你只能拿出厚厚的 pamphlet，不然就是叫客人去 IG highlight 一个个看。/ 👉 有了网站，随便按一按，全部作品一次看完。
 5. 你中了几个？1 个：先把 IG 整理好就可以 / 2 个以上：你真的需要一个网站了
-6. (finished-site screenshots) 不懂技术也没关系。不限行业，2 小时帮你做好一个会带客人的网站。
+6. (finished-site screenshots) 不懂技术也没关系。不限行业，2 小时做好你的引流网站。
 7. CTA: 我现在正在免费帮 5 位老板做网站首页，喜欢才付费 🤍 想参加的话，留言「网站」
 - Notes: Google is not a signal (people find shops on Google Maps and IG, Jasmine). Spare idea "我帮老板做网站之前，一定会问的 5 个问题" → use as questions for the chosen owners or a Story.
 
