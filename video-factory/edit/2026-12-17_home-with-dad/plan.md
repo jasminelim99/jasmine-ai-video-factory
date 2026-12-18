@@ -55,3 +55,4 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - Title "真的后悔 / 没有早点回家" at the top during the hook. Captions Day N style at the bottom. No CTA card (personal story).
   - Cover: output/2026-12-17_home-with-dad_cover_v1.png (photo IMG_7908 + title).
   - Not used: IMG_4265 (dad in lift, shaky).
+- v3 (2026-12-18, output/2026-12-17_home-with-dad_reels_v3.mp4, 56.1 s): Jasmine asked for 1.2x ("我的声音很慢"). Same cuts and pictures, tempo 1.2 (working/cuts_v2.json, audio/mix_v2.wav, -14.3 LUFS).
