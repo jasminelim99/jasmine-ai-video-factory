@@ -23,7 +23,7 @@ Website line so far: layer 1 = Day 4, layers 3-4 = Day 5 (cake site). Layer 2 is
 | 2 | Reel | Website challenge, launch | 我要免费帮 5 位老板做网站，喜欢才付钱 (filming 2026-12-19; see "Website challenge" below) |
 | 3 | Carousel | Website layer 2 | 不是每个生意都需要网站，但有这 3 个情况就一定要 (her face on the cover; text below) |
 | 4 | Day 6 Reel | Property auto-reply, layer 1 | 做地产最怕的：客人半夜问，你早上才回，客人已经找别人了 |
-| 5 | Reel or carousel | From a real question | 电脑白痴也能用 AI 吗？ |
+| 5 | Reel or carousel | From a real question (owner side) | 老板，你不懂电脑，也可以有自己的网站 (suggested 2026-12-18, not yet confirmed; replaces "电脑白痴也能用 AI 吗？") |
 | 6 | Carousel | Property auto-reply, layer 2 | 地产经纪哪些事可以交给 AI，哪些一定要自己来 |
 | 7 | Day 7 Reel | Property auto-reply, layer 3 | 我帮地产朋友做的自动回复：问买/租、预算、区域、类型、时间 → 发房源/约看房 → 把整理好的资料交给经纪 |
 | 8 | Reel or post | Personal story (seasonal) | 年底回顾：2026 年我做的决定 (end of December) |
