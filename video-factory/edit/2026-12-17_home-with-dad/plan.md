@@ -64,3 +64,8 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - "calm down" → IMG_6892 night selfie
   - Not used: photo 2026-04-15 (Aricia booth).
   - Clients' faces are visible in the booth shots; told Jasmine.
+- v5 (2026-12-18, output/2026-12-17_home-with-dad_reels_v5.mp4, 56.6 s): Jasmine asked for a hook sound, transition effects (her sfx library) and fewer still photos at the end. working/cuts_v4.json, audio/mix_v3.wav (-14.2 LUFS).
+  - 0.45 s lead-in with 02 水滴声 (+4 dB) under the title before her voice.
+  - 03 咔嚓 on "以前我爸" (flashback, her label) with a light white flash.
+  - 11 transition (+6 dB, starts 0.32 s before the cut) plus a 0.26 s white flash at the section changes: into KL alone (src 12.2), 这次回来 (35.3), 所以我发现原来 (48.5), 所以我觉得 (57.7).
+  - Ending photos shortened and mixed with video: IMG_8999 (from 2 s) → photo 7908 (about 2.2 s) → IMG_4265 lift (dad, from 10.9 s) → photo 7748 (about 2.5 s). Asked her for home/dad clips to replace the two photos fully.
