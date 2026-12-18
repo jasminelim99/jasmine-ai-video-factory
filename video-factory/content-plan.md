@@ -21,7 +21,7 @@ Website line so far: layer 1 = Day 4, layers 3-4 = Day 5 (cake site). Layer 2 is
 |---|---|---|---|
 | 1 | Reel | Personal story | 真的后悔没有早点回家 (dad; final v10, posting 2026-12-18 evening) |
 | 2 | Reel | Website challenge, launch | 我要免费帮 5 位老板做网站，喜欢才付钱 (filming 2026-12-19; see "Website challenge" below) |
-| 3 | Carousel | Website layer 2 | 小生意只用 IG 够吗？IG、Linktree、自己的网站怎么选 (her face on the cover) |
+| 3 | Carousel | Website layer 2 | 不是每个生意都需要网站，但有这 3 个情况就一定要 (her face on the cover; text below) |
 | 4 | Day 6 Reel | Property auto-reply, layer 1 | 做地产最怕的：客人半夜问，你早上才回，客人已经找别人了 |
 | 5 | Reel or carousel | From a real question | 电脑白痴也能用 AI 吗？ |
 | 6 | Carousel | Property auto-reply, layer 2 | 地产经纪哪些事可以交给 AI，哪些一定要自己来 |
@@ -53,6 +53,16 @@ Ideas from real questions (use when they fit):
 - If few people sign up, approach shops directly (for example Miri wedding businesses), using the challenge as the reason to reach out.
 - Episodes: owner's problem → the preview → the owner's reaction. Wrap-up only with real results.
 
+## Carousel #3 text (Jasmine approved the content 2026-12-18; hook is my pick, not yet confirmed)
+1. Cover (her face): 不是每个生意都需要网站，但有这 3 个情况就一定要 👇
+2. 情况 1：一天至少来回十次一样的问题 / "有什么配套？""在哪里？""几点开？" / 👉 网站把答案放好，客人自己看，你不用一直回。
+3. 情况 2：客人要的资料，散在各个地方 / 价钱在 Story 精选，地址在 bio，作品在旧贴文里…… / 客人找不齐，就直接放弃了。/ 👉 网站把所有资料放在同一个地方，一个链接全部看完。
+4. 情况 3：客人想先看作品，才敢找你 / 你只能拿出厚厚的 pamphlet，不然就是叫客人去 IG highlight 一个个看。/ 👉 有了网站，随便按一按，全部作品一次看完。
+5. 你中了几个？1 个：先把 IG 整理好就可以 / 2 个以上：你真的需要一个网站了
+6. (finished-site screenshots) 不懂技术也没关系。我用 AI 帮小生意做网站，蛋糕店、婚礼、美容院，两个小时就做好。
+7. CTA: 我现在正在免费帮 5 位老板做网站首页，喜欢才付费 🤍 想参加的话，留言「网站」
+- Notes: Google is not a signal (people find shops on Google Maps and IG, Jasmine). Spare idea "我帮老板做网站之前，一定会问的 5 个问题" → use as questions for the chosen owners or a Story.
+
 ## Property auto-reply series: steps to a first sale
 1. Build a property demo, like the beauty and wedding demos.
 2. Show it in Stories with screen recordings.
@@ -75,3 +85,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-17 | "在家做工 vs 在 KL 租房做工" moved from post #4 to Stories (Jasmine: "touch 不太到" as a post); #4 is now "电脑白痴也能用 AI 吗？" | Jasmine (chat) |
 | 2026-12-18 | Added the website challenge Reel as #2, right after the dad Reel; later posts move down one | Jasmine (chat) |
 | 2026-12-18 | #1 dad Reel finished; challenge script updated with her line 3 (show finished sites by industry) and a per-site screen-recording list | Jasmine (chat) |
+| 2026-12-18 | #3 carousel replaced: "不是每个生意都需要网站，但有这 3 个情况就一定要" (old IG/Linktree topic dropped, Jasmine: hook not special). #5 to be replaced (topic not chosen yet) | Jasmine (chat) |
