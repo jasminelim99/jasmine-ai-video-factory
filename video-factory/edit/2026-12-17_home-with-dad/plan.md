@@ -42,5 +42,6 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
 - Voice: her voice memo, pauses cut. Speed about 1.0-1.1x (not the Day N 1.2x), leaving a short breath for emotion. To confirm with her.
 - Captions: Day N style (F4), white with a black outline, chunked to her speech.
 - Music: none in the render. She adds a soft track from the IG music library at 20-30 (copyright and reach, see 2026-12-15 talk).
+- Music update (2026-12-18): Jasmine sent her own track to use as background music instead. It came as a 60 s screen video of someone's property ad (Wangsa Maju poster); only its audio is used, saved as working/audio/bgm_from-jasmine_2026-12-18.m4a (gitignored). Local Whisper found no lyrics, so it looks instrumental. Mix it low under her voice, fade in and out. Caveat told to her: a track baked into the render gets no IG audio attribution and may be muted if it is copyrighted.
 - Cover: a selfie with dad plus "真的后悔没有早点回家", PNG.
 - Rough picture order: hook on the warmest selfie (IMG_8184 or IMG_7748) → "叫我回家 / 留在 KL" → "烦工作烦收入" → "跟爸爸分享烦恼" + his line over the karaoke laugh (IMG_1681) → "calm down" → ending over the trip selfies.
