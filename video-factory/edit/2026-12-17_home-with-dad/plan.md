@@ -73,3 +73,8 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - Only one transition (sound + flash) at 这次回来. Water drop, 咔嚓 and the lead-in removed.
   - Warm nostalgic grade on every shot (sepia .18, saturation .88, contrast .96, brightness 1.03) plus a soft warm vignette.
   - Waiting: she wants a different opening sound and a background ambience; asked her to export them from 剪映 (none in her library; nothing downloaded).
+- v7 (2026-12-18, output/2026-12-17_home-with-dad_reels_v7.mp4, 56.7 s): Jasmine: the grade made it look grey ("我不要"); she sent a clip of hook sounds (heartbeat, "噔") and a reference screen recording (sherminpun) for title animation and sfx timing. Changes (working/cuts_v6.json, audio/mix_v5.wav, -14.3 LUFS):
+  - Grade and vignette removed.
+  - 0.6 s lead-in: "噔" (assets/sfx/hook/h04, -12 dB) at 0 s and heartbeat (h02, -9 dB, fades out by about 2.7 s) under the title and first line. Which file is which is my reading; asked her to confirm.
+  - Hook title builds character by character from blurred/glowing to sharp (adapted from the reference; reference-analysis/sherminpun_ig-title-animation-screenrec.md).
+  - Still one transition (这次回来). Background ambience: none yet (not in her sounds).

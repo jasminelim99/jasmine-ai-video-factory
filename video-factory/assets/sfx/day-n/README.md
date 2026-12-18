@@ -27,3 +27,13 @@ File names follow Jasmine's own labels. These small files are force-added to git
 | 14_list-click-b | 0.11 s | click | items appearing on a slide or list |
 | 15_teaser-bleep | 0.67 s | bleep (哔/嘟) | after a highlight teaser at the start, before the video begins |
 | 16_ha-reaction | 0.79 s | "ha?" reaction | a "哈？" reaction moment |
+
+## Hook sounds (assets/sfx/hook/, from Jasmine's clip source_jasmine-hook-sfx_2026-12-18.mov, 19.3 s, 2026-12-18)
+Five sounds cut at the silent gaps. Jasmine said the clip has a heartbeat and a "噔" attention hit; the labels below are my reading of the audio, not yet confirmed by her.
+| File | Length | Sound (my reading) |
+|---|---|---|
+| h01 | 5.45 s | mid-range texture, decaying (unclear) |
+| h02 | 2.62 s | low repeated thumps, read as the heartbeat |
+| h03 | 1.90 s | high, crackly |
+| h04 | 3.70 s | very low, loud boom with long decay, read as the "噔" hit |
+| h05 | 0.95 s | short high click/hit |
