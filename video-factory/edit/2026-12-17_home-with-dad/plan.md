@@ -69,3 +69,7 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - 03 咔嚓 on "以前我爸" (flashback, her label) with a light white flash.
   - 11 transition (+6 dB, starts 0.32 s before the cut) plus a 0.26 s white flash at the section changes: into KL alone (src 12.2), 这次回来 (35.3), 所以我发现原来 (48.5), 所以我觉得 (57.7).
   - Ending photos shortened and mixed with video: IMG_8999 (from 2 s) → photo 7908 (about 2.2 s) → IMG_4265 lift (dad, from 10.9 s) → photo 7748 (about 2.5 s). Asked her for home/dad clips to replace the two photos fully.
+- v6 (2026-12-18, output/2026-12-17_home-with-dad_reels_v6.mp4, 56.1 s): Jasmine: too many transitions ("king king king，很烦"), the water drop and 咔嚓 didn't match, and she wants a whole-scene effect (both a picture filter and a background ambience). Changes (working/cuts_v5.json, audio/mix_v4.wav):
+  - Only one transition (sound + flash) at 这次回来. Water drop, 咔嚓 and the lead-in removed.
+  - Warm nostalgic grade on every shot (sepia .18, saturation .88, contrast .96, brightness 1.03) plus a soft warm vignette.
+  - Waiting: she wants a different opening sound and a background ambience; asked her to export them from 剪映 (none in her library; nothing downloaded).
