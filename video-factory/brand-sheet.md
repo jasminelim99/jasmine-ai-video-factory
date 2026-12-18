@@ -100,6 +100,8 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 
 # Part E: AI-topic formula (Jasmine, 2026-12-14)
 
+> **Status (Jasmine, 2026-12-18):** she will rarely use this tool-video formula; her face-on videos get clearly more views (the faceless SKILLS Reel got under 1,000). Her three formulas: Part F9 (Day N series), Part G (family / dad stories), Part E (AI tool videos, rarely).
+
 Jasmine: "以后我讲到 AI 的东西，就用这个 formula、音乐、editing format."
 Use this for every video about AI. Reference build: `edit/2026-12-14_claude-skills-website/` (reels_v12, cover_v6).
 
@@ -311,3 +313,4 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 | 2026-12-15 | F6 audio blend approved: voice ~10 dB over music (Day 5 v5) | Jasmine |
 | 2026-12-15 | F9: Day N IP video format approved (Day 5 v10 as template) | Jasmine |
 | 2026-12-18 | Part G: family / dad story Reel formula (dad Reel v10: 1.1x, heartbeat + 噔 hook, one transition, no filter, video not photos) | Jasmine |
+| 2026-12-18 | Part E marked as rarely used (face-on videos do better); three formulas listed | Jasmine |
