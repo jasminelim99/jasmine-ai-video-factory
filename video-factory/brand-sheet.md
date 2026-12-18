@@ -252,6 +252,35 @@ Per 10 posts:
 
 Monetised services: websites and automation.
 
+# Part G: Family / dad story Reels (approved by Jasmine, 2026-12-18)
+
+Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，剪辑方式、音乐，还有那个语音的 speed". Template: `edit/2026-12-17_home-with-dad/` v10 (renderer `working/render/index.html`, cuts `working/cuts_v9.json`, audio steps in `plan.md`).
+
+## G1. Script and voice
+- She writes the story in her own words; I only tidy it into how she talks (casual, "嘛/啦/啊", short lines). Her first try at my more written version "念起来很不顺".
+- She records a voice memo (no talking head needed). Captions follow what she actually said, not the script.
+- Pauses cut to about 0.22 s (gentler than Day N), with a longer breath kept after the dad's words (0.45 s) and before the ending line (0.40 s).
+- Voice speed **1.1x** (she tried 1.2x and found it too fast for a story; 1.0x felt slow).
+- About 60 s is fine for this type.
+
+## G2. Pictures
+- Moving footage of her face throughout; match each line to a real clip (KL work for "烦业绩 / 做工回家", working alone for "很烦很焦虑", friends for "朋友和贵人", dad clips for his words and the ending). No runs of still photos ("会让人家想 skip"); ask her for album clips when footage is short.
+- Open and close on the same warm shot of her with dad (v10: both waving).
+- No colour filter or vignette (the warm grade looked grey to her).
+
+## G3. Text
+- Hook title at the top for the first line, two lines (e.g. "真的后悔 / 没有早点回家"), white with black outline, building in character by character from blurred/glowing to sharp (adapted from the sherminpun reference).
+- Captions: F4 style at the bottom. No CTA card for personal stories.
+
+## G4. Sound
+- Hook: a 0.6 s lead-in with the "噔" boom (`assets/sfx/hook/h04`, -12 dB) and a heartbeat (`h02`, -9 dB, fading out by about 2.7 s) under the title.
+- Only **one** transition (sound `11_transition` + a short white flash) at the main turn of the story (v10: "这次回来"). More than one felt "king king king，很烦". No water drop or 咔嚓 here.
+- Music: her own track baked in at -15 dB under the voice (about -30 LUFS), fade in 0.8 s, fade out 1.9 s. Mix about -14 LUFS, alimiter level off.
+
+## G5. Cover and caption
+- Cover from a sharp photo of her with dad (not a video frame, which looked blurry), full-bleed 9:16, title at the bottom inside the 3:4 grid crop.
+- IG caption short: hook line, the dad's line in his words, one warm closing line (v10: "如果今天你也一个人在外面打拼，记得多回家充充电 🤍"). Don't retell the whole video; don't stack two questions.
+
 # Part C: Still to decide
 
 - Mock app screens (browser windows, task lists, terminals, comment boxes): both Reels use them;
@@ -281,3 +310,4 @@ Monetised services: websites and automation.
 | 2026-12-15 | F6: music 20-30 vs voice 100; SFX louder | Jasmine |
 | 2026-12-15 | F6 audio blend approved: voice ~10 dB over music (Day 5 v5) | Jasmine |
 | 2026-12-15 | F9: Day N IP video format approved (Day 5 v10 as template) | Jasmine |
+| 2026-12-18 | Part G: family / dad story Reel formula (dad Reel v10: 1.1x, heartbeat + 噔 hook, one transition, no filter, video not photos) | Jasmine |
