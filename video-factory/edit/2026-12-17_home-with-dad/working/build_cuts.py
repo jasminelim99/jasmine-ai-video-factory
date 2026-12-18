@@ -1,7 +1,9 @@
 # Builds the pause cuts, the time map and the caption list for the dad Reel (v1).
 import json
 SRC_END=70.83
-TEMPO=1.1
+import sys
+TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.1
+OUT=sys.argv[2] if len(sys.argv)>2 else "cuts_v1.json"
 # low-energy runs (>=0.16 s, 20 ms RMS below p10+8 dB) found in the voice memo
 RUNS=[(2.82,3.22),(5.44,6.1),(8.56,8.82),(9.76,9.94),(10.34,10.5),(14.94,15.12),(16.86,17.42),(19.46,19.9),(22.62,23.84),(27.16,27.5),(32.06,32.72),(33.66,33.94),(37.96,38.36),(40.1,40.58),(41.16,41.54),(43.24,44.2),(45.02,45.34),(46.1,46.26),(48.22,48.44),(48.84,49.06),(50.3,50.48),(57.4,57.68),(59.08,59.54),(65.24,65.88)]
 KEEP_PAUSE={ (43.24,44.2):0.45, (65.24,65.88):0.40 }  # breath after dad's words, before the ending
@@ -21,7 +23,7 @@ CAPS=[(0.00,'其实讲真的'),(0.92,'我后悔没有早点回家'),(2.90,'因�
 # visuals: (source-voice time, kind, file id, clip offset s)
 VIS=[(0.0,'v','8184',0.0),(5.5,'v','8669',0.0),(12.2,'v','8710',0.0),(17.1,'v','6017',0.0),(19.6,'v','8873',0.0),(27.2,'v','7714',0.0),
 (35.3,'v','8999',0.0),(40.3,'v','1681',0.0),(48.5,'v','7742',0.0),(53.6,'p','7908',0),(57.7,'p','7748',0),(62.2,'v','1681',11.0),(65.5,'v','8184',0.0)]
-json.dump({'keep':keep,'tempo':TEMPO,'caps':CAPS,'vis':VIS,'src_end':SRC_END},open('cuts_v1.json','w'),ensure_ascii=False,indent=1)
+json.dump({'keep':keep,'tempo':TEMPO,'caps':CAPS,'vis':VIS,'src_end':SRC_END},open(OUT,"w"),ensure_ascii=False,indent=1)
 def O(t):
     acc=0
     for a,b in keep:
