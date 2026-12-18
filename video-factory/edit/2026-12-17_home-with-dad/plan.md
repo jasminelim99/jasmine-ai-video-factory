@@ -80,3 +80,4 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - Still one transition (这次回来). Background ambience: none yet (not in her sounds).
 - v8 (2026-12-18, output/2026-12-17_home-with-dad_reels_v8.mp4): v7 at 1.1x (Jasmine: 1.2 sounds too fast, 1.1 better). working/cuts_v7.json, audio/mix_v6.wav (voice_v1).
 - v9 (2026-12-18, output/2026-12-17_home-with-dad_reels_v9.mp4): ending photos replaced with Jasmine's new clips: IMG_4252 dad walking a street at dusk ("回到一个可以让我安心的地方 / 所以我觉得") and IMG_8754 family basket-boat trip from 4.3 s ("家其实不只是…可以回去的地方"). Lift clip and both photos no longer used. working/cuts_v8.json, same audio as v8.
+- v10 (2026-12-18, output/2026-12-17_home-with-dad_reels_v10.mp4): opening and ending now IMG_7742 (her and dad waving; opening from 1.2 s at 0.75x so dad's wave is in the hook); IMG_8184 (raincoats) moved to "所以我发现原来". working/cuts_v9.json, same audio as v8.
