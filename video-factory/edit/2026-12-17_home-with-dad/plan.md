@@ -56,3 +56,11 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - Cover: output/2026-12-17_home-with-dad_cover_v1.png (photo IMG_7908 + title).
   - Not used: IMG_4265 (dad in lift, shaky).
 - v3 (2026-12-18, output/2026-12-17_home-with-dad_reels_v3.mp4, 56.1 s): Jasmine asked for 1.2x ("我的声音很慢"). Same cuts and pictures, tempo 1.2 (working/cuts_v2.json, audio/mix_v2.wav, -14.3 LUFS).
+- v4 (2026-12-18, output/2026-12-17_home-with-dad_reels_v4.mp4, 56.1 s): Jasmine sent KL work footage and selfies for "做工回家" and "很烦很焦虑", plus selfies to use later. Same voice and mix as v3 (1.2x); pictures in working/cuts_v3.json:
+  - "烦业绩" → booth clip IMG_7553 (with clients); "烦appointment" → photo 2026-04-18 booth (green top)
+  - "每天的生活就是" → photo 2026-11-21 booth (thinking); "做工回家" → photo 2026-07-01 Divine KLCC booth; "做工回家" → IMG_3990 walking under the arches
+  - "朋友和贵人" → IMG_7714 wine, then IMG_4152 party selfie
+  - "很烦很焦虑" → 2024-05-29 clip, working alone at a table
+  - "calm down" → IMG_6892 night selfie
+  - Not used: photo 2026-04-15 (Aricia booth).
+  - Clients' faces are visible in the booth shots; told Jasmine.
