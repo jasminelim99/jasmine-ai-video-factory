@@ -78,3 +78,4 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
   - 0.6 s lead-in: "噔" (assets/sfx/hook/h04, -12 dB) at 0 s and heartbeat (h02, -9 dB, fades out by about 2.7 s) under the title and first line. Which file is which is my reading; asked her to confirm.
   - Hook title builds character by character from blurred/glowing to sharp (adapted from the reference; reference-analysis/sherminpun_ig-title-animation-screenrec.md).
   - Still one transition (这次回来). Background ambience: none yet (not in her sounds).
+- v8 (2026-12-18, output/2026-12-17_home-with-dad_reels_v8.mp4): v7 at 1.1x (Jasmine: 1.2 sounds too fast, 1.1 better). working/cuts_v7.json, audio/mix_v6.wav (voice_v1).
