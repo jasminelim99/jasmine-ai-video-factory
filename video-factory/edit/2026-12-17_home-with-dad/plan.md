@@ -45,3 +45,13 @@ Format change: Jasmine will film it as a talking head (口播) and send the clip
 - Music update (2026-12-18): Jasmine sent her own track to use as background music instead. It came as a 60 s screen video of someone's property ad (Wangsa Maju poster); only its audio is used, saved as working/audio/bgm_from-jasmine_2026-12-18.m4a (gitignored). Local Whisper found no lyrics, so it looks instrumental. Mix it low under her voice, fade in and out. Caveat told to her: a track baked into the render gets no IG audio attribution and may be muted if it is copyrighted.
 - Cover: a selfie with dad plus "真的后悔没有早点回家", PNG.
 - Rough picture order: hook on the warmest selfie (IMG_8184 or IMG_7748) → "叫我回家 / 留在 KL" → "烦工作烦收入" → "跟爸爸分享烦恼" + his line over the karaoke laugh (IMG_1681) → "calm down" → ending over the trip selfies.
+
+## Edit log
+- 2026-12-18: Jasmine sent a voice memo instead of talking-head clips (sources/2026-12-18_voiceover-home-with-dad.m4a, 71.6 s). Local Whisper (base, zh) transcript in transcript/. Captions follow what she actually said (she ad-libbed "每天的生活就是做工回家，做工回家" and ended "记得回家多充充电"), with Whisper's homophone errors fixed by hand.
+- v1/v2 (output/2026-12-17_home-with-dad_reels_v2.mp4, 61.1 s; v1 had the end clipped 0.7 s early and was replaced before sending):
+  - Pauses cut to about 0.22 s (0.45 s kept after dad's words, 0.40 s before the ending); speed 1.1x; voice chain as Day 5, voice about -14 LUFS.
+  - Her music under the voice at -15 dB (about -30 LUFS), fade in 0.6 s, fade out 1.9 s. Mix -14.4 LUFS, peak -1.9 dBFS.
+  - Pictures (voice line → clip): hook + "爸叫我回砂拉越" → IMG_8184 with dad; "KL 很多机会" → IMG_8669 mall; "一个人在外面" → IMG_8710 walking (from 2.9 s, 0.55x, where her face shows); "烦业绩" → IMG_6017 showroom; "学习一个人生存 / 做工回家" → IMG_8873 mirror; "朋友和贵人" → IMG_7714 wine toast; "这次回来" → IMG_8999 with dad; dad's words + "calm down" → IMG_1681 karaoke; "不是我不够努力" → IMG_7742 trip; "安心的地方" → photo IMG_7908; "所以我觉得" → photo IMG_7748 (landscape, shown whole over a blurred fill); "重新找回自己" → karaoke from 11 s; ending → IMG_8184 again.
+  - Title "真的后悔 / 没有早点回家" at the top during the hook. Captions Day N style at the bottom. No CTA card (personal story).
+  - Cover: output/2026-12-17_home-with-dad_cover_v1.png (photo IMG_7908 + title).
+  - Not used: IMG_4265 (dad in lift, shaky).
