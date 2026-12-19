@@ -6,7 +6,7 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 - Personal stories and achievements with her face get the most views: FLP top performer 5,550, the dad post 3,938, "回砂拉越反而更有效率" 3,821, Day 1 2,837.
 - Day N episodes with her face are steady at about 2,200-2,300.
 - Faceless AI-tool posts are the weakest: SKILLS 847, "淘汰你的不是AI" 802.
-- Dad Reel "真的后悔没有早点回家" (posted 2026-12-18, insights 2026-12-19 21:51, about 1 day): 3,503 views (IG 2,758 + FB 745), 51% more plays than her last 5 Reels, 75.8% non-followers. 67 likes, 1 comment, 6 shares, 2 reposts, 5 saves. Watch time 9h34m, so about 10 s average on a 62 s Reel. Profile activity 2. Account, 19 Nov-18 Dec: 48.5K views, 624 interactions, 34 new followers. Reading: stories reach new people but few stay to the end or visit the profile; keep stories shorter (about 40 s) and use Day N / challenge posts to turn reach into leads.
+- Dad Reel "真的后悔没有早点回家" (posted 2026-12-18, insights 2026-12-19 21:51, about 1 day): 3,503 views (IG 2,758 + FB 745), 51% more plays than her last 5 Reels, 75.8% non-followers. 67 likes, 1 comment, 6 shares, 2 reposts, 5 saves. Watch time 9h34m, so about 10 s average on a 62 s Reel. Profile activity 2 (actions on her profile: visits, follows or link taps). Sources: Feed 48.9%, Reels tab 41.3%, Stories 4.5%, Explore 4.3%, Profile 0.7%; 1,815 viewers. Account, 19 Nov-18 Dec: 48.5K views, 624 interactions, 34 new followers. Reading: stories reach new people but few stay to the end or visit the profile; keep stories shorter (about 40 s) and use Day N / challenge posts to turn reach into leads.
 - So every post shows her face. Personal stories bring reach; Day N carries the business layers; Stories carry trust and inquiries.
 
 ## Positioning
