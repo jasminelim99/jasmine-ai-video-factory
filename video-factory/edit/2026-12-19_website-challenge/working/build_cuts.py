@@ -5,7 +5,7 @@ P=json.load(open(sys.argv[1]))  # pauses.json
 OUT=sys.argv[2]
 # take id, in, out (seconds in the take), extra cuts [(a,b)] removed entirely
 TAKES=[('9421',0.00,11.30,[]),
-       ('9424',0.00,8.20,[(0.745,1.80)]),   # drop "的第五天" -> "茉莉AI创业，我最近..."
+       ('9424',1.80,8.20,[]),   # v2: starts at "我最近" (Jasmine cut "茉莉AI创业的第五天" on 2026-12-19)
        ('9425',0.00,6.92,[]),
        ('9431',0.00,4.98,[]),
        ('9430',7.20,26.96,[]),

@@ -69,7 +69,7 @@ html,body{margin:0;background:#000}
 // All times are output seconds (the base video is already cut and sped to 1.2x; see working/audio/cuts_v1.json).
 const FR='/tmp/claude-0/s/674802076030/scratchpad/d6/fr/';
 const SITE='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-15_day-5-website/working/site/scroll_home/';
-const NF=1192, END=39.70+0.35;
+const NF=1192, END=39.70+0.35-0.621;
 const pad=(n,k)=>String(n).padStart(k,'0');
 const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
 const lerp=(a,b,t)=>a+(b-a)*t;
@@ -87,7 +87,9 @@ function show(id){for(const L of ['Lvid','Lsite','Lcards','Lsplit','Lproc'])$(L)
 const frame=t=>FR+'f'+pad(Math.max(1,Math.min(NF,Math.round(t*30)+1)),4)+'.jpg';
 const LEAD=0.35;
 async function render(t0){
-  const lead=t0<LEAD; const t=Math.max(0,t0-LEAD);
+  const lead=t0<LEAD; const tr=Math.max(0,t0-LEAD);
+  // v9: Jasmine cut "茉莉AI创业" (old timeline 8.600-9.221 s); times below stay on the old timeline
+  const SKIP0=8.600, SKIP=0.621; const t=tr<SKIP0?tr:tr+SKIP;
   let pip=false, capPos='b';
   // picture
   if(t>=T.site && t<T.cards){ show('Lsite'); const i=Math.round(lerp(0,200,ease((t-T.site)/(T.cards-T.site)))); await setSrc($('shot'),SITE+'f'+pad(i,3)+'.jpg'); $('shot').style.transform='translate(-45px,40px)'; pip=true; capPos='t';
