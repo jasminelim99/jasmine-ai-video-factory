@@ -12,3 +12,24 @@
 | Offer: 免费帮你做一个首页。你喜欢才付钱，不喜欢没有关系。砂拉越或者是西马都可以。 | IMG_9425 | IMG_9425 | only take |
 | Condition + how to join | IMG_9430, IMG_9431 | 9431 for the condition (0-5 s), 9430 from "如果有想要参加这个challenge的老板们" (7.1 s) to the end | 9431's condition line is cleaner ("这次的小小条件…录下来…分享在IG"); 9430's join part is cleaner ("想要参加" vs 9431's "想要follow去参加") and ends with "公布在IG" |
 | Bye: 拜拜，我们下集见 | IMG_9432 | IMG_9432 | only take |
+
+## Jasmine's answers (2026-12-19)
+- 3 owners is final (her video says 3). It is **Day 6** (Day 5 was the cake website); content-plan.md updated.
+
+## Edit (F9 Day N format, talking head)
+- Cuts: `working/build_cuts.py` → `working/audio/cuts_v1.json`. Pauses found by `working/pauses.py` (20 ms RMS, p10+8 dB, ≥0.15 s) are cut to about 0.10 s.
+- "的第五天" is cut out of IMG_9424 (0.745-1.80 s), so she says "茉莉AI创业，我最近在用AI…"; the typed title shows "茉莉AI创业 DAY 6". Checked with Local Whisper: no "第五天" left.
+- Take loudness matched to about -26 LUFS before the cut (the hook take is closer to the phone and 4 dB louder).
+- `working/build_base.py`: trims video and voice together (jump cuts), concat, then 1.2x (setpts + atempo). The base video stays in the scratchpad (rebuildable).
+- `working/build_mix.sh`: voice chain highpass 80 → afftdn → loudnorm -14; her Day 5 music (assets/music, 35.6 s) played twice with a 1 s crossfade to cover 39.7 s, at 0.55, 1.3 s fade-out; SFX: 06 typing (title), 07 啵 ("喜欢才付钱" line), 10 mouse click (website), 13 list clicks (4 site cards, 4 join steps), 08 叮 ("抽出 3 位老板").
+- Picture (`working/render/index.html`):
+  - 0-5.2 s: her face, title "茉莉AI创业 DAY 6" types in; "免费帮 3 位老板做网站" zooms in at 0.72 s; "喜欢才付钱" pops at 4.12 s with 啵.
+  - "我最近在用AI帮小生意做网站": Melle Pâtisserie scroll (Day 5 capture) with her live face in the circle.
+  - "不限任何的行业…": the four real site previews from jasmine-ai-solutions.vercel.app (wedding, CoolAir, beauty, Melle; `working/site/`), each with an industry label.
+  - Gentle 1.08 punch-in on alternate sections to soften the jump cuts.
+  - Join steps build as a checklist at the top (Follow 我 / Tag 一位朋友 / 留言你做什么生意 / Repost 到你的 Story) and stay to the end.
+  - End card from "我就是会抽出": "12月27日" then "抽出 3 位老板" with 叮.
+- To check with Jasmine: whether she says "tag 一位朋友" (Whisper heard "上位/三位"); the wedding/beauty screen recordings she offered could replace the still previews.
+
+## Render log
+- v1 (2026-12-19): 39.7 s, -14.9 LUFS, peak -1.9 dBFS.
