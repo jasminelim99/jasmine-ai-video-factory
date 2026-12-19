@@ -220,6 +220,7 @@ Prefer clean screen recordings or captures with detail zooms (Part E4) over the 
 
 ## F8. Sound effects (uses confirmed by Jasmine, 2026-12-14; draft until she hears a sample)
 Her own 剪映 effects are in `assets/sfx/day-n/` (see README). Use SFX only at meaning changes, 2-4 per video, about 6-10 dB under the voice.
+- **Opening attention sound, every Reel (Jasmine, 2026-12-19: "改天的开头也要这么大声")**: the first hit is as loud as her voice (her "80-100 volume"), not 6-10 dB under. Day 6 v12 recipe: h01 compressed (threshold -30 dB, ratio 6), +26 dB, 60 ms in, fade from 0.55 s over 0.8 s. Other SFX keep the 6-10 dB rule.
 - Episode or vlog opening: `04_vlog-intro-a` or `05_vlog-intro-b`.
 - "以前我…" flashback: `03_kacha-shutter`, with the old photo or clip in a white frame.
 - A key point, or a sad moment: `02_shuidi-waterdrop`.
@@ -353,3 +354,4 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 | 2026-12-18 | Part G: family / dad story Reel formula (dad Reel v10: 1.1x, heartbeat + 噔 hook, one transition, no filter, video not photos) | Jasmine |
 | 2026-12-18 | Part E marked as rarely used (face-on videos do better); three formulas listed | Jasmine |
 | 2026-12-19 | F10: talking-head Day N / challenge Reel formula (Day 6 v10 + cover v3: heavy 叮 h01 opening, 2-6 character captions, pictures for every information line, own site for process, map for places, static music blend, smiling-at-camera cover with a 2-line title) | Jasmine |
+| 2026-12-19 | F8: the opening attention sound of every Reel is as loud as her voice (Day 6 v12 level) | Jasmine |
