@@ -22,7 +22,7 @@ Website line so far: layer 1 = Day 4, layers 3-4 = Day 5 (cake site). Layer 2 is
 | # | Format | Type / layer | Topic |
 |---|---|---|---|
 | 1 | Reel | Personal story | 真的后悔没有早点回家 (dad; final v10, posting 2026-12-18 evening) |
-| 2 | Day 6 Reel | Website challenge, launch | 免费帮 3 位老板做网站，喜欢才付钱 (filmed 2026-12-19; lucky draw 27 Dec; see "Website challenge" below) |
+| 2 | Day 6 Reel | Website challenge, launch | 免费帮 3 位老板做网站，喜欢才付钱 (filmed and posted 2026-12-19; lucky draw 27 Dec; see "Website challenge" below) |
 | 3 | Carousel | Website layer 2 | 不是每个生意都需要网站，但有这 3 个情况就一定要 (her face on the cover; text below) |
 | 4 | Day 7 Reel | Property auto-reply, layer 1 | 做地产最怕的：客人半夜问，你早上才回，客人已经找别人了 |
 | 5 | Reel or carousel | From a real question (owner side) | 老板，你不懂电脑，也可以有自己的网站 (suggested 2026-12-18, not yet confirmed; replaces "电脑白痴也能用 AI 吗？") |
