@@ -37,6 +37,34 @@ Challenge episodes (one Reel per chosen business) slot in between these as the p
 Ideas from real questions (use when they fit):
 - "我表姐问我：你到底在做什么？" → a one-line explanation in business-owner terms
 
+## Copy structure for every script (Jasmine approved 2026-12-19)
+
+From the Xiaohongshu mentor's two videos (see `reference-analysis/xhs-mentor_search-traffic.md`).
+Use it for every teaching or selling script (Day N, carousels, AIGC). Personal story Reels keep
+brand-sheet Part G, but still open on a problem the viewer has and end on one clear CTA.
+
+1. 钩子: name the topic + 「真相」/「很多老板都做错」
+2. 痛点: the mistake the owner is making now, in their own words
+3. 反转: say the common belief is wrong; give the new view
+4. 例子: one real trade, one real person, one real moment (e.g. a WhatsApp at 11 pm)
+5. 金句: one line easy to remember and screenshot
+6. 证据: a real case; small numbers are fine. Never invent results; leave it out until there is one
+7. 总结: three short steps
+8. CTA: 「如果你也 ___」 → something free → one action (comment a keyword / DM / follow)
+
+Topics start from the owner's problem, not from the AI tool.
+
+| # | 钩子 / 痛点 | 反转 / 金句 | CTA |
+|---|---|---|---|
+| 3 carousel | 很多老板以为有 FB 就够了 | 不是每个生意都需要网站，但有这 3 个情况就一定要 | 留言「网站」，免费帮你看需不需要 |
+| 4 Day 7 | 做地产最怕：客人半夜问，你早上才回 | 客人不是不买，是你回太慢 | 留言「回客人」 |
+| 5 | 不懂电脑的老板觉得做网站很难 | 你不用懂电脑，只要会讲你的生意 | 留言「网站」 |
+| 6 AIGC #1 | 很多 kopitiam 还在用纸菜单，客人一直问 | 一张纸菜单 30 秒变成点餐网站 | 留言你的店名 |
+| 7 carousel | 地产经纪每天回同样的问题回到累 | 重复的交给 AI，成交的自己来 | 收藏 + 留言「地产」 |
+| 8 Day 8 | 客人问了一大堆，你还要自己整理 | AI 先问好资料，你只管约看房 | 留言「回客人」 |
+| 10 AIGC #2 | 好产品，但包装和网站看起来很普通 | 一盒产品变成品牌海报 + 网站 | 留言你的产品 |
+| 11 Day 9 | (only with real results) | 证据 step = the friend's real change | 留言「回客人」 |
+
 ## Website challenge: 免费帮 3 位老板做网站 (Jasmine approved 2026-12-18; changed to 3 owners by lucky draw on 2026-12-19)
 - Final mechanics (her video, 2026-12-19): follow her, tag three friends in the comments (Jasmine confirmed "tag 三位朋友"), say what business you run, repost to your Story; she draws 3 owners on 27 Dec and announces them on IG. The free homepage, "pay only if you like it", Sarawak or West Malaysia, and filming the process all stay.
 - Offer: a free homepage preview. The owner pays to go live only if they like it (price discussed privately). If they don't like it, no charge.
@@ -117,4 +145,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | Challenge is now 3 owners by lucky draw on 27 Dec (Jasmine's video); it is Day 6, so the property episodes move to Day 7-9; carousel #3 CTA updated | Jasmine (chat) |
 | 2026-12-19 | New AIGC series "AI 30 秒变身" (from three Reels Jasmine sent): about 1 per 3-4 Day N; #1 kopitiam menu → ordering page (post 6), #2 Sarawak product → brand + website (post 10); later posts renumbered | Jasmine (chat) |
 | 2026-12-19 | Dad Reel insights added (3,503 views in a day, 75.8% non-followers, about 10 s average watch, 2 profile visits) | Jasmine (screenshots) |
+| 2026-12-19 | New "Copy structure" section: the 8-step mentor formula for every script, with hook/reversal/CTA for posts 3-11 | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
