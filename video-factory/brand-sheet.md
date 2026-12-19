@@ -100,7 +100,7 @@ Measured as a share of the 9:16 cover (1080x1920 export, also delivered as PNG).
 
 # Part E: AI-topic formula (Jasmine, 2026-12-14)
 
-> **Status (Jasmine, 2026-12-18):** she will rarely use this tool-video formula; her face-on videos get clearly more views (the faceless SKILLS Reel got under 1,000). Her three formulas: Part F9 (Day N series), Part G (family / dad stories), Part E (AI tool videos, rarely).
+> **Status (Jasmine, 2026-12-18):** she will rarely use this tool-video formula; her face-on videos get clearly more views (the faceless SKILLS Reel got under 1,000). Her formulas: Part F9 (Day N series, voice-over), Part F10 (Day N talking head / challenges), Part G (family / dad stories), Part E (AI tool videos, rarely).
 
 Jasmine: "以后我讲到 AI 的东西，就用这个 formula、音乐、editing format."
 Use this for every video about AI. Reference build: `edit/2026-12-14_claude-skills-website/` (reels_v12, cover_v6).
@@ -254,6 +254,44 @@ Per 10 posts:
 
 Monetised services: websites and automation.
 
+## F10. Talking-head Day N / challenge Reels (approved by Jasmine, 2026-12-19)
+Jasmine: "如果我要做挑战还是什么影片，那个影片的节奏跟做封面…我的那个风格，你要记录下来，我就不用改这样多次 version", "字幕的那个节奏也是要 save 下来". Template: `edit/2026-12-19_website-challenge/` reels v10 + cover v3 (scripts in `working/`, every change in `plan.md`). It took 10 versions; start from the rules below so the first version is close.
+
+**Takes and pace**
+- She films each section 1-2 times. Pick the smoothest take per section (no restart mid-phrase); jump-cut on her face.
+- Match take loudness (about -26 LUFS) before cutting. Cut every pause of 0.15 s or more to about 0.10 s, then 1.2x (F9).
+- Cut spoken lines that only repeat the on-screen title (v9: "茉莉AI创业(的第N天)" in the middle was cut).
+- A gentle 1.08 punch-in on alternate sections softens the jump cuts.
+- About 40 s is fine when rules must be explained.
+
+**Opening (attention)**
+- 0.35 s lead-in: her first frame snaps from 1.18x to 1x with the heavy "叮" **h01** (assets/sfx/hook, -4 dB, 2.4 s with a 1 s fade). Not the "咚咚" (h04) or the heartbeat (h02): she rejected them.
+- Then "茉莉AI创业 DAY N" types in (06_typing). Each hook line appears **exactly when she says it, never before her voice**; the key phrase pops with 07 啵 (v4 fix). Speech captions hidden while the title is up.
+
+**Captions (her Day 1/3 rhythm)**
+- 2-6 characters per chunk, one chunk at a time, swapped on the Local Whisper word timings ("讲到哪里，字幕到哪里"). Never a whole sentence at once (v1 was rejected for that).
+- 86 px (78 px if longer than 8 characters); about y 1480 over her face, y 300 over screens. Correct names, numbers and slang by her actual words (e.g. "tag 三位朋友").
+
+**Pictures: no long face-only stretch on information lines**
+- Show what she is saying, with her live face in a circle (bottom right, zoomed out to head and shoulders, not a big face):
+  - her work: the real site previews from her Jasmine AI Solutions "Website examples", one by one with industry pills;
+  - her process: iPad typing to Claude, then **her own Jasmine AI Solutions site** (not a client's site);
+  - places (砂拉越 / 西马): a Malaysia map with pins that pop as she says each place. No random clips, no flags.
+- Screens move slowly: hold about 0.3 s, then ease; screen recordings at about real speed; at most one new screen per about 1.5 s (v10 fix).
+- Rules / how to join: a numbered checklist card at the top that builds with 13 list clicks and stays to the end.
+- End card low over her body: date, then the prize line with 08 叮; speech captions hidden under it.
+
+**Music**
+- Her own pick (v5: a happy instrumental from 剪映, `assets/music/2026-12-19_day-6-bgm-happy_from-jasmine.m4a`), played once, no loop.
+- Voice about 10 dB over the music, static levels (no ducking), so it blends and never sounds "卡卡": voice +1.8 dB after loudnorm, quieter intro of the track lifted to match, 0.3 s fade-in, 1.3 s fade-out. Mix about -14 LUFS.
+
+**Cover**
+- A photo where she **looks at the camera and smiles** (her selfie is best; else the sharpest such frame from the takes). Not a frame with eyes down or a soft close-up.
+- Short title: "茉莉AI创业 DAY N" small, then the main line big in at most 2 lines (e.g. "免费帮 3 位老板 / 做网站"). No third line ("太长").
+- Text over her shirt on a soft dark band, inside the 3:4 grid area (y 240-1680).
+
+**IG caption**: `edit/2026-12-19_website-challenge/ig-caption.md`: title line, the offer in 2 lines, the rules numbered, the date, hashtags.
+
 # Part G: Family / dad story Reels (approved by Jasmine, 2026-12-18)
 
 Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，剪辑方式、音乐，还有那个语音的 speed". Template: `edit/2026-12-17_home-with-dad/` v10 (renderer `working/render/index.html`, cuts `working/cuts_v9.json`, audio steps in `plan.md`).
@@ -314,3 +352,4 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 | 2026-12-15 | F9: Day N IP video format approved (Day 5 v10 as template) | Jasmine |
 | 2026-12-18 | Part G: family / dad story Reel formula (dad Reel v10: 1.1x, heartbeat + 噔 hook, one transition, no filter, video not photos) | Jasmine |
 | 2026-12-18 | Part E marked as rarely used (face-on videos do better); three formulas listed | Jasmine |
+| 2026-12-19 | F10: talking-head Day N / challenge Reel formula (Day 6 v10 + cover v3: heavy 叮 h01 opening, 2-6 character captions, pictures for every information line, own site for process, map for places, static music blend, smiling-at-camera cover with a 2-line title) | Jasmine |
