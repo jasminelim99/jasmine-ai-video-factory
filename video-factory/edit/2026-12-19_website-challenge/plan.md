@@ -47,3 +47,6 @@
   - Face circle over the website zoomed out (head and shoulders, not just the face).
   - Still no music: she will find the track in 剪映 and send it.
   - 40.1 s, -16.1 LUFS. v1-v3 renders and mixes were deleted (recipes above); they can be rebuilt.
+- v5 (2026-12-19): v4 picture with the happy music Jasmine sent (assets/music/2026-12-19_day-6-bgm-happy_from-jasmine.m4a, from her 剪映 clip, 60.2 s, instrumental; gitignored). Played once from 0 s, no loop.
+  - Her ask: voice louder, music softer, but blended, not choppy. Static levels (no ducking), as in F6: voice +1.8 dB after loudnorm (-13.9 LUFS); music about 10 dB under (about -24 LUFS). The track's first 16 s are about 6 dB softer, so they get 3 dB more (0.36 → 0.255 over 16-17 s). 0.3 s fade-in, 1.3 s fade-out.
+  - `build_mix.sh` now reads MUSIC, MUSEXPR and VOICEGAIN. 40.1 s, -14.0 LUFS, peak -1.8 dBFS.
