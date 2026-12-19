@@ -265,7 +265,7 @@ Jasmine: "如果我要做挑战还是什么影片，那个影片的节奏跟做�
 - About 40 s is fine when rules must be explained.
 
 **Opening (attention)**
-- 0.35 s lead-in: her first frame snaps from 1.18x to 1x with the heavy "叮" **h01** (assets/sfx/hook, -4 dB, 2.4 s with a 1 s fade). Not the "咚咚" (h04) or the heartbeat (h02): she rejected them.
+- 0.35 s lead-in: her first frame snaps from 1.18x to 1x with the heavy "叮" **h01** (assets/sfx/hook, +11 dB so the strike is as loud as her voice, 60 ms in, 1.8 s with the fade from 0.9 s; v11: at -4 dB she only heard the tail). Not the "咚咚" (h04) or the heartbeat (h02): she rejected them.
 - Then "茉莉AI创业 DAY N" types in (06_typing). Each hook line appears **exactly when she says it, never before her voice**; the key phrase pops with 07 啵 (v4 fix). Speech captions hidden while the title is up.
 
 **Captions (her Day 1/3 rhythm)**

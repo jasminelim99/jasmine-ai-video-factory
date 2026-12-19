@@ -64,3 +64,4 @@
 - 2026-12-19: Jasmine chose cover v3; v1 and v2 deleted. Final: reels_v9 + cover_v3.
 - v10 (2026-12-19): Jasmine felt the "过程录下来分享在IG" shot was a bit fast. Typing clip now plays 30 frames (about real speed) instead of 62; the Jasmine AI Solutions site holds on the top for 0.35 s, then eases down only to the services block (about 600 px) instead of 1400 px. Audio mix_v9. 39.4 s.
 - 2026-12-19: Jasmine OK with v10; v9 deleted. Final: reels_v10 + cover_v3. Formula saved as brand-sheet F10.
+- v11 (2026-12-19): Jasmine: the opening 叮 is too soft, only its tail is heard. h01 now +11 dB (was -4), starts 60 ms in so players do not clip the strike, trimmed to 1.8 s with the fade from 0.9 s; the strike is as loud as her voice (about -13 dB RMS). `build_mix.sh` reads DINGDB. Picture = v10. mix_v11, -14.0 LUFS.
