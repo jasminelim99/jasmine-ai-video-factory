@@ -7,6 +7,7 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 - Day N episodes with her face are steady at about 2,200-2,300.
 - Faceless AI-tool posts are the weakest: SKILLS 847, "淘汰你的不是AI" 802.
 - Dad Reel "真的后悔没有早点回家" (posted 2026-12-18, insights 2026-12-19 21:51, about 1 day): 3,503 views (IG 2,758 + FB 745), 51% more plays than her last 5 Reels, 75.8% non-followers. 67 likes, 1 comment, 6 shares, 2 reposts, 5 saves. Watch time 9h34m, so about 10 s average on a 62 s Reel. Profile activity 2 (actions on her profile: visits, follows or link taps). Sources: Feed 48.9%, Reels tab 41.3%, Stories 4.5%, Explore 4.3%, Profile 0.7%; 1,815 viewers. Account, 19 Nov-18 Dec: 48.5K views, 624 interactions, 34 new followers. Reading: stories reach new people but few stay to the end or visit the profile; keep stories shorter (about 40 s) and use Day N / challenge posts to turn reach into leads.
+- Account, 19 Nov-18 Dec (screenshots 2026-12-19): 48,526 views (followers 54.1%, non-followers 45.9%), 8,209 viewers (+682.6%). Views by type: Stories 49.2%, Reels 44.1%, posts 6.7%. Top cities: Kuala Lumpur 13.5%, Miri 12.0%, Singapore 10.6%, Kuching 5.5% (countries: Malaysia, Singapore, Taiwan, Australia). Profile activity 1,111 (+325.7%): 1,103 profile visits but only 8 external link taps (about 0.7%), so the bio and link are the main leak between attention and inquiries.
 - So every post shows her face. Personal stories bring reach; Day N carries the business layers; Stories carry trust and inquiries.
 
 ## Positioning
@@ -116,3 +117,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | Challenge is now 3 owners by lucky draw on 27 Dec (Jasmine's video); it is Day 6, so the property episodes move to Day 7-9; carousel #3 CTA updated | Jasmine (chat) |
 | 2026-12-19 | New AIGC series "AI 30 秒变身" (from three Reels Jasmine sent): about 1 per 3-4 Day N; #1 kopitiam menu → ordering page (post 6), #2 Sarawak product → brand + website (post 10); later posts renumbered | Jasmine (chat) |
 | 2026-12-19 | Dad Reel insights added (3,503 views in a day, 75.8% non-followers, about 10 s average watch, 2 profile visits) | Jasmine (screenshots) |
+| 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
