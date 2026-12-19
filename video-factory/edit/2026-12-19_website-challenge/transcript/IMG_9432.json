@@ -1,0 +1,53 @@
+{
+  "engine": "local-whisper (openai-whisper, offline)",
+  "model": "base",
+  "language": "zh",
+  "source": "/tmp/claude-0/s/674802076030/scratchpad/takes/IMG_9432.wav",
+  "text": "掰掰我们下集见﹐",
+  "phrases": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "掰掰我们下集见﹐"
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "掰掰我们下集见﹐",
+      "words": [
+        {
+          "text": "掰掰",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "text": "我们",
+          "start": 0.64,
+          "end": 1.16
+        },
+        {
+          "text": "下",
+          "start": 1.16,
+          "end": 1.54
+        },
+        {
+          "text": "集",
+          "start": 1.54,
+          "end": 1.74
+        },
+        {
+          "text": "见",
+          "start": 1.74,
+          "end": 2.12
+        },
+        {
+          "text": "﹐",
+          "start": 2.12,
+          "end": 2.56
+        }
+      ]
+    }
+  ]
+}
