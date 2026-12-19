@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/tmp/claude-0/s/674802076030/scratchpad/d5/cap900.css">
+<style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f3ebe3}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;display:none}
+#vid{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 700px}
+#shot{position:absolute;left:0;top:0;width:1080px}
+#pip{position:absolute;left:716px;top:1452px;width:320px;height:320px;border-radius:50%;overflow:hidden;border:9px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.28);display:none;background:#ddd}
+#pip img{position:absolute;width:454px;height:806px;left:-67px;top:-190px}
+.card{position:absolute;left:60px;width:960px;height:600px;border-radius:24px;overflow:hidden;box-shadow:0 22px 56px rgba(60,30,20,.25);opacity:0;background:#fff}
+.card img{width:960px;height:600px;display:block}
+.pill{position:absolute;left:0;width:1080px;top:1240px;text-align:center;opacity:0}
+.pill span{display:inline-block;font-family:Cap;font-weight:900;font-size:64px;color:#111;background:#fff;border-radius:999px;padding:14px 46px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.cap{position:absolute;left:0;width:1080px;text-align:center;font-family:Cap;font-weight:900;font-size:86px;line-height:1.15;color:#fff;
+ -webkit-text-stroke:9px #111;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.45);letter-spacing:2px}
+.big{font-family:Cap;font-weight:900;color:#fff;paint-order:stroke fill;text-align:center;position:absolute;left:0;width:1080px}
+#title{position:absolute;left:0;width:1080px;top:1110px;display:none}
+#list{position:absolute;left:110px;top:120px;width:860px;display:none;background:rgba(255,255,255,.93);border-radius:30px;padding:26px 40px 18px;box-sizing:border-box;box-shadow:0 18px 44px rgba(0,0,0,.22)}
+#list .h{font-family:Cap;font-weight:900;font-size:50px;color:#111;margin-bottom:8px}
+#list .it{font-family:Cap;font-weight:900;font-size:54px;color:#111;line-height:1.5;opacity:0}
+#list .it b{display:inline-block;width:64px;height:64px;border-radius:50%;background:#111;color:#fff;font-size:40px;text-align:center;line-height:64px;margin-right:18px;vertical-align:6px}
+#cta{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none;background:radial-gradient(ellipse 70% 20% at 50% 70%,rgba(0,0,0,.45),rgba(0,0,0,0) 100%)}
+.pin{position:absolute;width:0;height:0;opacity:0}
+.pin span{position:absolute;left:0;top:0;transform:translate(-50%,-115%);white-space:nowrap;font-family:Cap;font-weight:900;font-size:68px;color:#111;background:#fff;border-radius:999px;padding:10px 40px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.pin:after{content:'';position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:#fff;border:6px solid #111;box-sizing:border-box}
+#pc{position:absolute;left:40px;top:470px;width:1000px;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(60,30,20,.22);background:#fff}
+#pc img{width:1000px;display:block}
+</style></head><body>
+<div id="stage">
+  <div class="layer" id="Lvid" style="display:block"><img id="vid"></div>
+  <div class="layer" id="Lsite"><img id="shot"></div>
+  <div class="layer" id="Lcards">
+    <div class="card" id="c0" style="top:560px"><img src="/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-19_website-challenge/working/site/wedding.jpg"></div>
+    <div class="card" id="c1" style="top:560px"><img src="/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-19_website-challenge/working/site/coolair.jpg"></div>
+    <div class="card" id="c2" style="top:560px"><img src="/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-19_website-challenge/working/site/beauty.jpg"></div>
+    <div class="card" id="c3" style="top:560px"><img src="/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-19_website-challenge/working/site/melle.jpg"></div>
+    <div class="pill" id="p0"><span>婚礼策划</span></div><div class="pill" id="p1"><span>冷气服务</span></div>
+    <div class="pill" id="p2"><span>美容中心</span></div><div class="pill" id="p3"><span>蛋糕店</span></div>
+  </div>
+  <div class="layer" id="Lsplit">
+    <div id="map" style="position:absolute;left:40px;top:760px;width:1000px;height:432px"><img src="/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-19_website-challenge/working/site/malaysia_map.svg" style="width:1000px;height:432px;-webkit-mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 70%,transparent 100%)">
+      <div class="pin" id="l1" style="left:660px;top:262px"><span>砂拉越</span></div>
+      <div class="pin" id="l2" style="left:165px;top:193px"><span>西马</span></div>
+    </div>
+  </div>
+  <div class="layer" id="Lproc"><div id="pc"><img id="pcimg"></div></div>
+  <div id="pip"><img id="pipimg"></div>
+  <div id="title">
+    <div style="position:absolute;left:0;top:-80px;width:1080px;height:640px;background:radial-gradient(ellipse at center,rgba(0,0,0,.32),rgba(0,0,0,0) 70%)"></div>
+    <div class="big" id="t1" style="position:relative;font-size:104px;-webkit-text-stroke:10px #111;text-shadow:0 8px 18px rgba(0,0,0,.5);min-height:130px">茉莉AI创业 DAY 6</div>
+    <div class="big" id="t2" style="position:relative;font-size:76px;margin-top:30px;-webkit-text-stroke:9px #111;text-shadow:0 6px 14px rgba(0,0,0,.5)">免费帮 3 位老板做网站</div>
+    <div class="big" id="t3" style="position:relative;font-size:96px;margin-top:18px;-webkit-text-stroke:10px #111;text-shadow:0 6px 14px rgba(0,0,0,.5)">喜欢才付钱</div>
+  </div>
+  <div id="list"><div class="h">参加方法 👇</div>
+    <div class="it" id="i0"><b>1</b>Follow 我</div>
+    <div class="it" id="i1"><b>2</b>Tag 三位朋友</div>
+    <div class="it" id="i2"><b>3</b>留言你做什么生意</div>
+    <div class="it" id="i3"><b>4</b>Repost 到你的 Story</div>
+  </div>
+  <div id="cta">
+    <div class="big" id="k1" style="top:1190px;font-size:110px;-webkit-text-stroke:11px #111;text-shadow:0 8px 20px rgba(0,0,0,.5)">12月27日</div>
+    <div class="big" id="k2" style="top:1360px;font-size:120px;-webkit-text-stroke:11px #111;text-shadow:0 8px 20px rgba(0,0,0,.5)">抽出 3 位老板</div>
+  </div>
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+// All times are output seconds (the base video is already cut and sped to 1.2x; see working/audio/cuts_v1.json).
+const FR='/tmp/claude-0/s/674802076030/scratchpad/d6/fr/';
+const SITE='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-15_day-5-website/working/site/scroll_home/';
+const NF=1192, END=39.70+0.35-0.621;
+const pad=(n,k)=>String(n).padStart(k,'0');
+const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
+const lerp=(a,b,t)=>a+(b-a)*t;
+const T={sk:17.71,kl:18.10,proc:20.68,scroll:22.30,hookEnd:5.21,site:9.22,cards:11.25,offer:14.15,cond:19.44,join:23.59,date:32.62,card1:34.50,card2:35.45,bye:37.92};
+const CAPS=[[5.44,'如果今天'],[5.70,'你的生意'],[6.16,'没有网站的话'],[7.04,'那这个影片'],[7.74,'就是给你的'],
+[8.58,''],[9.24,'我最近'],[9.56,'在用AI'],[10.08,'帮小生意'],[10.76,'做网站'],[11.36,'不限任何的'],[11.98,'行业'],[12.40,'就只要是'],[12.84,'想让生意'],[13.50,'可以被看见'],
+[14.30,'免费帮你'],[14.80,'做一个首页'],[15.68,'你喜欢'],[16.06,'才付钱'],[16.82,'不喜欢'],[17.16,'也没有关系'],[17.78,'砂拉越'],[18.14,'或者是西马'],[18.92,'都可以'],
+[19.44,'这次的'],[20.00,'小小条件'],[20.72,'我可以把'],[21.58,'做网站的过程'],[22.36,'录下来'],[22.70,'然后分享在IG'],
+[23.80,'如果有想要'],[24.58,'参加这个'],[25.40,'challenge的'],[26.18,'老板们'],[26.84,'可以follow我'],[27.86,'然后tag'],[28.10,'三位朋友'],[28.72,'在comment'],
+[29.56,'并且讲你们'],[30.52,'做什么生意的'],[31.58,'然后repost'],[31.82,'在你们的story'],[32.74,'然后我就是在'],[33.36,'12月27'],[34.50,'']];
+const LIST=[26.84,27.86,29.52,31.55];
+const $=id=>document.getElementById(id);
+async function setSrc(el,src){if(el.getAttribute('src')!==src){el.src=src;}if(!el.complete||!el.naturalWidth)await el.decode().catch(()=>{});}
+function show(id){for(const L of ['Lvid','Lsite','Lcards','Lsplit','Lproc'])$(L).style.display=(L===id)?'block':'none';}
+const frame=t=>FR+'f'+pad(Math.max(1,Math.min(NF,Math.round(t*30)+1)),4)+'.jpg';
+const LEAD=0.35;
+async function render(t0){
+  const lead=t0<LEAD; const tr=Math.max(0,t0-LEAD);
+  // v9: Jasmine cut "茉莉AI创业" (old timeline 8.600-9.221 s); times below stay on the old timeline
+  const SKIP0=8.600, SKIP=0.621; const t=tr<SKIP0?tr:tr+SKIP;
+  let pip=false, capPos='b';
+  // picture
+  if(t>=T.site && t<T.cards){ show('Lsite'); const i=Math.round(lerp(0,200,ease((t-T.site)/(T.cards-T.site)))); await setSrc($('shot'),SITE+'f'+pad(i,3)+'.jpg'); $('shot').style.transform='translate(-45px,40px)'; pip=true; capPos='t';
+  } else if(t>=T.cards && t<T.offer){ show('Lcards'); pip=true; capPos='t';
+    for(let k=0;k<4;k++){ const s=T.cards+k*0.62, u=ease((t-s)/0.25), nxt=ease((t-(s+0.62))/0.25);
+      const c=$('c'+k); c.style.opacity=t<s?0:1; c.style.transform=`translateY(${lerp(80,0,u)}px) scale(${lerp(0.9,1,u)*(k<3?lerp(1,0.94,nxt):1)}) rotate(${[-2,1.6,-1.2,0][k]*u}deg)`;
+      const p=$('p'+k); p.style.opacity=(t>=s && (k==3||t<s+0.62))?u:0; }
+  } else if(t>=T.sk && t<T.cond){ show('Lsplit'); pip=true; capPos='t';
+    const m=ease((t-T.sk)/0.3); $('map').style.opacity=m; $('map').style.transform=`scale(${lerp(0.92,1,m)})`;
+    const u=ease((t-17.78)/0.25), v=ease((t-T.kl)/0.25);
+    $('l1').style.opacity=u; $('l1').style.transform=`scale(${lerp(0.6,1,u)})`;
+    $('l2').style.opacity=v; $('l2').style.transform=`scale(${lerp(0.6,1,v)})`;
+  } else if(t>=T.proc && t<T.join){ show('Lproc'); pip=true; capPos='t';
+    let src; if(t<T.scroll) src='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/typing/f'+pad(52+Math.round((t-T.proc)/(T.scroll-T.proc)*30),3)+'.jpg';
+    else src='/tmp/claude-0/s/674802076030/scratchpad/d6/jas/f'+pad(Math.min(31,1+Math.round(ease((t-T.scroll-0.35)/(T.join-T.scroll-0.35))*30)),3)+'.jpg';  // jasmine-ai-solutions.vercel.app, captured scrolling
+    await setSrc($('pcimg'),src); const u=ease((t-(t<T.scroll?T.proc:T.scroll))/0.3); $('pc').style.transform=`scale(${lerp(0.94,1,u)})`;
+  } else { show('Lvid'); await setSrc($('vid'),frame(t));
+    const zoom=((t>=5.21&&t<T.site)||(t>=T.cond&&t<T.join)||(t>=T.date&&t<T.bye))?1.08:1.0; $('vid').style.transform=`scale(${lead?lerp(1.18,1.0,ease(t0/LEAD)):zoom})`; }
+  $('pip').style.display=pip?'block':'none';
+  if(pip) await setSrc($('pipimg'),frame(t));
+  // title (hook)
+  $('title').style.display=(t<T.hookEnd&&!lead)?'block':'none';
+  if(t<T.hookEnd){ capPos='none';
+    const T1='茉莉AI创业 DAY 6'; const n=Math.min(T1.length,Math.floor(t/0.05)+1); $('t1').innerHTML=T1.slice(0,n)+'<span style="visibility:hidden">'+T1.slice(n)+'</span>';
+    const u=ease((t-2.12)/0.28); $('t2').style.opacity=t<2.12?0:u; $('t2').style.transform=`scale(${lerp(0.82,1,u)})`;
+    const v=ease((t-4.12)/0.25); $('t3').style.opacity=t<4.12?0:v; $('t3').style.transform=`scale(${lerp(0.82,1,v)})`; }
+  // how-to-join list
+  $('list').style.display=t>=LIST[0]-0.05?'block':'none';
+  for(let k=0;k<4;k++){ const u=ease((t-LIST[k])/0.22); $('i'+k).style.opacity=t<LIST[k]?0:u; $('i'+k).style.transform=`translateX(${lerp(-30,0,u)}px)`; }
+  // end card
+  $('cta').style.display=t>=T.card1?'block':'none';
+  if(t>=T.card1){ const a=ease((t-T.card1)/0.28), b=ease((t-T.card2)/0.28);
+    $('k1').style.opacity=a; $('k1').style.transform=`scale(${lerp(0.82,1,a)})`;
+    $('k2').style.opacity=t<T.card2?0:b; $('k2').style.transform=`scale(${lerp(0.82,1,b)})`; capPos='none'; }
+  // captions
+  let txt=''; for(const[s,x] of CAPS){ if(t>=s-0.02) txt=x; }
+  if(capPos==='none') txt='';
+  const c=$('cap'); c.textContent=txt; c.style.fontSize=(txt.length>8?78:86)+'px'; c.style.top=(capPos==='t'?300:capPos==='m'?860:1480)+'px';
+}
+window.render=render; window.END=END; window.T=T;
+</script></body></html>

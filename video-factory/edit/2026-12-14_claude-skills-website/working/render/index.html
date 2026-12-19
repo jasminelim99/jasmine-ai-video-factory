@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>2026-12-14 claude-skills-website v1</title>
+<style>
+@font-face { font-family: "JCY"; src: url("../../../../assets/fonts/JiangChengYuanTi-700W.ttf"); font-weight: 700; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #F3F1ED; }
+* { box-sizing: border-box; }
+#stage { position: absolute; inset: 0; font-family: "JCY", sans-serif; font-weight: 700; color: #333; }
+.abs { position: absolute; }
+.card { position: absolute; overflow: hidden; border-radius: 22px; background: #fff;
+        box-shadow: 0 10px 34px rgba(51,51,51,.12), 0 0 0 1px rgba(51,51,51,.06); }
+.card img { position: absolute; left: 0; display: block; }
+.tag { position: absolute; top: 18px; left: 18px; padding: 8px 20px; border-radius: 999px; font-size: 30px; line-height: 1.2; z-index: 3; }
+.tag.b { background: #333; color: #fff; }
+.tag.a { background: #9BF634; color: #1d1d1d; }
+.edge { position: absolute; top: 0; bottom: 0; width: 8px; background: #9BF634; z-index: 4; }
+.chip { position: absolute; padding: 14px 28px; border-radius: 999px; background: #fff; font-size: 34px; color: #333;
+        box-shadow: 0 4px 16px rgba(51,51,51,.10); white-space: nowrap; }
+.chip i { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: #9BF634; margin-right: 14px; vertical-align: 3px; }
+.top { position: absolute; left: 50%; top: 196px; transform: translateX(-50%); padding: 12px 30px; border-radius: 999px;
+       background: #fff; font-size: 34px; white-space: nowrap; box-shadow: 0 4px 16px rgba(51,51,51,.08); }
+#cap { position: absolute; left: 50%; top: 1498px; padding: 14px 34px; border-radius: 24px; background: #333; color: #fff;
+       font-size: 54px; line-height: 1.04; white-space: nowrap; }
+#cap b { color: #9BF634; font-weight: 700; }
+.pill { position: absolute; padding: 12px 30px; border-radius: 999px; background: #9BF634; color: #1d1d1d; font-size: 44px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+// ---------- data ----------
+const CUTS = [[0.30, 6.88], [7.04, 10.40], [10.64, 14.08], [14.40, 17.40], [17.52, 23.10]];
+const DUR = 22.56, FPS = 30;
+const SCROLL_DIR = "/tmp/claude-0/s/674802076030/scratchpad/rec2/frames/";
+const W = "../";
+const IMG = {
+  b1: {src: W + "before/before-01_home.png", w: 2388, h: 1668, top: 140, bot: 90},
+  b2: {src: W + "before/before-02_digital-presence.png", w: 2388, h: 1668, top: 140, bot: 90},
+  b3: {src: W + "before/before-03_ai-solutions.png", w: 2388, h: 1668, top: 140, bot: 90},
+  b4: {src: W + "before/before-04_about-founder.png", w: 2388, h: 1668, top: 140, bot: 90},
+  a1: {src: W + "after/after-01_home_eyes-open.png", w: 1920, h: 1200, top: 0, bot: 0},
+  a2: {src: W + "after/after-02_website-development.png", w: 1920, h: 1200, top: 0, bot: 0},
+  a3: {src: W + "after/after-03_ai-solutions.png", w: 1920, h: 1200, top: 0, bot: 0},
+  a4: {src: W + "after/after-04_about.png", w: 1920, h: 1200, top: 0, bot: 0},
+  scroll: {src: "", w: 1920, h: 1200, top: 0, bot: 0},
+};
+const SKILLS = ["design-taste-frontend", "gpt-taste", "impeccable", "frontend-design",
+                "landing-page-design", "responsive-design", "ui-ux-pro-max"];
+let CAPS = [];
+
+// original recording time -> cut timeline
+function E(o) {
+  let acc = 0;
+  for (const [a, b] of CUTS) {
+    if (o <= a) return acc;
+    if (o <= b) return acc + (o - a);
+    acc += b - a;
+  }
+  return acc;
+}
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = p => 1 - Math.pow(1 - clamp(p), 3);
+const inOut = p => { p = clamp(p); return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; };
+
+// ---------- element pool (keeps decoded images alive between frames) ----------
+const stage = document.getElementById("stage");
+const pool = new Map(); let used = new Set();
+function el(id, make) {
+  let e = pool.get(id);
+  if (!e) { e = make(); stage.appendChild(e); pool.set(id, e); }
+  used.add(id); e.style.display = ""; return e;
+}
+function div(id, cls, html) {
+  const e = el(id, () => { const d = document.createElement("div"); d.className = cls; return d; });
+  if (html !== undefined && e._html !== html) { e.innerHTML = html; e._html = html; }
+  return e;
+}
+function cardH(key, w) { const m = IMG[key]; return w * (m.h - m.top - m.bot) / m.w; }
+
+// one image card; reveal p in [0,1] wipes it in from the left (lime edge on the wipe front)
+function card(id, key, x, y, w, reveal = 1, z = 1) {
+  const m = IMG[key], h = cardH(key, w);
+  const c = el(id + ":" + key, () => {
+    const d = document.createElement("div"); d.className = "card";
+    const im = document.createElement("img"); im.src = m.src; d.appendChild(im);
+    if (key !== "scroll" || true) {
+      const t = document.createElement("div");
+      t.className = "tag " + (key[0] === "b" ? "b" : "a");
+      t.textContent = key[0] === "b" ? "装之前" : "装之后";
+      d.appendChild(t);
+    }
+    const ed = document.createElement("div"); ed.className = "edge"; d.appendChild(ed);
+    return d;
+  });
+  Object.assign(c.style, {left: x + "px", top: y + "px", width: w + "px", height: h + "px", zIndex: z});
+  const im = c.firstChild;
+  Object.assign(im.style, {width: w + "px", top: (-m.top * w / m.w) + "px"});
+  const p = clamp(reveal);
+  c.style.clipPath = p >= 1 ? "none" : `inset(0 ${(1 - p) * 100}% 0 0 round 22px)`;
+  const ed = c.lastChild; ed.style.display = p > 0 && p < 1 ? "" : "none"; ed.style.left = (p * w - 8) + "px";
+  return c;
+}
+// a slot that wipes from one image to the next at given cut-times
+function slot(id, seq, t, x, y, w, wipe = 0.35) {
+  let cur = 0;
+  for (let i = 0; i < seq.length; i++) if (t >= seq[i][0]) cur = i;
+  if (t < seq[0][0]) return;
+  const [t0, key] = seq[cur];
+  const p = (t - t0) / wipe;
+  if (cur > 0 && p < 1) card(id, seq[cur - 1][1], x, y, w, 1, 1);
+  card(id, key, x, y, w, cur === 0 && seq[0][2] !== "wipe" ? 1 : inOut(p), 2);
+}
+
+// ---------- zoom card: frame g = {x,y,w,h} showing image crop starting at (x0,y0), cw image px wide ----------
+function fullG(key, x, y, w) { const m = IMG[key]; return {x, y, w, h: cardH(key, w), x0: 0, y0: m.top, cw: m.w}; }
+const mixG = (a, b, q) => Object.fromEntries(Object.keys(a).map(k => [k, a[k] + (b[k] - a[k]) * q]));
+function zc(id, key, g, z = 2, reveal = 1) {
+  const m = IMG[key];
+  const c = el("zc:" + id, () => {
+    const d = document.createElement("div"); d.className = "card";
+    const im = document.createElement("img"); im.src = m.src; d.appendChild(im);
+    const tg = document.createElement("div"); tg.className = "tag " + (key[0] === "b" ? "b" : "a");
+    tg.textContent = key[0] === "b" ? "装之前" : "装之后"; d.appendChild(tg);
+    const ed = document.createElement("div"); ed.className = "edge"; d.appendChild(ed);
+    return d;
+  });
+  const sc = g.w / g.cw;
+  Object.assign(c.style, {left: g.x + "px", top: g.y + "px", width: g.w + "px", height: g.h + "px", zIndex: z});
+  Object.assign(c.firstChild.style, {width: (m.w * sc) + "px", left: (-g.x0 * sc) + "px", top: (-g.y0 * sc) + "px"});
+  const p = clamp(reveal);
+  c.style.clipPath = p >= 1 ? "none" : `inset(0 ${(1 - p) * 100}% 0 0 round 22px)`;
+  c.lastChild.style.display = p > 0 && p < 1 ? "" : "none"; c.lastChild.style.left = (p * g.w - 8) + "px";
+  return c;
+}
+// Before home, zoomed on its old serif headline + green buttons ("是这个网站")
+const B_ZOOM = () => { const f = fullG("b1", 120, 330, 840); return Object.assign(f, {x0: 200, y0: 340, cw: 1100}); };
+
+// ---------- caption ----------
+function caption(t) {
+  const c = CAPS.find(c => t >= c.s && t < c.e);
+  if (!c) return;
+  const html = c.key ? c.text.replace(c.key, `<b>${c.key}</b>`) : c.text;
+  const e = div("cap", "", html); e.id = "cap";
+  const p = ease((t - c.s) / 0.12);
+  e.style.transform = `translateX(-50%) translateY(-50%) scale(${0.94 + 0.06 * p})`;
+  e.style.opacity = clamp(p * 1.6);
+}
+
+// ---------- scenes ----------
+async function render(t) {
+  used = new Set();
+  const X1 = 40, W1 = 1000;            // single card
+  const X2 = 120, W2 = 840;            // stacked pair
+  const pairTop = 330, pairBot = 900;
+
+  if (t < E(2.50)) {
+    // HOOK: the result first, plus the 7 skills popping in
+    card("hook", "a1", X1, 640, W1, 1, 1).style.transform = `scale(${0.97 + 0.03 * ease(t / 0.4)})`;
+    const rows = [[0, 1, 2], [3, 4], [5, 6]];
+    rows.forEach((r, ri) => {
+      const ws = r.map(i => SKILLS[i].length * 18.2 + 86);
+      const total = ws.reduce((a, b) => a + b, 0) + 16 * (r.length - 1);
+      let x = 540 - total / 2;
+      r.forEach((i, k) => {
+        const s = E(0.86) + i * 0.2, p = ease((t - s) / 0.18);
+        const e = div("chip" + i, "chip", `<i></i>${SKILLS[i]}`);
+        Object.assign(e.style, {left: x + "px", top: (220 + ri * 106) + "px", opacity: p,
+          transform: `translateY(${(1 - p) * 18}px) scale(${0.9 + 0.1 * p})`});
+        x += ws[k] + 16;
+      });
+    });
+  } else if (t < E(6.95)) {
+    // "网站就从这样 / 变成这样 / 没装Skills之前是这个网站"
+    // before alone -> before (top) + after (bottom) stay together; after dims at "没装之前";
+    // before zooms in place on its headline at "是这个网站"
+    div("top1", "top", "同一个网站");
+    const single = fullG("b1", X1, 560, W1), topS = fullG("b1", X2, pairTop, W2), zoom = B_ZOOM();
+    const k1 = E(3.94) - 0.04, k2 = E(4.56), k3 = E(6.02) - 0.04;
+    let gb = single;
+    if (t >= k3) gb = mixG(topS, zoom, inOut((t - k3) / 0.6));
+    else if (t >= k1) gb = mixG(single, topS, inOut((t - k1) / 0.4));
+    if (t < E(2.50) + 0.35) card("hookunder", "a1", X1, 560, W1, 1, 1);
+    zc("bmain", "b1", gb, 2, inOut((t - E(2.50)) / 0.35)).style.opacity = 1;
+    if (t >= E(3.94)) {
+      const c = zc("amid", "a1", fullG("a1", X2, pairBot, W2), 3, inOut((t - E(3.94)) / 0.35));
+      c.style.opacity = 1 - 0.65 * inOut((t - k2) / 0.35);
+    }
+  } else if (t < E(10.50)) {
+    // "装了之后，它的配色、字体、排版全部都换了"
+    // zoom in on what is being said: 配色 -> purple button + lavender, 字体 -> headline,
+    // 排版 -> back out to the whole page, then the real scroll for "全部都换了"
+    div("top1", "top", "同一个网站");
+    const FULL = {H: 625, x0: 0, y0: 0, cw: 1920};
+    const COL  = {H: 960, x0: 900, y0: 10, cw: 1000};
+    const FONT = {H: 640, x0: 30, y0: 400, cw: 760};
+    const keys = [[E(6.95), FULL], [E(8.04) - 0.06, COL], [E(8.72) - 0.06, FONT], [E(9.20) - 0.06, FULL]];
+    let st = FULL;
+    for (let i = 1; i < keys.length; i++) {
+      if (t >= keys[i][0]) {
+        const a = keys[i - 1][1], b = keys[i][1], q = inOut((t - keys[i][0]) / 0.34);
+        st = {H: a.H + (b.H - a.H) * q, x0: a.x0 + (b.x0 - a.x0) * q, y0: a.y0 + (b.y0 - a.y0) * q, cw: a.cw + (b.cw - a.cw) * q};
+      }
+    }
+    const sc = W1 / st.cw, top = 872.5 - st.H / 2;
+    const sS = E(9.55), sE = E(10.40);
+    const scrolling = t >= sS;
+    const src = scrolling
+      ? SCROLL_DIR + "f_" + String(Math.round(36 + inOut((t - sS) / (sE - sS)) * 214)).padStart(4, "0") + ".jpg"
+      : IMG.a1.src;
+    const z = el("zoomcard", () => {
+      const d = document.createElement("div"); d.className = "card";
+      const im = document.createElement("img"); d.appendChild(im);
+      const tg = document.createElement("div"); tg.className = "tag a"; tg.textContent = "装之后"; d.appendChild(tg);
+      const ed = document.createElement("div"); ed.className = "edge"; d.appendChild(ed);
+      return d;
+    });
+    const im = z.firstChild;
+    if (im.dataset.src !== src) { im.src = src; im.dataset.src = src; }
+    if (!im.complete || !im.naturalWidth) await im.decode();
+    Object.assign(z.style, {left: X1 + "px", top: top + "px", width: W1 + "px", height: st.H + "px", zIndex: 2});
+    Object.assign(im.style, {width: (1920 * sc) + "px", left: (-st.x0 * sc) + "px", top: (-st.y0 * sc) + "px"});
+    const rp = clamp((t - E(6.95)) / 0.35), rv = inOut(rp);
+    z.style.clipPath = rp >= 1 ? "none" : `inset(0 ${(1 - rv) * 100}% 0 0 round 22px)`;
+    z.lastChild.style.display = rp > 0 && rp < 1 ? "" : "none"; z.lastChild.style.left = (rv * W1 - 8) + "px";
+    if (rp < 1) {
+      zc("bmain", "b1", B_ZOOM(), 1, 1).style.opacity = 1 - rv;
+      zc("amid", "a1", fullG("a1", X2, pairBot, W2), 1, 1).style.opacity = 0.35 * (1 - rv);
+    }
+    // keyword pills: the one being spoken is lime, earlier ones turn white
+    const kws = [["配色", 8.04], ["字体", 8.72], ["排版", 9.20]];
+    kws.forEach(([w, o], i) => {
+      const p = ease((t - E(o)) / 0.18);
+      const active = t >= E(o) && (i === kws.length - 1 || t < E(kws[i + 1][1]));
+      const e = div("kw" + i, "pill", w);
+      Object.assign(e.style, {left: (318 + i * 158) + "px", top: "1368px", fontSize: "38px", padding: "10px 26px", opacity: p,
+        background: active ? "#9BF634" : "#fff", color: active ? "#1d1d1d" : "#333",
+        boxShadow: active ? "none" : "0 4px 14px rgba(51,51,51,.10)",
+        transform: `translateY(${(1 - p) * 16}px) scale(${(0.9 + 0.1 * p) * (active ? 1.06 : 1)})`});
+    });
+  } else if (t < E(14.25)) {
+    // "连AI方案这一页都变成真实的客户流程"
+    div("top2", "top", "AI 方案页");
+    const zS = E(12.94);          // "真实的客户流程": zoom into the real customer flow
+    if (t < zS) {
+      slot("ai_b", [[E(10.50), "b3", "wipe"]], t, X2, pairTop, W2, 0.35);
+      slot("ai_a", [[E(12.34), "a3", "wipe"]], t, X2, pairBot, W2, 0.4);
+    } else {
+      // after card grows from its pair slot into a big frame, then pans along the 4 flow steps
+      const S0 = {x: X2, y: pairBot, w: W2, h: W2 * 0.625, x0: 0, y0: 0, cw: 1920};
+      const S1 = {x: 40, y: 592, w: 1000, h: 560, x0: 60, y0: 528, cw: 1200};
+      const S2 = Object.assign({}, S1, {x0: 680});
+      const mix = (a, b, q) => Object.fromEntries(Object.keys(a).map(k => [k, a[k] + (b[k] - a[k]) * q]));
+      const q1 = inOut((t - zS) / 0.36);
+      const q2 = inOut((t - (zS + 0.40)) / (E(14.08) - 0.04 - (zS + 0.40)));
+      const g = q2 > 0 ? mix(S1, S2, q2) : mix(S0, S1, q1);
+      const bc = card("ai_b", "b3", X2, pairTop, W2, 1, 1); bc.style.opacity = 1 - q1;
+      const z = el("aizoom", () => {
+        const d = document.createElement("div"); d.className = "card";
+        const im = document.createElement("img"); im.src = IMG.a3.src; d.appendChild(im);
+        const tg = document.createElement("div"); tg.className = "tag a"; tg.textContent = "装之后"; d.appendChild(tg);
+        return d;
+      });
+      const sc = g.w / g.cw;
+      Object.assign(z.style, {left: g.x + "px", top: g.y + "px", width: g.w + "px", height: g.h + "px", zIndex: 3});
+      Object.assign(z.firstChild.style, {width: (1920 * sc) + "px", left: (-g.x0 * sc) + "px", top: (-g.y0 * sc) + "px"});
+    }
+  } else if (t < E(16.30)) {
+    // "同样是Claude，Skills不同"
+    div("top3", "top", "同样是 Claude");
+    slot("p_b", [[E(14.25), "b4", "wipe"]], t, X2, pairTop, W2, 0.35);
+    slot("p_a", [[E(15.04), "a4", "wipe"]], t, X2, pairBot, W2, 0.35);
+  } else if (t < E(17.45)) {
+    // "结果就不同"
+    div("top4", "top", "Skills 不同，结果就不同");
+    slot("r_b", [[E(16.30), "b1", "wipe"]], t, X2, pairTop, W2, 0.3);
+    slot("r_a", [[E(16.52), "a1", "wipe"]], t, X2, pairBot, W2, 0.3);
+  } else if (t < E(21.12)) {
+    // "这七个Skills我整理好了 / 留言Skills我把清单传给你"
+    const box = div("list", "card", "");
+    Object.assign(box.style, {left: "100px", top: "230px", width: "880px", height: "820px", padding: "44px 56px"});
+    const head = div("lh", "abs", "我用的 7 个 Claude Skills");
+    Object.assign(head.style, {left: "156px", top: "272px", fontSize: "46px", zIndex: 5});
+    SKILLS.forEach((s, i) => {
+      const p = ease((t - E(17.68) - i * 0.1) / 0.16);
+      const r = div("li" + i, "abs", `<span style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#9BF634;margin-right:22px;vertical-align:4px"></span>${s}`);
+      Object.assign(r.style, {left: "160px", top: (372 + i * 92) + "px", fontSize: "40px", zIndex: 5, opacity: p,
+        transform: `translateX(${(1 - p) * 24}px)`});
+    });
+    if (t >= E(19.22)) {
+      const p = ease((t - E(19.22)) / 0.18);
+      const l = div("cta1", "abs", "留言");
+      Object.assign(l.style, {left: "190px", top: "1128px", fontSize: "96px", opacity: p});
+      const word = "SKILLS", n = Math.round(clamp((t - E(19.38)) / (E(19.86) - E(19.38))) * word.length);
+      const k = div("cta2", "pill", word.slice(0, n) + (n < word.length ? "<span style='opacity:.35'>|</span>" : ""));
+      Object.assign(k.style, {left: "420px", top: "1122px", fontSize: "92px", padding: "8px 40px", minWidth: "60px", opacity: p});
+      if (t >= E(20.10)) {
+        const q = ease((t - E(20.10)) / 0.18);
+        const s = div("cta3", "abs", "清单私信发你");
+        Object.assign(s.style, {left: "194px", top: "1262px", fontSize: "44px", color: "#666", opacity: q});
+      }
+    }
+  } else {
+    // "关注我一起学习AI" + sign-off hold
+    const p = ease((t - E(21.12)) / 0.25);
+    const a = div("end1", "abs", "关注我");
+    Object.assign(a.style, {left: "0", width: "1080px", textAlign: "center", top: "600px", fontSize: "130px", opacity: p,
+      transform: `translateY(${(1 - p) * 20}px)`});
+    const b = div("end2", "abs", `一起学习 <span style="background:linear-gradient(transparent 62%, #9BF634 62%, #9BF634 92%, transparent 92%)">AI</span>`);
+    const q = ease((t - E(21.66)) / 0.25);
+    Object.assign(b.style, {left: "0", width: "1080px", textAlign: "center", top: "790px", fontSize: "96px", opacity: q,
+      transform: `translateY(${(1 - q) * 20}px)`});
+    // username button: appears as she says "关注"
+    const r = ease((t - E(21.40)) / 0.22);
+    const c = div("end3", "abs", `<span style="display:inline-flex;align-items:center;gap:22px;padding:18px 44px 18px 20px;border-radius:999px;background:#333;color:#fff;font-size:54px;line-height:1;box-shadow:0 8px 24px rgba(51,51,51,.18)"><span style="display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:#9BF634;color:#1d1d1d;font-size:52px;line-height:1">+</span>@jasminelim_99</span>`);
+    Object.assign(c.style, {left: "0", width: "1080px", textAlign: "center", top: "980px", opacity: r,
+      transform: `translateY(${(1 - r) * 18}px) scale(${0.92 + 0.08 * r})`});
+  }
+  caption(t);
+  for (const [id, e] of pool) if (!used.has(id)) e.style.display = "none";
+}
+
+window.ready = (async () => {
+  const tl = await (await fetch("timeline.json")).json();
+  CAPS = tl.captions.map(([s, e, text, key]) => ({s: E(s), e: E(e), text, key}));
+  await document.fonts.load('700 54px "JCY"', "我只给装了七个");
+  await Promise.all(Object.values(IMG).filter(m => m.src).map(m => { const i = new Image(); i.src = m.src; return i.decode(); }));
+  return true;
+})();
+window.render = render; window.DUR = DUR; window.FPS = FPS;
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+ "keep": [
+  [
+   0.1,
+   2.46
+  ],
+  [
+   2.48,
+   9.99
+  ],
+  [
+   10.08,
+   14.15
+  ],
+  [
+   14.2,
+   15.96
+  ],
+  [
+   16.28,
+   16.67
+  ],
+  [
+   16.8,
+   19.67
+  ],
+  [
+   19.85,
+   20.5
+  ],
+  [
+   20.83,
+   22.7
+  ],
+  [
+   23.03,
+   23.65
+  ],
+  [
+   23.73,
+   26.85
+  ],
+  [
+   40.1,
+   43.8
+  ]
+ ],
+ "insert_after_first": 0.05,
+ "tempo": 1.2,
+ "virtual_source": "original voice-over padded to 40.0 s, then the new CTA recording (2026-12-15_day-5-voiceover-cta-dm-cake.m4a) starts at 40.0 s",
+ "notes": "v4: v3 cuts up to 26.85 s; the old CTA (\"所以留言网站，我把指令发给你\") is replaced by Jasmine's new line \"如果你想要有这样子的一个网站，DM我蛋糕\"."
+}
