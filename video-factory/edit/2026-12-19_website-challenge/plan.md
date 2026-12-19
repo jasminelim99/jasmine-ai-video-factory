@@ -60,3 +60,4 @@
 - 2026-12-19: Jasmine approved v9 overall ("整体是 OK 的"; my score 8.5). IG caption in `ig-caption.md`. Cover v1: frame from IMG_9421 at 11.6 s (sharpest smiling frame), title "茉莉AI创业 DAY 6 / 免费帮 3 位老板 / 做网站 / 喜欢才付钱" inside the 3:4 grid area (y 240-1680), dark band behind. It is a video frame; offered to remake it from a selfie if it looks soft.
 - 2026-12-19: at Jasmine's request only v9 (reels) and cover_v1 are kept. Renders v4-v8, mix_v4/v5 and voice_raw_v1 were deleted (recipes above; v1-v3 were deleted earlier).
 - Cover v2 (2026-12-19): Jasmine found cover v1 "太长"; title shortened to "茉莉AI创业 DAY 6 / 免费帮 3 位老板 / 做网站" ("喜欢才付钱" dropped), band made smaller.
+- Cover v3 (2026-12-19): Jasmine wanted a nicer photo with her eyes on the camera. Frame from IMG_9421 at 0.67 s (smiling at the camera, fist up for "挑战"), same short title as v2.
