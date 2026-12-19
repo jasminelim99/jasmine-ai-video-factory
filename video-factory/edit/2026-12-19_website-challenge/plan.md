@@ -38,3 +38,5 @@
   - 0.35 s lead-in: her first frame snaps from 1.18x to 1x zoom with h04 "噔" (-10 dB) and h02 heartbeat (-12 dB, fades out from 1.4 s), as in Part G; the title types in after it. `build_mix.sh` takes the lead as a 3rd argument.
   - 40.1 s, -14.8 LUFS, peak -1.8 dBFS.
   - She said she may re-record "茉莉AI创业的第六天"; until then the cut version stays.
+- 2026-12-19: Jasmine asked for happier music and sent a screen recording of someone else's Reel for its music only ("其他东西你不要加先"). The person in it talks over the music from 3.8 s to the end (Local Whisper), so only 0-3.7 s is music alone; the track cannot be cleanly taken out without a separation model (not installed; not downloaded). Asked her for the song name / original file, or to add it from the IG music library when posting.
+- v3_no-music (2026-12-19): v2 with "Tag 三位朋友" (caption and checklist), no music, SFX kept. 40.1 s, -16.1 LUFS. `build_mix.sh` reads MUSVOL (default 0.55).
