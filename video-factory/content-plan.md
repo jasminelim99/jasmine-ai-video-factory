@@ -110,14 +110,17 @@ Based on three Reels she sent (same creator): something ordinary → given to AI
   7. the shop's Google reviews → "what customers love / complain about most"
 - Use real shops where possible (her contacts or the challenge winners, with permission), so each one also becomes a case.
 
-## Carousel #3 text (Jasmine approved the content 2026-12-18; hook is my pick, not yet confirmed)
-1. Cover (her face): 不是每个生意都需要网站，但有这 3 个情况就一定要 👇
-2. 情况 1：一天至少来回十次一样的问题 / "有什么配套？""在哪里？""几点开？" / 👉 网站把答案放好，客人自己看，你不用一直回。
-3. 情况 2：客人要的资料，散在各个地方 / 价钱在 Story 精选，地址在 bio，作品在旧贴文里…… / 客人找不齐，就直接找下一家了。/ 👉 网站把所有资料放在同一个地方，一个链接全部看完。
-4. 情况 3：客人想先看作品，才会找上你 / 你只能拿出厚厚的 pamphlet，不然就是叫客人去 IG highlight 一个个看。/ 👉 有了网站，随便按一按，全部作品一次看完。
-5. 你中了几个？1 个：先把 IG 整理好就可以 / 2 个以上：你真的需要一个网站了
-6. (finished-site screenshots) 不懂技术也没关系。不限行业，2 小时做好你的引流网站。
-7. CTA: 我现在正在免费帮 3 位老板做网站首页，喜欢才付费 🤍 参加方法看我的 Day 6 影片，12 月 27 日抽出（post before 27 Dec）
+## Carousel #3 text (final v2, Jasmine approved 2026-12-19; 8-step copy structure)
+1. Cover (her face): 开店的老板 👋 / 你真的需要网站吗？/ 中了这 3 个，就一定要 👇
+2. 痛点 + 反转 + 承诺: 很多老板以为：有 FB、IG 就够了。/ 其实客人不是不想买，是找不到他要的资料，就去问下一家了。/ 看完这 3 个情况，你就知道自己需不需要。
+3. 情况 1：同样的问题，一天回十次 / 「在哪里？」「几点开？」「有什么配套？」/ 👉 网站把答案放好，客人自己看，你不用一直回。
+4. 情况 2：资料散在各个地方 / 价钱在 Story 精选，地址在 bio，作品在旧贴文里…… / 客人找不齐，就直接找下一家了。/ 👉 网站把所有资料放在一起，一个链接全部看完。
+5. 情况 3：客人要先看作品，才敢找你 / 你只能拿出厚厚的 pamphlet，或叫客人去 highlight 一个个看。/ 👉 有了网站，按一下，全部作品一次看完。
+6. 你中了几个？/ 1 个：先把 IG 整理好就可以 / 2 个以上：你真的需要一个网站了
+7. (finished-site screenshots) 「可是做网站，不是很麻烦、很久吗？」/ 不会的。这些都是我用 AI 做的网站 👇 / 蛋糕店・婚礼・冷气・美容 / 你只要告诉我你卖什么、在哪里、怎么联络你，其他交给我。
+8. CTA: 想先试试看？/ 我现在免费帮 3 位老板做网站首页，喜欢才付钱 🤍 / 👉 去看我的 Day 6 影片参加 / 12 月 27 日抽出 3 位老板！（post before 27 Dec）
+- Each slide must lead into the next (Jasmine, 2026-12-19): slide 7 answers the worry raised after slide 6; slide 8 starts with 「想先试试看？」.
+- The sites on slide 7 are Jasmine's sample sites, so the text says 「我用 AI 做的网站」, not 「我帮老板做的」.
 - Notes: Google is not a signal (people find shops on Google Maps and IG, Jasmine). Spare idea "我帮老板做网站之前，一定会问的 5 个问题" → use as questions for the chosen owners or a Story.
 
 ## Property auto-reply series: steps to a first sale
@@ -148,4 +151,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | Dad Reel insights added (3,503 views in a day, 75.8% non-followers, about 10 s average watch, 2 profile visits) | Jasmine (screenshots) |
 | 2026-12-19 | New "Copy structure" section: the 8-step mentor formula for every script, with hook/reversal/CTA for posts 3-11 | Jasmine (chat) |
 | 2026-12-19 | Copy structure: added the 承诺 step and the "who should watch" hook (mentor video 2 opening) | Jasmine (chat) |
+| 2026-12-19 | Carousel #3 rewritten to the 8-step structure (8 slides; slides 6-8 reworked so each leads into the next) | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
