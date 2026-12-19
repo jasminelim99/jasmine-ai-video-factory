@@ -13,7 +13,7 @@ ffmpeg -v error -y -i /tmp/claude-0/s/674802076030/scratchpad/d6/voice.wav -i $M
  -i $S/06_typing.wav -i $S/07_bo-keypoint.wav -i $S/10_mouse-click.wav -i $S/13_list-click-a.wav -i $S/08_ding-keypoint.wav -i $H/h01.wav -i $H/h02.wav -filter_complex "
 $MUSF
 [3:a]atrim=0:0.85,afade=t=out:st=0.6:d=0.25,volume=-3dB,adelay=$L|$L[ty];
-[8:a]atrim=0:1.8,volume=${DINGDB:-4}dB,afade=t=out:st=0.9:d=0.9,adelay=60|60[dn];[9:a]volume=0,atrim=0:0.1[hb];
+[8:a]atrim=0:1.8,acompressor=threshold=-30dB:ratio=6:attack=1:release=250:makeup=1,volume=${DINGDB:-4}dB,afade=t=out:st=0.55:d=0.8,adelay=60|60[dn];[9:a]volume=0,atrim=0:0.1[hb];
 [4:a]volume=0dB,adelay=$((4120+L))|$((4120+L))[bo];
 [5:a]volume=-2dB,adelay=$((9220-SK+L))|$((9220-SK+L))[mc];
 [6:a]asplit=8[l0][l1][l2][l3][l4][l5][l6][l7];
