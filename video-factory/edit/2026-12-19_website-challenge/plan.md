@@ -61,3 +61,4 @@
 - 2026-12-19: at Jasmine's request only v9 (reels) and cover_v1 are kept. Renders v4-v8, mix_v4/v5 and voice_raw_v1 were deleted (recipes above; v1-v3 were deleted earlier).
 - Cover v2 (2026-12-19): Jasmine found cover v1 "太长"; title shortened to "茉莉AI创业 DAY 6 / 免费帮 3 位老板 / 做网站" ("喜欢才付钱" dropped), band made smaller.
 - Cover v3 (2026-12-19): Jasmine wanted a nicer photo with her eyes on the camera. Frame from IMG_9421 at 0.67 s (smiling at the camera, fist up for "挑战"), same short title as v2.
+- 2026-12-19: Jasmine chose cover v3; v1 and v2 deleted. Final: reels_v9 + cover_v3.
