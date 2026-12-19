@@ -62,3 +62,4 @@
 - Cover v2 (2026-12-19): Jasmine found cover v1 "太长"; title shortened to "茉莉AI创业 DAY 6 / 免费帮 3 位老板 / 做网站" ("喜欢才付钱" dropped), band made smaller.
 - Cover v3 (2026-12-19): Jasmine wanted a nicer photo with her eyes on the camera. Frame from IMG_9421 at 0.67 s (smiling at the camera, fist up for "挑战"), same short title as v2.
 - 2026-12-19: Jasmine chose cover v3; v1 and v2 deleted. Final: reels_v9 + cover_v3.
+- v10 (2026-12-19): Jasmine felt the "过程录下来分享在IG" shot was a bit fast. Typing clip now plays 30 frames (about real speed) instead of 62; the Jasmine AI Solutions site holds on the top for 0.35 s, then eases down only to the services block (about 600 px) instead of 1400 px. Audio mix_v9. 39.4 s.

@@ -103,8 +103,8 @@ async function render(t0){
     $('l1').style.opacity=u; $('l1').style.transform=`scale(${lerp(0.6,1,u)})`;
     $('l2').style.opacity=v; $('l2').style.transform=`scale(${lerp(0.6,1,v)})`;
   } else if(t>=T.proc && t<T.join){ show('Lproc'); pip=true; capPos='t';
-    let src; if(t<T.scroll) src='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/typing/f'+pad(52+Math.round((t-T.proc)/(T.scroll-T.proc)*62),3)+'.jpg';
-    else src='/tmp/claude-0/s/674802076030/scratchpad/d6/jas/f'+pad(Math.min(60,1+Math.round((t-T.scroll)/(T.join-T.scroll)*59)),3)+'.jpg';  // jasmine-ai-solutions.vercel.app, captured scrolling
+    let src; if(t<T.scroll) src='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/typing/f'+pad(52+Math.round((t-T.proc)/(T.scroll-T.proc)*30),3)+'.jpg';
+    else src='/tmp/claude-0/s/674802076030/scratchpad/d6/jas/f'+pad(Math.min(31,1+Math.round(ease((t-T.scroll-0.35)/(T.join-T.scroll-0.35))*30)),3)+'.jpg';  // jasmine-ai-solutions.vercel.app, captured scrolling
     await setSrc($('pcimg'),src); const u=ease((t-(t<T.scroll?T.proc:T.scroll))/0.3); $('pc').style.transform=`scale(${lerp(0.94,1,u)})`;
   } else { show('Lvid'); await setSrc($('vid'),frame(t));
     const zoom=((t>=5.21&&t<T.site)||(t>=T.cond&&t<T.join)||(t>=T.date&&t<T.bye))?1.08:1.0; $('vid').style.transform=`scale(${lead?lerp(1.18,1.0,ease(t0/LEAD)):zoom})`; }
