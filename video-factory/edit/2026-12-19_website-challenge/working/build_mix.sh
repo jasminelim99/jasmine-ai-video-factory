@@ -8,11 +8,11 @@ ffmpeg -v error -y -i $VR -af "highpass=f=80,afftdn=nr=10:nf=-40,loudnorm=I=-14:
 L=$(python3 -c "print(int($LEAD*1000))")
 FO=$(python3 -c "print($D-1.3)")
 ffmpeg -v error -y -i /tmp/claude-0/s/674802076030/scratchpad/d6/voice.wav -i $M -i $M \
- -i $S/06_typing.wav -i $S/07_bo-keypoint.wav -i $S/10_mouse-click.wav -i $S/13_list-click-a.wav -i $S/08_ding-keypoint.wav -i $H/h04.wav -i $H/h02.wav -filter_complex "
+ -i $S/06_typing.wav -i $S/07_bo-keypoint.wav -i $S/10_mouse-click.wav -i $S/13_list-click-a.wav -i $S/08_ding-keypoint.wav -i $H/h01.wav -i $H/h02.wav -filter_complex "
 [1:a]aresample=48000[m1];[2:a]aresample=48000[m2];[m1][m2]acrossfade=d=1.0[mus0];
 [mus0]atrim=0:$D,volume=${MUSVOL:-0.55},afade=t=out:st=$FO:d=1.3[mus];
 [3:a]atrim=0:0.85,afade=t=out:st=0.6:d=0.25,volume=-3dB,adelay=$L|$L[ty];
-[8:a]volume=-10dB[dn];[9:a]atrim=0:2.2,volume=-12dB,afade=t=out:st=1.4:d=0.8,adelay=80|80[hb];
+[8:a]atrim=0:2.4,volume=-4dB,afade=t=out:st=1.4:d=1.0[dn];[9:a]volume=0,atrim=0:0.1[hb];
 [4:a]volume=0dB,adelay=$((4120+L))|$((4120+L))[bo];
 [5:a]volume=-2dB,adelay=$((9220+L))|$((9220+L))[mc];
 [6:a]asplit=8[l0][l1][l2][l3][l4][l5][l6][l7];

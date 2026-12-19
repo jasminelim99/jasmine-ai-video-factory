@@ -8,7 +8,7 @@ html,body{margin:0;background:#000}
 #vid{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 700px}
 #shot{position:absolute;left:0;top:0;width:1080px}
 #pip{position:absolute;left:716px;top:1452px;width:320px;height:320px;border-radius:50%;overflow:hidden;border:9px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.28);display:none;background:#ddd}
-#pip img{position:absolute;width:648px;height:1152px;left:-164px;top:-340px}
+#pip img{position:absolute;width:454px;height:806px;left:-67px;top:-190px}
 .card{position:absolute;left:60px;width:960px;height:600px;border-radius:24px;overflow:hidden;box-shadow:0 22px 56px rgba(60,30,20,.25);opacity:0;background:#fff}
 .card img{width:960px;height:600px;display:block}
 .pill{position:absolute;left:0;width:1080px;top:1240px;text-align:center;opacity:0}
@@ -63,7 +63,7 @@ const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
 const lerp=(a,b,t)=>a+(b-a)*t;
 const T={hookEnd:5.21,site:9.22,cards:11.25,offer:14.15,cond:19.44,join:23.59,date:32.62,card1:34.50,card2:35.45,bye:37.92};
 const CAPS=[[5.44,'如果今天'],[5.70,'你的生意'],[6.16,'没有网站的话'],[7.04,'那这个影片'],[7.74,'就是给你的'],
-[8.58,'茉莉AI创业'],[9.24,'我最近'],[9.56,'在用AI'],[10.08,'帮小生意'],[10.76,'做网站'],[11.36,'不限任何的'],[11.98,'行业'],[12.40,'就只要是'],[12.84,'想让生意'],[13.50,'可以被看见'],
+[8.58,''],[9.24,'我最近'],[9.56,'在用AI'],[10.08,'帮小生意'],[10.76,'做网站'],[11.36,'不限任何的'],[11.98,'行业'],[12.40,'就只要是'],[12.84,'想让生意'],[13.50,'可以被看见'],
 [14.30,'免费帮你'],[14.80,'做一个首页'],[15.68,'你喜欢'],[16.06,'才付钱'],[16.82,'不喜欢'],[17.16,'也没有关系'],[17.78,'砂拉越'],[18.14,'或者是西马'],[18.92,'都可以'],
 [19.44,'这次的'],[20.00,'小小条件'],[20.72,'我可以把'],[21.58,'做网站的过程'],[22.36,'录下来'],[22.70,'然后分享在IG'],
 [23.80,'如果有想要'],[24.58,'参加这个'],[25.40,'challenge的'],[26.18,'老板们'],[26.84,'可以follow我'],[27.86,'然后tag'],[28.10,'三位朋友'],[28.72,'在comment'],
@@ -91,7 +91,7 @@ async function render(t0){
   $('title').style.display=(t<T.hookEnd&&!lead)?'block':'none';
   if(t<T.hookEnd){ capPos='none';
     const T1='茉莉AI创业 DAY 6'; const n=Math.min(T1.length,Math.floor(t/0.05)+1); $('t1').innerHTML=T1.slice(0,n)+'<span style="visibility:hidden">'+T1.slice(n)+'</span>';
-    const u=ease((t-0.72)/0.28); $('t2').style.opacity=t<0.72?0:u; $('t2').style.transform=`scale(${lerp(0.82,1,u)})`;
+    const u=ease((t-2.12)/0.28); $('t2').style.opacity=t<2.12?0:u; $('t2').style.transform=`scale(${lerp(0.82,1,u)})`;
     const v=ease((t-4.12)/0.25); $('t3').style.opacity=t<4.12?0:v; $('t3').style.transform=`scale(${lerp(0.82,1,v)})`; }
   // how-to-join list
   $('list').style.display=t>=LIST[0]-0.05?'block':'none';

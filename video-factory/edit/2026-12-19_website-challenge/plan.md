@@ -40,3 +40,10 @@
   - She said she may re-record "茉莉AI创业的第六天"; until then the cut version stays.
 - 2026-12-19: Jasmine asked for happier music and sent a screen recording of someone else's Reel for its music only ("其他东西你不要加先"). The person in it talks over the music from 3.8 s to the end (Local Whisper), so only 0-3.7 s is music alone; the track cannot be cleanly taken out without a separation model (not installed; not downloaded). Asked her for the song name / original file, or to add it from the IG music library when posting.
 - v3_no-music (2026-12-19): v2 with "Tag 三位朋友" (caption and checklist), no music, SFX kept. 40.1 s, -16.1 LUFS. `build_mix.sh` reads MUSVOL (default 0.55).
+- v4_no-music (2026-12-19), Jasmine's notes on v3:
+  - Opening sound: no "咚咚" (h04 + heartbeat). She wants the heavier "叮" from her multi-effect clip: h01 (tonal, about 453 Hz, long ring) at -4 dB, trimmed to 2.4 s with a 1 s fade. h02 heartbeat removed.
+  - No "茉莉AI创业" caption in the middle (the title already says it), unless she re-records that line.
+  - "免费帮 3 位老板做网站" now appears at 2.12 s, when she says "免费", not before.
+  - Face circle over the website zoomed out (head and shoulders, not just the face).
+  - Still no music: she will find the track in 剪映 and send it.
+  - 40.1 s, -16.1 LUFS. v1-v3 renders and mixes were deleted (recipes above); they can be rebuilt.
