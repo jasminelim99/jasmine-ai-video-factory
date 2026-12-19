@@ -24,10 +24,12 @@ Website line so far: layer 1 = Day 4, layers 3-4 = Day 5 (cake site). Layer 2 is
 | 3 | Carousel | Website layer 2 | 不是每个生意都需要网站，但有这 3 个情况就一定要 (her face on the cover; text below) |
 | 4 | Day 7 Reel | Property auto-reply, layer 1 | 做地产最怕的：客人半夜问，你早上才回，客人已经找别人了 |
 | 5 | Reel or carousel | From a real question (owner side) | 老板，你不懂电脑，也可以有自己的网站 (suggested 2026-12-18, not yet confirmed; replaces "电脑白痴也能用 AI 吗？") |
-| 6 | Carousel | Property auto-reply, layer 2 | 地产经纪哪些事可以交给 AI，哪些一定要自己来 |
-| 7 | Day 8 Reel | Property auto-reply, layer 3 | 我帮地产朋友做的自动回复：问买/租、预算、区域、类型、时间 → 发房源/约看房 → 把整理好的资料交给经纪 |
-| 8 | Reel or post | Personal story (seasonal) | 年底回顾：2026 年我做的决定 (end of December) |
-| 9 | Day 9 Reel | Property auto-reply, layer 4 | 朋友用了之后的变化 (only with real results) |
+| 6 | AIGC Reel | AI 30 秒变身 #1 (new series, 2026-12-19) | 一张 kopitiam 纸菜单，30 秒变成可以点餐的网站 (see "AIGC series" below) |
+| 7 | Carousel | Property auto-reply, layer 2 | 地产经纪哪些事可以交给 AI，哪些一定要自己来 |
+| 8 | Day 8 Reel | Property auto-reply, layer 3 | 我帮地产朋友做的自动回复：问买/租、预算、区域、类型、时间 → 发房源/约看房 → 把整理好的资料交给经纪 |
+| 9 | Reel or post | Personal story (seasonal) | 年底回顾：2026 年我做的决定 (end of December) |
+| 10 | AIGC Reel | AI 30 秒变身 #2 | 一盒砂拉越本地产品，变成品牌海报 + 网站 |
+| 11 | Day 9 Reel | Property auto-reply, layer 4 | 朋友用了之后的变化 (only with real results) |
 
 Challenge episodes (one Reel per chosen business) slot in between these as the previews get done.
 Ideas from real questions (use when they fit):
@@ -53,6 +55,29 @@ Ideas from real questions (use when they fit):
 - After posting: a Story with a question sticker the same day, message a few owner friends personally, reply to comments within the first hour.
 - If few people sign up, approach shops directly (for example Miri wedding businesses), using the challenge as the reason to reach out.
 - Episodes: owner's problem → the preview → the owner's reaction. Wrap-up only with real results.
+
+## AIGC series: AI 30 秒变身 (Jasmine asked to add it, 2026-12-19)
+Based on three Reels she sent (same creator): something ordinary → given to AI → about 30 s later a finished result (a paper menu → an ordering app; a soy-milk carton → brand visuals + a website). The one about photo prompts / selfie collages is left out: it attracts people who want pictures of themselves, not business owners.
+- **Why it fits:** the result is her own service (websites, ordering pages, brand visuals), so owners think "我的店也可以这样". It brings reach and "哇"; the Day N series still carries the business.
+- **How often:** about 1 AIGC Reel per 3-4 Day N posts. Not a separate brand: she stays "the Sarawak girl who helps owners with AI", not an AI teacher.
+- **Format** (brand-sheet F10 talking head):
+  - She opens on camera and names the real shop or product ("这是美里一间 kopitiam 的菜单").
+  - The middle is real screen recordings, step by step, then the finished result, which must really work and be clickable. No fake screens.
+  - She closes on camera with one line, then the CTA.
+  - Tool names get one mention at most; the focus is the result.
+- **CTA:** comment a keyword; the reply goes by DM, and she can ask people to follow first. Alternate the two kinds, never the same kind twice in a row (Day 5 rule):
+  - Lead: "留言「菜单」，我帮你看看你的菜单可以怎样变成网站".
+  - Growth: "留言「菜单」，我送你这个指令". This draws AI learners, so use it less often.
+- **Bonus:** run the comment → DM step on her own auto-reply, then film "我的留言自动回复是怎么做的": the video shows the service she sells.
+- **Topic bank** (Sarawak first):
+  1. kopitiam / 茶室 paper menu → an ordering web page
+  2. a Sarawak product (kek lapis, pepper, Bario rice) → brand posters + a website
+  3. a handwritten price list → a beauty-salon booking page
+  4. a phone photo of a product → a clean product shot
+  5. one shop photo → a 15 s promo clip
+  6. one shop intro → captions in Chinese, English and Malay
+  7. the shop's Google reviews → "what customers love / complain about most"
+- Use real shops where possible (her contacts or the challenge winners, with permission), so each one also becomes a case.
 
 ## Carousel #3 text (Jasmine approved the content 2026-12-18; hook is my pick, not yet confirmed)
 1. Cover (her face): 不是每个生意都需要网站，但有这 3 个情况就一定要 👇
@@ -88,3 +113,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-18 | #1 dad Reel finished; challenge script updated with her line 3 (show finished sites by industry) and a per-site screen-recording list | Jasmine (chat) |
 | 2026-12-18 | #3 carousel replaced: "不是每个生意都需要网站，但有这 3 个情况就一定要" (old IG/Linktree topic dropped, Jasmine: hook not special). #5 to be replaced (topic not chosen yet) | Jasmine (chat) |
 | 2026-12-19 | Challenge is now 3 owners by lucky draw on 27 Dec (Jasmine's video); it is Day 6, so the property episodes move to Day 7-9; carousel #3 CTA updated | Jasmine (chat) |
+| 2026-12-19 | New AIGC series "AI 30 秒变身" (from three Reels Jasmine sent): about 1 per 3-4 Day N; #1 kopitiam menu → ordering page (post 6), #2 Sarawak product → brand + website (post 10); later posts renumbered | Jasmine (chat) |
