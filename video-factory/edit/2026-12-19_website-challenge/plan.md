@@ -33,3 +33,8 @@
 
 ## Render log
 - v1 (2026-12-19): 39.7 s, -14.9 LUFS, peak -1.9 dBFS.
+- v2 (2026-12-19): Jasmine's notes on v1: captions should come in short separate chunks like her Day 1/Day 3, not a whole line; add an attention hit at the start "跟着我之前教你的方式".
+  - Captions re-cut to 2-6 character chunks on the Local Whisper word timings (her Day 3 style, F4).
+  - 0.35 s lead-in: her first frame snaps from 1.18x to 1x zoom with h04 "噔" (-10 dB) and h02 heartbeat (-12 dB, fades out from 1.4 s), as in Part G; the title types in after it. `build_mix.sh` takes the lead as a 3rd argument.
+  - 40.1 s, -14.8 LUFS, peak -1.8 dBFS.
+  - She said she may re-record "茉莉AI创业的第六天"; until then the cut version stays.

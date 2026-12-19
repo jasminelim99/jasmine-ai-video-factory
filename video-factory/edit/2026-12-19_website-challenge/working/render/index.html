@@ -57,23 +57,25 @@ html,body{margin:0;background:#000}
 // All times are output seconds (the base video is already cut and sped to 1.2x; see working/audio/cuts_v1.json).
 const FR='/tmp/claude-0/s/674802076030/scratchpad/d6/fr/';
 const SITE='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-15_day-5-website/working/site/scroll_home/';
-const NF=1192, END=39.70;
+const NF=1192, END=39.70+0.35;
 const pad=(n,k)=>String(n).padStart(k,'0');
 const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
 const lerp=(a,b,t)=>a+(b-a)*t;
 const T={hookEnd:5.21,site:9.22,cards:11.25,offer:14.15,cond:19.44,join:23.59,date:32.62,card1:34.50,card2:35.45,bye:37.92};
-const CAPS=[[5.40,'如果今天你的生意'],[6.30,'没有网站的话'],[7.00,'那这个影片'],[7.70,'就是给你的'],
-[8.58,'茉莉AI创业'],[9.22,'我最近在用AI'],[10.05,'帮小生意做网站'],[11.30,'不限任何的行业'],[12.36,'就只要是想让'],[13.15,'生意可以被看见'],
-[14.25,'免费帮你做一个首页'],[15.62,'你喜欢才付钱'],[16.78,'不喜欢也没有关系'],[17.74,'砂拉越或者是西马'],[18.88,'都可以'],
-[19.44,'这次的小小条件'],[20.68,'我可以把做网站的过程'],[22.32,'录下来'],[22.70,'然后分享在IG'],
-[23.76,'如果有想要参加'],[24.95,'这个challenge的老板们'],[26.80,'可以follow我'],[27.82,'然后tag一位朋友'],[28.70,'在comment'],
-[29.52,'并且讲你们'],[30.48,'做什么生意的'],[31.55,'然后repost在你们的story'],[32.70,'然后我就是在'],[33.30,'12月27'],[34.50,'']];
+const CAPS=[[5.44,'如果今天'],[5.70,'你的生意'],[6.16,'没有网站的话'],[7.04,'那这个影片'],[7.74,'就是给你的'],
+[8.58,'茉莉AI创业'],[9.24,'我最近'],[9.56,'在用AI'],[10.08,'帮小生意'],[10.76,'做网站'],[11.36,'不限任何的'],[11.98,'行业'],[12.40,'就只要是'],[12.84,'想让生意'],[13.50,'可以被看见'],
+[14.30,'免费帮你'],[14.80,'做一个首页'],[15.68,'你喜欢'],[16.06,'才付钱'],[16.82,'不喜欢'],[17.16,'也没有关系'],[17.78,'砂拉越'],[18.14,'或者是西马'],[18.92,'都可以'],
+[19.44,'这次的'],[20.00,'小小条件'],[20.72,'我可以把'],[21.58,'做网站的过程'],[22.36,'录下来'],[22.70,'然后分享在IG'],
+[23.80,'如果有想要'],[24.58,'参加这个'],[25.40,'challenge的'],[26.18,'老板们'],[26.84,'可以follow我'],[27.86,'然后tag'],[28.10,'一位朋友'],[28.72,'在comment'],
+[29.56,'并且讲你们'],[30.52,'做什么生意的'],[31.58,'然后repost'],[31.82,'在你们的story'],[32.74,'然后我就是在'],[33.36,'12月27'],[34.50,'']];
 const LIST=[26.84,27.86,29.52,31.55];
 const $=id=>document.getElementById(id);
 async function setSrc(el,src){if(el.getAttribute('src')!==src){el.src=src;}if(!el.complete||!el.naturalWidth)await el.decode().catch(()=>{});}
 function show(id){for(const L of ['Lvid','Lsite','Lcards'])$(L).style.display=(L===id)?'block':'none';}
 const frame=t=>FR+'f'+pad(Math.max(1,Math.min(NF,Math.round(t*30)+1)),4)+'.jpg';
-async function render(t){
+const LEAD=0.35;
+async function render(t0){
+  const lead=t0<LEAD; const t=Math.max(0,t0-LEAD);
   let pip=false, capPos='b';
   // picture
   if(t>=T.site && t<T.cards){ show('Lsite'); const i=Math.round(lerp(0,200,ease((t-T.site)/(T.cards-T.site)))); await setSrc($('shot'),SITE+'f'+pad(i,3)+'.jpg'); $('shot').style.transform='translate(-45px,40px)'; pip=true; capPos='t';
@@ -82,11 +84,11 @@ async function render(t){
       const c=$('c'+k); c.style.opacity=t<s?0:1; c.style.transform=`translateY(${lerp(80,0,u)}px) scale(${lerp(0.9,1,u)*(k<3?lerp(1,0.94,nxt):1)}) rotate(${[-2,1.6,-1.2,0][k]*u}deg)`;
       const p=$('p'+k); p.style.opacity=(t>=s && (k==3||t<s+0.62))?u:0; }
   } else { show('Lvid'); await setSrc($('vid'),frame(t));
-    const zoom=((t>=5.21&&t<T.site)||(t>=T.cond&&t<T.join)||(t>=T.date&&t<T.bye))?1.08:1.0; $('vid').style.transform=`scale(${zoom})`; }
+    const zoom=((t>=5.21&&t<T.site)||(t>=T.cond&&t<T.join)||(t>=T.date&&t<T.bye))?1.08:1.0; $('vid').style.transform=`scale(${lead?lerp(1.18,1.0,ease(t0/LEAD)):zoom})`; }
   $('pip').style.display=pip?'block':'none';
   if(pip) await setSrc($('pipimg'),frame(t));
   // title (hook)
-  $('title').style.display=t<T.hookEnd?'block':'none';
+  $('title').style.display=(t<T.hookEnd&&!lead)?'block':'none';
   if(t<T.hookEnd){ capPos='none';
     const T1='茉莉AI创业 DAY 6'; const n=Math.min(T1.length,Math.floor(t/0.05)+1); $('t1').innerHTML=T1.slice(0,n)+'<span style="visibility:hidden">'+T1.slice(n)+'</span>';
     const u=ease((t-0.72)/0.28); $('t2').style.opacity=t<0.72?0:u; $('t2').style.transform=`scale(${lerp(0.82,1,u)})`;
@@ -102,7 +104,7 @@ async function render(t){
   // captions
   let txt=''; for(const[s,x] of CAPS){ if(t>=s-0.02) txt=x; }
   if(capPos==='none') txt='';
-  const c=$('cap'); c.textContent=txt; c.style.fontSize=(txt.length>10?72:86)+'px'; c.style.top=(capPos==='t'?300:1480)+'px';
+  const c=$('cap'); c.textContent=txt; c.style.fontSize=(txt.length>8?78:86)+'px'; c.style.top=(capPos==='t'?300:1480)+'px';
 }
 window.render=render; window.END=END; window.T=T;
 </script></body></html>
