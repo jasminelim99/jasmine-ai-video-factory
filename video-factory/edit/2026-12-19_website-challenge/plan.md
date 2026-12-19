@@ -54,3 +54,4 @@
   - "砂拉越或者是西马都可以": split screen, top IMG_4252 (dad walking the street at dusk, read as Sarawak) labelled "砂拉越", bottom IMG_8669 (mall LED selfie, read as KL) slides in at "西马"; caption sits on the seam. Locations are my reading; ask her.
   - "我可以把做网站的过程录下来，然后分享在IG": her Day 5 iPad screen recordings on a card (typing to Claude, then opening the Melle site), face circle on.
   - 40.1 s.
+- v7 (2026-12-19): Jasmine found the two clips for "砂拉越或者是西马" odd and asked whether to use flags. Flags don't fit (西马 has no flag of its own), so it is now a Malaysia map (Natural Earth 1:50m countries, public domain; `working/site/malaysia_map.svg`): Malaysia in red, neighbours light grey, edges faded. Pin "砂拉越" pops at "砂拉越", pin "西马" at "西马"; caption at the top, face circle on. Audio mix_v5. 40.1 s.
