@@ -43,7 +43,8 @@ From the Xiaohongshu mentor's two videos (see `reference-analysis/xhs-mentor_sea
 Use it for every teaching or selling script (Day N, carousels, AIGC). Personal story Reels keep
 brand-sheet Part G, but still open on a problem the viewer has and end on one clear CTA.
 
-1. 钩子: name the topic + 「真相」/「很多老板都做错」
+1. 钩子: name who should watch (「如果你是开店的老板……」) or the topic + 「真相」/「很多老板都做错」
+1b. 承诺: what they get by the end (「1 分钟教你……」「不用每天……」)
 2. 痛点: the mistake the owner is making now, in their own words
 3. 反转: say the common belief is wrong; give the new view
 4. 例子: one real trade, one real person, one real moment (e.g. a WhatsApp at 11 pm)
@@ -146,4 +147,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | New AIGC series "AI 30 秒变身" (from three Reels Jasmine sent): about 1 per 3-4 Day N; #1 kopitiam menu → ordering page (post 6), #2 Sarawak product → brand + website (post 10); later posts renumbered | Jasmine (chat) |
 | 2026-12-19 | Dad Reel insights added (3,503 views in a day, 75.8% non-followers, about 10 s average watch, 2 profile visits) | Jasmine (screenshots) |
 | 2026-12-19 | New "Copy structure" section: the 8-step mentor formula for every script, with hook/reversal/CTA for posts 3-11 | Jasmine (chat) |
+| 2026-12-19 | Copy structure: added the 承诺 step and the "who should watch" hook (mentor video 2 opening) | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
