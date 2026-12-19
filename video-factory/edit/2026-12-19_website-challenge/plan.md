@@ -27,9 +27,9 @@
   - "我最近在用AI帮小生意做网站": Melle Pâtisserie scroll (Day 5 capture) with her live face in the circle.
   - "不限任何的行业…": the four real site previews from jasmine-ai-solutions.vercel.app (wedding, CoolAir, beauty, Melle; `working/site/`), each with an industry label.
   - Gentle 1.08 punch-in on alternate sections to soften the jump cuts.
-  - Join steps build as a checklist at the top (Follow 我 / Tag 一位朋友 / 留言你做什么生意 / Repost 到你的 Story) and stay to the end.
+  - Join steps build as a checklist at the top (Follow 我 / Tag 三位朋友 / 留言你做什么生意 / Repost 到你的 Story) and stay to the end.
   - End card from "我就是会抽出": "12月27日" then "抽出 3 位老板" with 叮.
-- To check with Jasmine: whether she says "tag 一位朋友" (Whisper heard "上位/三位"); the wedding/beauty screen recordings she offered could replace the still previews.
+- Jasmine confirmed (2026-12-19): it is "tag 三位朋友" (three friends). the wedding/beauty screen recordings she offered could replace the still previews.
 
 ## Render log
 - v1 (2026-12-19): 39.7 s, -14.9 LUFS, peak -1.9 dBFS.

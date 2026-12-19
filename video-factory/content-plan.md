@@ -34,7 +34,7 @@ Ideas from real questions (use when they fit):
 - "我表姐问我：你到底在做什么？" → a one-line explanation in business-owner terms
 
 ## Website challenge: 免费帮 3 位老板做网站 (Jasmine approved 2026-12-18; changed to 3 owners by lucky draw on 2026-12-19)
-- Final mechanics (her video, 2026-12-19): follow her, tag one friend in the comments, say what business you run, repost to your Story; she draws 3 owners on 27 Dec and announces them on IG. The free homepage, "pay only if you like it", Sarawak or West Malaysia, and filming the process all stay.
+- Final mechanics (her video, 2026-12-19): follow her, tag three friends in the comments (Jasmine confirmed "tag 三位朋友"), say what business you run, repost to your Story; she draws 3 owners on 27 Dec and announces them on IG. The free homepage, "pay only if you like it", Sarawak or West Malaysia, and filming the process all stay.
 - Offer: a free homepage preview. The owner pays to go live only if they like it (price discussed privately). If they don't like it, no charge.
 - Who: 5 owners, Sarawak or West Malaysia. Try to pick a mix of places and trades so the episodes differ.
 - Condition: Jasmine films the process and shares it; a real one-line review afterwards if they're happy.
