@@ -50,3 +50,7 @@
 - v5 (2026-12-19): v4 picture with the happy music Jasmine sent (assets/music/2026-12-19_day-6-bgm-happy_from-jasmine.m4a, from her 剪映 clip, 60.2 s, instrumental; gitignored). Played once from 0 s, no loop.
   - Her ask: voice louder, music softer, but blended, not choppy. Static levels (no ducking), as in F6: voice +1.8 dB after loudnorm (-13.9 LUFS); music about 10 dB under (about -24 LUFS). The track's first 16 s are about 6 dB softer, so they get 3 dB more (0.36 → 0.255 over 16-17 s). 0.3 s fade-in, 1.3 s fade-out.
   - `build_mix.sh` now reads MUSIC, MUSEXPR and VOICEGAIN. 40.1 s, -14.0 LUFS, peak -1.8 dBFS.
+- v6 (2026-12-19): Jasmine: the face-only stretch at "砂拉越或者是西马…录下来" is dull; add pictures. Audio is mix_v5.
+  - "砂拉越或者是西马都可以": split screen, top IMG_4252 (dad walking the street at dusk, read as Sarawak) labelled "砂拉越", bottom IMG_8669 (mall LED selfie, read as KL) slides in at "西马"; caption sits on the seam. Locations are my reading; ask her.
+  - "我可以把做网站的过程录下来，然后分享在IG": her Day 5 iPad screen recordings on a card (typing to Claude, then opening the Melle site), face circle on.
+  - 40.1 s.
