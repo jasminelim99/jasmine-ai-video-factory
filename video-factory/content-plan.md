@@ -41,7 +41,13 @@ Posts (about one every 2 days):
    What each site shows (live check 2026-12-20): Melle = menu by category (cakes, pastries, waffles, ice cream, drinks), Add to Cart / Order Now, track order; Jasmine Ever After = 4 wedding styles, 2 packages, a 4-step "tell us your wedding" form, how to buy; CoolAir Pro = cleaning, repair, installation, Book Now, WhatsApp, service area Miri; Jasmine Beauty Center = treatments with time, BOOK buttons, hours; Jasmine AI Solutions = website examples.
    On-screen cards: 同一个问题，不用回十次/ 不知道放什么 / 放客人常问的 / 蛋糕・婚礼・冷气・美容 / 帮你回答客人 / 留言你的生意
    Shots: each demo site scrolling (screen recording, about 1.5 s each in the edit; first frame is a site moving); talking head; typing. Sites are 示范 (demo), never called client work.
-   Comments: DM each owner and tell them what their site should show (a lead conversation, no toolkit).
+   When someone comments their business (draft 2026-12-20, no prices):
+   - Reply under the comment, naming their trade: 蛋糕店很适合有网站！已经 DM 你了 🤍
+   - DM 1: 你好！谢谢你留言～我帮你看看你的网站可以放什么 😊 先问你 3 件事：1. 你的店在哪里？2. 客人最常问你哪 3 个问题？3. 现在客人都是怎样找到你的？(FB、IG、朋友介绍……)
+   - DM 2 (after they answer): 照你讲的，你的网站最重要放这 3 样：1. ___ 2. ___ 3. ___。这样客人问之前就看到了，你就不用一直回同样的问题。我现在免费帮 3 位老板做网站首页，喜欢才付钱，要不要参加？(while the challenge runs to 27 Dec; after that: 要不要我帮你做一个看看？)
+   - What to suggest: their 3 most-asked questions turned into sections (menu or services, booking or ordering, location and hours, past work, packages).
+   - Not a fixed keyword, so a keyword auto-DM cannot catch every comment; reply by hand, or set the trigger to common trades.
+   - Same follow-up rule as Day 7: nudge once after 1-2 days, then stop.
 4. Carousel：Day 3 模板「新客人进来，先问这 4 件事」(repurposes Day 3 做 Sales 不要每次从 0 开始, the top post for follows). A save-worthy checklist: the questions to collect before quoting (需要什么、预算、地点、什么时候要), plus how AI can ask them first. Cover hook from Day 3's problem: 每个新客人都要从 0 问起？ CTA: 收藏起来 + 留言「模板」. Slide text to be written with the 8-step structure before posting. If a Reel says 「关注我，明天发这个模板」, post the carousel the very next day.
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
 6. 开店老板每天被问最多的 5 个问题 (shareable)
