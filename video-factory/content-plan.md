@@ -66,6 +66,28 @@ Topics start from the owner's problem, not from the AI tool.
 | 10 AIGC #2 | 好产品，但包装和网站看起来很普通 | 一盒产品变成品牌海报 + 网站 | 留言你的产品 |
 | 11 Day 9 | (only with real results) | 证据 step = the friend's real change | 留言「回客人」 |
 
+## Proof and shareable content (Jasmine approved 2026-12-20)
+
+Rule of thumb: in every 4 posts, at least 1 proof post and 1 shareable post; the rest follow the list above.
+Angles come from the Notion "100 天破局计划" (see `reference-analysis/notion_100-day-plan-and-reels-prompts.md`).
+
+**Proof (让人相信你)**. Never invent results; sample sites are called 示范, not client work.
+- Now: sample sites (cake, wedding, aircond, beauty) as "photo/intro → finished site" screen recordings, marked 示范
+- Now: her own account as proof (30-day IG views up to 48.5K since coming home)
+- Now: "做 sales 拿过奖的人，为什么转做 AI" (she understands turning enquiries into orders)
+- Now: a real-time build, "我花 2 小时做好一个网站"
+- Coming: Day 6 challenge entries count; the 3 winners' before/after; owners' reactions (ask permission)
+- Coming: property friend's auto-reply, reply time before vs after
+- Coming: DM/enquiry screenshots, only with permission, names and numbers hidden
+- Habits: film the "before" every time; Story highlight 「客人反馈」; add each new proof there
+
+**Shareable (让人想转给开店的朋友)**. Owners' own words, local flavour (Sarawak, Miri, kopitiam, Manglish), light and funny. End with "tag 一个每天回 WhatsApp 回到累的老板", never "请分享".
+1. 开店老板每天被问最多的 5 个问题（「在哪里？」「几点开？」「还有吗？」……）
+2. 客人说「我考虑一下」，其实是在想什么
+3. 开店老板 vs 打工的人：晚上 11 点的手机
+4. 砂拉越小店最常见的 3 个漏客人的地方
+5. 你身边有没有一个老板，一直说「等我有空就做网站」？
+
 ## Website challenge: 免费帮 3 位老板做网站 (Jasmine approved 2026-12-18; changed to 3 owners by lucky draw on 2026-12-19)
 - Final mechanics (her video, 2026-12-19): follow her, tag three friends in the comments (Jasmine confirmed "tag 三位朋友"), say what business you run, repost to your Story; she draws 3 owners on 27 Dec and announces them on IG. The free homepage, "pay only if you like it", Sarawak or West Malaysia, and filming the process all stay.
 - Offer: a free homepage preview. The owner pays to go live only if they like it (price discussed privately). If they don't like it, no charge.
@@ -152,4 +174,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | New "Copy structure" section: the 8-step mentor formula for every script, with hook/reversal/CTA for posts 3-11 | Jasmine (chat) |
 | 2026-12-19 | Copy structure: added the 承诺 step and the "who should watch" hook (mentor video 2 opening) | Jasmine (chat) |
 | 2026-12-19 | Carousel #3 rewritten to the 8-step structure (8 slides; slides 6-8 reworked so each leads into the next) | Jasmine (chat) |
+| 2026-12-20 | New "Proof and shareable content" section: 1 proof + 1 shareable post in every 4; proof list and 5 shareable topics | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
