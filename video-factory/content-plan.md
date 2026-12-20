@@ -26,7 +26,7 @@ Posts (about one every 2 days):
 (Old #1 "做 sales 拿奖的人，为什么转做 AI？" dropped 2026-12-20: Jasmine says Top Performers is not related, and Day 1 already told why she moved to AI.)
 1. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
    Script v3 (Jasmine approved 2026-12-20; lines 2-4 in her own words; about 185 characters, about 32-35 s at her Day 3 pace of 5.9 characters/s; the example is a question to viewers, not her own story):
-   钩子 开店的老板，客人晚上 11 点问你价钱，你早上才回，他还在吗？/ 承诺 3 个方法，教你睡觉也不会漏掉客人。/ 痛点 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal。/ 反转 有时候客人不是不跟你买，是你 reply 太慢了。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI。关注我，下一支教你怎样跟进说「我考虑一下」的客人。
+   钩子 开店的老板，客人晚上 11 点问你价钱，你早上才回，他还在吗？/ 承诺 3 个方法，教你睡觉也不会漏掉客人。/ 痛点 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal。/ 反转 有时候客人不是不跟你买，是你 reply 太慢了。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI 先回。(one ask only, 2026-12-20: Jasmine found an added follow line about the 27 Dec winners off-topic; the follow ask goes in the caption)
    Shots: hook to camera at night (low light); phone with night WhatsApp notifications, names hidden; Day 3 AI flow footage; CTA to camera.
 2. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
 3. 你做哪一行？你的网站可以长这样 (5 demo sites; replaces 回砂拉越 Part 2, Jasmine approved 2026-12-20: she wants posts that lead to paid work, and Part 2 builds liking but rarely brings clients)
@@ -270,4 +270,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Day 7 script v3: Jasmine rewrote 承诺, 痛点 and 反转 in her own words | Jasmine (chat) |
 | 2026-12-20 | Two-week #3 is now "你做哪一行？你的网站可以长这样" (5 demo sites, lead CTA); 回砂拉越 Part 2 and its trial cut parked until after 3 Jan | Jasmine (chat) |
 | 2026-12-20 | Wider positioning 「帮小生意用 AI 做生意」; content mix from 3 Jan (35% replies/automation, 30% websites, 35% AIGC for owners); education/team topics for later | Jasmine (chat) |
+| 2026-12-20 | Day 7 CTA: one ask only (留言「回客人」); no follow line at the end | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
