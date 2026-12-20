@@ -33,7 +33,9 @@ local machine. Markdown, logos, screenshots and project files are committed.
 
 ## Skills to use (Jasmine asked, 2026-12-20)
 
-Use these without being asked. The environment's setup script installs them globally.
+Use them without being asked, but only the one that fits the task at hand: not every skill
+in every chat, and none for a quick question or a simple answer. The environment's setup
+script installs them globally.
 
 - **Planning content** (posts, Reels, carousels, captions, Stories, DMs, profile, insights):
   the Instagram skills `ig-plan`, `ig-reel`, `ig-caption`, `ig-carousel`, `ig-story`,
