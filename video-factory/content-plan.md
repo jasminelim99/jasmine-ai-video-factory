@@ -79,6 +79,27 @@ Reading: credibility (award) and owner-relevant methods (Day 3) convert best; sh
 ## Positioning
 A Sarawak girl starting a business with AI, who builds websites and AI auto-replies for small businesses. She focuses on done-for-you websites and automation. Her community (RM300) and 1:1 coaching (RM688) are not pushed in posts.
 
+Wider positioning (Jasmine approved 2026-12-20): 「帮小生意用 AI 做生意」. One positioning, more varied content. Reason: many people can now build a website themselves with Claude, so websites alone get narrower; AIGC for owners adds more services to sell (product photos, posters, 15 s promo clips, menus, captions in Chinese, English and Malay).
+
+Content mix from 3 Jan (the two-week plan to 3 Jan stays as it is):
+| Pillar | Share | Examples |
+|---|---|---|
+| Replying to customers / automation | about 35% | Day 7, 「我考虑一下」 |
+| Websites | about 30% | 5 demo sites, carousel #3 |
+| AIGC for owners | about 35% | "AI 30 秒变身" series below |
+
+Test before filming any AIGC post: would a shop owner think 「我的店也可以这样」? If not, skip it. No AIGC for its own sake (AI selfies, cartoon filters, trend effects): views but no buyers, and it blurs what she does.
+
+Education / team line (later, Jasmine's idea 2026-12-20): her own real journey of getting paid work with AI serves both owners and people who want to learn. About 1 in 4 posts at most, so the profile does not read as a course seller. Only her own real numbers; never her leader's income, never "join and you will earn".
+| # | Topic | Hook | Reversal / line | CTA | When |
+|---|---|---|---|---|---|
+| 1 | 我用 AI 接到第一个商单的过程 | 3 个月前我还在 KL 做 sales，现在我用 AI 接单 | 不是会写程序才可以，是你要会找到客人的问题 | 留言「AI」 | after the first paid job |
+| 2 | 不会写程序，也能用 AI 帮老板做网站 | 我不会写一行 code，但我做了 5 个网站 | 工具人人都有，会用的人才赚到钱 | 留言「AI」 | after 3 Jan |
+| 3 | 新手用 AI 接单最常犯的 3 个错 | 用 AI 接单，第一个月我犯了这 3 个错 | 先找客人，再学工具 | 收藏 + 留言「新手」 | after 3 Jan, real mistakes only |
+| 4 | 送一个指令：用 AI 做网站首页 | 这个指令，我用来做了 5 个网站 | 送你方法，不如带你做一次 | 留言「指令」 | after 3 Jan |
+| 5 | 为什么我选择跟团队一起学 | 一个人学 AI，我卡了很久 | 一个人走得快，一群人走得远 | 留言「团队」 | only once she has real results |
+| 6 | 我第一个月用 AI 赚到多少 | 用 AI 接单第一个月，真实数字给你看 | 真实的数字，就算小，也比吹牛有用 | 关注我看第二个月 | only with real numbers |
+
 ## Layers (per line)
 1. Pain or belief (Reel) → 2. Choosing a direction (carousel) → 3. How it's done (Reel or carousel) → 4. Proof (Stories, then a Reel).
 
@@ -248,4 +269,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Day 7 script v2 (example as a question to viewers; cut to about 32-35 s) | Jasmine (chat) |
 | 2026-12-20 | Day 7 script v3: Jasmine rewrote 承诺, 痛点 and 反转 in her own words | Jasmine (chat) |
 | 2026-12-20 | Two-week #3 is now "你做哪一行？你的网站可以长这样" (5 demo sites, lead CTA); 回砂拉越 Part 2 and its trial cut parked until after 3 Jan | Jasmine (chat) |
+| 2026-12-20 | Wider positioning 「帮小生意用 AI 做生意」; content mix from 3 Jan (35% replies/automation, 30% websites, 35% AIGC for owners); education/team topics for later | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
