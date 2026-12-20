@@ -22,6 +22,9 @@ Posts (about one every 2 days):
 2. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
 3. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
 4. 回砂拉越 Part 2：用数字讲为什么更有效率 (repurposes 回砂拉越)
+   Script v1 (Jasmine confirmed facts 2026-12-20: back 1 month, 5 sites made: Jasmine AI Solutions, Melle cake, CoolAir, wedding, beauty; she does NOT use AI auto-reply yet, so it is "next step"):
+   钩子 以前在 KL 做 sales，我最怕的不是没客人，是一直被打断。/ 痛点 客人问东问西、要 follow up、怕漏掉重要信息，一件事都做不完。/ 证据 回砂拉越一个月，我静下来，专心做好了 5 个网站。/ 反转 但我发现，真正打断我的不是地方，是每天手动回客人。/ 下一步 所以接下来，我要让 AI 先帮我回常被问的问题，重要的才交给我。/ 金句 不是没有时间，是你的时间一直被打断。/ CTA 如果你也每天被 WhatsApp 打断，关注我，看我怎样设置。转给一个回客人回到累的朋友。
+   Follow-up episode: Jasmine sets up her own AI auto-reply and shows it.
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
 6. 开店老板每天被问最多的 5 个问题 (shareable)
 7. 27 Dec：公布 3 位老板 (proof)
