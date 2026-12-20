@@ -10,9 +10,29 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 - Account, 19 Nov-18 Dec (screenshots 2026-12-19): 48,526 views (followers 54.1%, non-followers 45.9%), 8,209 viewers (+682.6%). Views by type: Stories 49.2%, Reels 44.1%, posts 6.7%. Top cities: Kuala Lumpur 13.5%, Miri 12.0%, Singapore 10.6%, Kuching 5.5% (countries: Malaysia, Singapore, Taiwan, Australia). Profile activity 1,111 (+325.7%): 1,103 profile visits but only 8 external link taps (about 0.7%), so the bio and link are the main leak between attention and inquiries.
 - So every post shows her face. Personal stories bring reach; Day N carries the business layers; Stories carry trust and inquiries.
 
+## Two-week follower plan, 21 Dec - 3 Jan (Jasmine approved 2026-12-20)
+
+Goal: about 100 new follows (now about 17 per two weeks), net +70; follows per 1,000 views from about 0.3 to 2.
+Checks: 27 Dec 40 follows; 3 Jan 100. Every Sunday Jasmine screenshots Followers → last 7 days.
+
+Day 1, profile: name field 「茉莉 Jasmine｜帮老板做网站・AI回客人」; pin Top Performers, 回砂拉越, Day 6 challenge; highlights 挑战 → 作品 → AI服务 → 关于我 (AI剪辑 to the back or out); link to the website examples page (WhatsApp button already there).
+
+Posts (about one every 2 days):
+1. 做 sales 拿奖的人，为什么转做 AI？(repurposes Top Performers: credibility + method)
+2. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
+3. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
+4. 回砂拉越 Part 2：用数字讲为什么更有效率 (repurposes 回砂拉越)
+5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
+6. 开店老板每天被问最多的 5 个问题 (shareable)
+7. 27 Dec：公布 3 位老板 (proof)
+
+Every Reel: opening = an owner problem in their words; ending = a reason to follow now (「关注我，下一支教你 ___」) plus 「转给一个开店的朋友」; 15-40 s.
+Daily 15 min: answer every comment and DM; leave real comments on 5-10 local business accounts.
+This list replaces posts 3-11 above for these two weeks; the rest wait until after 3 Jan.
+
 ## Follows per post, 90 days (Claude in Chrome read of IG web insights, 2026-12-20)
 
-Account: 2,807 followers. 30 d: 44,779 views, 7,220 viewers, 44.3% non-followers, 1,043 profile visits. 90 d: 67,529 views, 9,406 viewers, 37.6% non-followers, 1,638 profile visits. Followers 19 Nov-18 Dec (app, Jasmine screenshot): +36 follows, -31 unfollows, net +5 (+0.2%). Two-week target proposed 2026-12-20: about 100 follows, net +70 or more (not yet confirmed by Jasmine).
+Account: 2,807 followers. 30 d: 44,779 views, 7,220 viewers, 44.3% non-followers, 1,043 profile visits. 90 d: 67,529 views, 9,406 viewers, 37.6% non-followers, 1,638 profile visits. Followers 19 Nov-18 Dec (app, Jasmine screenshot): +36 follows, -31 unfollows, net +5 (+0.2%). Two-week target proposed 2026-12-20: about 100 follows, net +70 or more (confirmed by Jasmine 2026-12-20).
 The 14 posts in 90 days brought 21 follows in total, all from Reels. Samples are tiny (0-5 per post): direction only. Views include Facebook.
 
 | Post | Date | Views | Follows | Shares | Saves |
@@ -200,4 +220,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | Carousel #3 rewritten to the 8-step structure (8 slides; slides 6-8 reworked so each leads into the next) | Jasmine (chat) |
 | 2026-12-20 | New "Proof and shareable content" section: 1 proof + 1 shareable post in every 4; proof list and 5 shareable topics | Jasmine (chat) |
 | 2026-12-20 | Added follows-per-post table for 90 days (Claude in Chrome read of IG web insights) | Jasmine (paste) |
+| 2026-12-20 | Two-week follower plan (21 Dec - 3 Jan): goal about 100 follows, profile fixes, 7 posts | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
