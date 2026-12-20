@@ -29,11 +29,13 @@ Posts (about one every 2 days):
    钩子 开店的老板，客人晚上 11 点问你价钱，你早上才回，他还在吗？/ 承诺 3 个方法，教你睡觉也不会漏掉客人。/ 痛点 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal。/ 反转 有时候客人不是不跟你买，是你 reply 太慢了。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI。关注我，下一支教你怎样跟进说「我考虑一下」的客人。
    Shots: hook to camera at night (low light); phone with night WhatsApp notifications, names hidden; Day 3 AI flow footage; CTA to camera.
 2. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
-3. 回砂拉越 Part 2：一个月，5 个网站 (repurposes 回砂拉越; real facts only, no made-up time or cost numbers)
-   Script v1 (Jasmine confirmed facts 2026-12-20: back 1 month, 5 sites made: Jasmine AI Solutions, Melle cake, CoolAir, wedding, beauty; she does NOT use AI auto-reply yet, so it is "next step"):
-   钩子 以前在 KL 做 sales，我最怕的不是没客人，是一直被打断。/ 痛点 客人问东问西、要 follow up、怕漏掉重要信息，一件事都做不完。/ 证据 回砂拉越一个月，我静下来，专心做好了 5 个网站。/ 反转 但我发现，真正打断我的不是地方，是每天手动回客人。/ 下一步 所以接下来，我要让 AI 先帮我回常被问的问题，重要的才交给我。/ 金句 不是没有时间，是你的时间一直被打断。/ CTA 如果你也每天被 WhatsApp 打断，关注我，看我怎样设置。转给一个回客人回到累的朋友。
-   Follow-up episode: Jasmine sets up her own AI auto-reply and shows it.
-   3b. Trial Reel, 15 s, cut from Part 2 (no new filming), posted 1-2 days after Part 2 as a trial Reel (non-followers only; not the same video posted twice). Keep: hook → 「1 个月，5 个网站」 → 金句. End line on screen and in caption: 「你会回老家发展吗？」 to draw comments. Share it to the grid only if it does well.
+3. 你做哪一行？你的网站可以长这样 (5 demo sites; replaces 回砂拉越 Part 2, Jasmine approved 2026-12-20: she wants posts that lead to paid work, and Part 2 builds liking but rarely brings clients)
+   Script v1 (ig-reel skill + 8-step structure; about 30 s at 5.9 characters/s, no beat over 4 s; hook formula Callout, own rating 8.5/10):
+   钩子 你做哪一行？你的网站可以长这样。/ 承诺 看完这 5 个，你就知道你的网站要放什么。/ 痛点 很多老板不做网站，是因为不知道要放什么。/ 反转 其实网站不用很复杂，放客人最常问的就够了。/ 例子 蛋糕店，放口味和怎样订。婚礼，放作品照片。冷气，放服务地区和预约。美容，放疗程和 booking。我自己的，放我做过的作品。/ 金句 网站不是用来好看的，是帮你回答客人的。/ 证据 这 5 个，都是我用 AI 做的示范网站。/ 总结 想客人常问什么，放上去，让他自己看。/ CTA 留言你做什么生意，我告诉你你的网站要放什么。
+   On-screen cards: 你的网站长这样？/ 不知道放什么 / 放客人常问的 / 蛋糕・婚礼・冷气・美容 / 帮你回答客人 / 留言你的生意
+   Shots: each demo site scrolling (screen recording, about 1.5 s each in the edit; first frame is a site moving); talking head; typing. Sites are 示范 (demo), never called client work.
+   To check before filming: each site really shows what its line says (flavours and ordering, photos, service areas and booking, treatments and booking).
+   Comments: DM each owner and tell them what their site should show (a lead conversation, no toolkit).
 4. Carousel：Day 3 模板「新客人进来，先问这 4 件事」(repurposes Day 3 做 Sales 不要每次从 0 开始, the top post for follows). A save-worthy checklist: the questions to collect before quoting (需要什么、预算、地点、什么时候要), plus how AI can ask them first. Cover hook from Day 3's problem: 每个新客人都要从 0 问起？ CTA: 收藏起来 + 留言「模板」. Slide text to be written with the 8-step structure before posting. If a Reel says 「关注我，明天发这个模板」, post the carousel the very next day.
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
 6. 开店老板每天被问最多的 5 个问题 (shareable)
@@ -42,6 +44,13 @@ Posts (about one every 2 days):
 Every Reel: opening = an owner problem in their words; ending = a reason to follow now (「关注我，下一支教你 ___」) plus 「转给一个开店的朋友」; 15-40 s.
 Daily 15 min: answer every comment and DM; leave real comments on 5-10 local business accounts.
 This list replaces posts 3-11 above for these two weeks; the rest wait until after 3 Jan.
+
+After 3 Jan (parked 2026-12-20): 回砂拉越 Part 2 and its 15 s trial cut, kept as written below.
+   3. 回砂拉越 Part 2：一个月，5 个网站 (repurposes 回砂拉越; real facts only, no made-up time or cost numbers)
+      Script v1 (Jasmine confirmed facts 2026-12-20: back 1 month, 5 sites made: Jasmine AI Solutions, Melle cake, CoolAir, wedding, beauty; she does NOT use AI auto-reply yet, so it is "next step"):
+      钩子 以前在 KL 做 sales，我最怕的不是没客人，是一直被打断。/ 痛点 客人问东问西、要 follow up、怕漏掉重要信息，一件事都做不完。/ 证据 回砂拉越一个月，我静下来，专心做好了 5 个网站。/ 反转 但我发现，真正打断我的不是地方，是每天手动回客人。/ 下一步 所以接下来，我要让 AI 先帮我回常被问的问题，重要的才交给我。/ 金句 不是没有时间，是你的时间一直被打断。/ CTA 如果你也每天被 WhatsApp 打断，关注我，看我怎样设置。转给一个回客人回到累的朋友。
+      Follow-up episode: Jasmine sets up her own AI auto-reply and shows it.
+      3b. Trial Reel, 15 s, cut from Part 2 (no new filming), posted 1-2 days after Part 2 as a trial Reel (non-followers only; not the same video posted twice). Keep: hook → 「1 个月，5 个网站」 → 金句. End line on screen and in caption: 「你会回老家发展吗？」 to draw comments. Share it to the grid only if it does well.
 
 ## Follows per post, 90 days (Claude in Chrome read of IG web insights, 2026-12-20)
 
@@ -238,4 +247,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Two-week plan: added how posts and profile split the work, and the Sunday check | Jasmine (chat) |
 | 2026-12-20 | Day 7 script v2 (example as a question to viewers; cut to about 32-35 s) | Jasmine (chat) |
 | 2026-12-20 | Day 7 script v3: Jasmine rewrote 承诺, 痛点 and 反转 in her own words | Jasmine (chat) |
+| 2026-12-20 | Two-week #3 is now "你做哪一行？你的网站可以长这样" (5 demo sites, lead CTA); 回砂拉越 Part 2 and its trial cut parked until after 3 Jan | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
