@@ -36,11 +36,11 @@ Posts (about one every 2 days):
    - If they are interested: move to WhatsApp or a call.
 2. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
 3. 你做哪一行？你的网站可以长这样 (5 demo sites; replaces 回砂拉越 Part 2, Jasmine approved 2026-12-20: she wants posts that lead to paid work, and Part 2 builds liking but rarely brings clients)
-   Script v1 (ig-reel skill + 8-step structure; about 30 s at 5.9 characters/s, no beat over 4 s; hook formula Callout, own rating 8.5/10):
-   钩子 你做哪一行？你的网站可以长这样。/ 承诺 看完这 5 个，你就知道你的网站要放什么。/ 痛点 很多老板不做网站，是因为不知道要放什么。/ 反转 其实网站不用很复杂，放客人最常问的就够了。/ 例子 蛋糕店，放口味和怎样订。婚礼，放作品照片。冷气，放服务地区和预约。美容，放疗程和 booking。我自己的，放我做过的作品。/ 金句 网站不是用来好看的，是帮你回答客人的。/ 证据 这 5 个，都是我用 AI 做的示范网站。/ 总结 想客人常问什么，放上去，让他自己看。/ CTA 留言你做什么生意，我告诉你你的网站要放什么。
-   On-screen cards: 你的网站长这样？/ 不知道放什么 / 放客人常问的 / 蛋糕・婚礼・冷气・美容 / 帮你回答客人 / 留言你的生意
+   Script v2 (2026-12-20: Jasmine asked for a shorter hook, a promise that connects, and lines that match what each demo site really shows; checked on the live sites 2026-12-20; about 31 s):
+   钩子 同一个问题，不用再回十次。/ 承诺 放上网站，客人自己会看。/ 痛点 可是很多老板不做网站，是因为不知道要放什么。/ 反转 其实不用很复杂，放客人最常问的就够了。/ 例子 你看这 5 个：蛋糕店，放菜单和网上下单。婚礼，放婚礼风格和配套。冷气，放服务项目和 WhatsApp 预约。美容，放疗程和 booking。我自己的，放我做过的作品。/ 金句 网站不是用来好看的，是帮你回答客人的。/ 证据 这些都是我用 AI 做的示范网站。/ 总结 想客人常问什么，放上去，让他自己看。/ CTA 留言你做什么生意，我告诉你你的网站要放什么。
+   What each site shows (live check 2026-12-20): Melle = menu by category (cakes, pastries, waffles, ice cream, drinks), Add to Cart / Order Now, track order; Jasmine Ever After = 4 wedding styles, 2 packages, a 4-step "tell us your wedding" form, how to buy; CoolAir Pro = cleaning, repair, installation, Book Now, WhatsApp, service area Miri; Jasmine Beauty Center = treatments with time, BOOK buttons, hours; Jasmine AI Solutions = website examples.
+   On-screen cards: 同一个问题，不用回十次/ 不知道放什么 / 放客人常问的 / 蛋糕・婚礼・冷气・美容 / 帮你回答客人 / 留言你的生意
    Shots: each demo site scrolling (screen recording, about 1.5 s each in the edit; first frame is a site moving); talking head; typing. Sites are 示范 (demo), never called client work.
-   To check before filming: each site really shows what its line says (flavours and ordering, photos, service areas and booking, treatments and booking).
    Comments: DM each owner and tell them what their site should show (a lead conversation, no toolkit).
 4. Carousel：Day 3 模板「新客人进来，先问这 4 件事」(repurposes Day 3 做 Sales 不要每次从 0 开始, the top post for follows). A save-worthy checklist: the questions to collect before quoting (需要什么、预算、地点、什么时候要), plus how AI can ask them first. Cover hook from Day 3's problem: 每个新客人都要从 0 问起？ CTA: 收藏起来 + 留言「模板」. Slide text to be written with the 8-step structure before posting. If a Reel says 「关注我，明天发这个模板」, post the carousel the very next day.
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
@@ -277,4 +277,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Two-week #3 is now "你做哪一行？你的网站可以长这样" (5 demo sites, lead CTA); 回砂拉越 Part 2 and its trial cut parked until after 3 Jan | Jasmine (chat) |
 | 2026-12-20 | Wider positioning 「帮小生意用 AI 做生意」; content mix from 3 Jan (35% replies/automation, 30% websites, 35% AIGC for owners); education/team topics for later | Jasmine (chat) |
 | 2026-12-20 | Day 7 CTA: one ask only (留言「回客人」); no follow line at the end | Jasmine (chat) |
+| 2026-12-20 | #3 5-demo-sites script v2: new hook 「同一个问题，不用再回十次」, promise that connects, example lines checked on the live sites | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
