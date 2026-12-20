@@ -31,6 +31,22 @@ local machine. Markdown, logos, screenshots and project files are committed.
 - Ideas from reference analysis are suggestions. They go into `brand-sheet.md` only after
   Jasmine approves them; record the date in its change log.
 
+## Skills to use (Jasmine asked, 2026-12-20)
+
+Use these without being asked. The environment's setup script installs them globally.
+
+- **Planning content** (posts, Reels, carousels, captions, Stories, DMs, profile, insights):
+  the Instagram skills `ig-plan`, `ig-reel`, `ig-caption`, `ig-carousel`, `ig-story`,
+  `ig-dm`, `ig-reply`, `ig-comment`, `ig-profile`, `ig-audit`, `ig-viral`, `ig-repurpose`,
+  and `ig-human` before showing a draft. They are written for English; adapt them to her
+  Chinese. Her own rules still win: the 8-step copy structure in `content-plan.md`,
+  no prices, a score of 8.5-9/10 before showing a draft.
+- **Editing video:** the `effects` skill, inside the production workflow above and
+  `brand-sheet.md`. Skip effects that break her rules: fake phone or app screens
+  (`messages`, `apple-toggles`, `comment-box`, `tap`, `glass-widgets`, `reel-frame`) and
+  italic serif text (`cover-star`, `huge-strike`, serif `backdrop-word`). Never run its
+  `scripts/words.py`; take word timings from `tools/local-whisper` JSON.
+
 ## Production workflow
 
 Nothing in this workflow requires a video to exist before folders or plans are created.
