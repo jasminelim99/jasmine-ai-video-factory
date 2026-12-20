@@ -15,6 +15,11 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 Goal: about 100 new follows (now about 17 per two weeks), net +70; follows per 1,000 views from about 0.3 to 2.
 Checks: 27 Dec 40 follows; 3 Jan 100. Every Sunday Jasmine screenshots Followers → last 7 days.
 
+How the two parts work (Jasmine agreed 2026-12-20):
+1. New posts bring people in (views, shares): the 7 posts plus the 15 s trial Reel; each opens with an owner problem, ends with a reason to follow now, and asks people to share it with a friend.
+2. The profile turns visitors into followers: name, pins (Day 3, 回砂拉越, Day 6), highlights, link. Pinning does not get a post more reach; it helps people who visit decide to follow.
+Sunday check: views and shares show whether the posts work; profile visits → follows (about 3-4% now, aim 6-8%) shows whether the profile works. Profile visits include existing followers, so not every visit can become a follow.
+
 Day 1, profile: name field 「茉莉 Jasmine｜帮老板做网站・AI回客人」; pin Day 3, 回砂拉越, Day 6 challenge (Top Performers dropped 2026-12-20: Jasmine says it is not related); highlights 挑战 → 作品 → AI服务 → 关于我 (AI剪辑 to the back or out); link to the website examples page (WhatsApp button already there).
 
 Posts (about one every 2 days):
@@ -227,4 +232,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Added follows-per-post table for 90 days (Claude in Chrome read of IG web insights) | Jasmine (paste) |
 | 2026-12-20 | Two-week follower plan (21 Dec - 3 Jan): goal about 100 follows, profile fixes, 7 posts | Jasmine (chat) |
 | 2026-12-20 | Two-week plan: dropped the Top Performers post and pin; added 3b Part 2 15 s trial Reel and #4 Day 3 template carousel (from the Claude in Chrome suggestions) | Jasmine (chat) |
+| 2026-12-20 | Two-week plan: added how posts and profile split the work, and the Sunday check | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
