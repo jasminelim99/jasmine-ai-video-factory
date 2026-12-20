@@ -25,6 +25,9 @@ Day 1, profile: name field 「茉莉 Jasmine｜帮老板做网站・AI回客人�
 Posts (about one every 2 days):
 (Old #1 "做 sales 拿奖的人，为什么转做 AI？" dropped 2026-12-20: Jasmine says Top Performers is not related, and Day 1 already told why she moved to AI.)
 1. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
+   Script v2 (Jasmine approved 2026-12-20; about 185 characters, about 32-35 s at her Day 3 pace of 5.9 characters/s; the example is a question to viewers, not her own story):
+   钩子 开店的老板，客人晚上 11 点问你价钱，你早上才回，他还在吗？/ 承诺 睡觉也不漏客人，教你 3 步。/ 痛点 客人同时问三家，谁先回，就先跟谁谈。/ 反转 客人不是不买，是你回太慢。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI。关注我，下一支教你怎样跟进说「我考虑一下」的客人。
+   Shots: hook to camera at night (low light); phone with night WhatsApp notifications, names hidden; Day 3 AI flow footage; CTA to camera.
 2. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
 3. 回砂拉越 Part 2：一个月，5 个网站 (repurposes 回砂拉越; real facts only, no made-up time or cost numbers)
    Script v1 (Jasmine confirmed facts 2026-12-20: back 1 month, 5 sites made: Jasmine AI Solutions, Melle cake, CoolAir, wedding, beauty; she does NOT use AI auto-reply yet, so it is "next step"):
@@ -233,4 +236,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Two-week follower plan (21 Dec - 3 Jan): goal about 100 follows, profile fixes, 7 posts | Jasmine (chat) |
 | 2026-12-20 | Two-week plan: dropped the Top Performers post and pin; added 3b Part 2 15 s trial Reel and #4 Day 3 template carousel (from the Claude in Chrome suggestions) | Jasmine (chat) |
 | 2026-12-20 | Two-week plan: added how posts and profile split the work, and the Sunday check | Jasmine (chat) |
+| 2026-12-20 | Day 7 script v2 (example as a question to viewers; cut to about 32-35 s) | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
