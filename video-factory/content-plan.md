@@ -10,6 +10,30 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 - Account, 19 Nov-18 Dec (screenshots 2026-12-19): 48,526 views (followers 54.1%, non-followers 45.9%), 8,209 viewers (+682.6%). Views by type: Stories 49.2%, Reels 44.1%, posts 6.7%. Top cities: Kuala Lumpur 13.5%, Miri 12.0%, Singapore 10.6%, Kuching 5.5% (countries: Malaysia, Singapore, Taiwan, Australia). Profile activity 1,111 (+325.7%): 1,103 profile visits but only 8 external link taps (about 0.7%), so the bio and link are the main leak between attention and inquiries.
 - So every post shows her face. Personal stories bring reach; Day N carries the business layers; Stories carry trust and inquiries.
 
+## Follows per post, 90 days (Claude in Chrome read of IG web insights, 2026-12-20)
+
+Account: 2,807 followers. 30 d: 44,779 views, 7,220 viewers, 44.3% non-followers, 1,043 profile visits. 90 d: 67,529 views, 9,406 viewers, 37.6% non-followers, 1,638 profile visits. Follower gains/losses are not on IG web (app only; still missing).
+The 14 posts in 90 days brought 21 follows in total, all from Reels. Samples are tiny (0-5 per post): direction only. Views include Facebook.
+
+| Post | Date | Views | Follows | Shares | Saves |
+|---|---|---|---|---|---|
+| Top Performers stage (FLP award) | 17 Oct | 5,570 | 5 | 19 | 3 |
+| Day 3 做 Sales 不要每次从 0 开始 | 28 Nov | 2,295 | 5 | 6 | 3 |
+| 为什么回到砂拉越反而更有效率？ | 23 Nov | 3,847 | 4 | 11 | 0 |
+| 真的后悔没有早点回家 (dad) | 18 Dec | 3,650 | 2 | 6 | 5 |
+| Day 4 谁说做网站一定要知道 coding | 6 Dec | 2,308 | 2 | 2 | 5 |
+| 本来担心爸爸不支持 | 20 Nov | 3,973 | 1 | 3 | 0 |
+| Day 1 为什么选择 AI 创业？ | 21 Nov | 2,870 | 1 | 4 | 1 |
+| Day 5 2 小时用 AI 做网站 | 15 Dec | 1,697 | 1 | 1 | 3 |
+| 我还在怀疑自己，你却一直相信我 | 3 Dec | 2,349 | 0 | 2 | 1 |
+| Day 2 (car vlog) | 27 Nov | 2,314 | 0 | 2 | 2 |
+| Post: 23 岁那年，我差点放弃自己 | 7 Dec | 1,903 | 0 | 2 | 0 |
+| Day 6 免费帮 3 位老板做网站 (1 day old) | 19 Dec | 1,236 | 0 | 0 | 0 |
+| SKILLS 网站大变身 | 14 Dec | 933 | 0 | 0 | 2 |
+| Post: 淘汰你的不是 AI | 8 Dec | 852 | 0 | 0 | 0 |
+
+Reading: credibility (award) and owner-relevant methods (Day 3) convert best; shares track follows; family stories get views but few follows; static posts reach mostly existing followers.
+
 ## Positioning
 A Sarawak girl starting a business with AI, who builds websites and AI auto-replies for small businesses. She focuses on done-for-you websites and automation. Her community (RM300) and 1:1 coaching (RM688) are not pushed in posts.
 
@@ -175,4 +199,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | Copy structure: added the 承诺 step and the "who should watch" hook (mentor video 2 opening) | Jasmine (chat) |
 | 2026-12-19 | Carousel #3 rewritten to the 8-step structure (8 slides; slides 6-8 reworked so each leads into the next) | Jasmine (chat) |
 | 2026-12-20 | New "Proof and shareable content" section: 1 proof + 1 shareable post in every 4; proof list and 5 shareable topics | Jasmine (chat) |
+| 2026-12-20 | Added follows-per-post table for 90 days (Claude in Chrome read of IG web insights) | Jasmine (paste) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
