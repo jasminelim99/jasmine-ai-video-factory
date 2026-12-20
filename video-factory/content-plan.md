@@ -15,16 +15,18 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 Goal: about 100 new follows (now about 17 per two weeks), net +70; follows per 1,000 views from about 0.3 to 2.
 Checks: 27 Dec 40 follows; 3 Jan 100. Every Sunday Jasmine screenshots Followers → last 7 days.
 
-Day 1, profile: name field 「茉莉 Jasmine｜帮老板做网站・AI回客人」; pin Top Performers, 回砂拉越, Day 6 challenge; highlights 挑战 → 作品 → AI服务 → 关于我 (AI剪辑 to the back or out); link to the website examples page (WhatsApp button already there).
+Day 1, profile: name field 「茉莉 Jasmine｜帮老板做网站・AI回客人」; pin Day 3, 回砂拉越, Day 6 challenge (Top Performers dropped 2026-12-20: Jasmine says it is not related); highlights 挑战 → 作品 → AI服务 → 关于我 (AI剪辑 to the back or out); link to the website examples page (WhatsApp button already there).
 
 Posts (about one every 2 days):
-1. 做 sales 拿奖的人，为什么转做 AI？(repurposes Top Performers: credibility + method)
-2. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
-3. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
-4. 回砂拉越 Part 2：用数字讲为什么更有效率 (repurposes 回砂拉越)
+(Old #1 "做 sales 拿奖的人，为什么转做 AI？" dropped 2026-12-20: Jasmine says Top Performers is not related, and Day 1 already told why she moved to AI.)
+1. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
+2. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
+3. 回砂拉越 Part 2：一个月，5 个网站 (repurposes 回砂拉越; real facts only, no made-up time or cost numbers)
    Script v1 (Jasmine confirmed facts 2026-12-20: back 1 month, 5 sites made: Jasmine AI Solutions, Melle cake, CoolAir, wedding, beauty; she does NOT use AI auto-reply yet, so it is "next step"):
    钩子 以前在 KL 做 sales，我最怕的不是没客人，是一直被打断。/ 痛点 客人问东问西、要 follow up、怕漏掉重要信息，一件事都做不完。/ 证据 回砂拉越一个月，我静下来，专心做好了 5 个网站。/ 反转 但我发现，真正打断我的不是地方，是每天手动回客人。/ 下一步 所以接下来，我要让 AI 先帮我回常被问的问题，重要的才交给我。/ 金句 不是没有时间，是你的时间一直被打断。/ CTA 如果你也每天被 WhatsApp 打断，关注我，看我怎样设置。转给一个回客人回到累的朋友。
    Follow-up episode: Jasmine sets up her own AI auto-reply and shows it.
+   3b. Trial Reel, 15 s, cut from Part 2 (no new filming), posted 1-2 days after Part 2 as a trial Reel (non-followers only; not the same video posted twice). Keep: hook → 「1 个月，5 个网站」 → 金句. End line on screen and in caption: 「你会回老家发展吗？」 to draw comments. Share it to the grid only if it does well.
+4. Carousel：Day 3 模板「新客人进来，先问这 4 件事」(repurposes Day 3 做 Sales 不要每次从 0 开始, the top post for follows). A save-worthy checklist: the questions to collect before quoting (需要什么、预算、地点、什么时候要), plus how AI can ask them first. Cover hook from Day 3's problem: 每个新客人都要从 0 问起？ CTA: 收藏起来 + 留言「模板」. Slide text to be written with the 8-step structure before posting. If a Reel says 「关注我，明天发这个模板」, post the carousel the very next day.
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
 6. 开店老板每天被问最多的 5 个问题 (shareable)
 7. 27 Dec：公布 3 位老板 (proof)
@@ -224,4 +226,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | New "Proof and shareable content" section: 1 proof + 1 shareable post in every 4; proof list and 5 shareable topics | Jasmine (chat) |
 | 2026-12-20 | Added follows-per-post table for 90 days (Claude in Chrome read of IG web insights) | Jasmine (paste) |
 | 2026-12-20 | Two-week follower plan (21 Dec - 3 Jan): goal about 100 follows, profile fixes, 7 posts | Jasmine (chat) |
+| 2026-12-20 | Two-week plan: dropped the Top Performers post and pin; added 3b Part 2 15 s trial Reel and #4 Day 3 template carousel (from the Claude in Chrome suggestions) | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
