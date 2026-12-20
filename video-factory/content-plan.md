@@ -12,7 +12,7 @@ Jasmine approved this plan in chat on 2026-12-17. Change it only with her OK and
 
 ## Follows per post, 90 days (Claude in Chrome read of IG web insights, 2026-12-20)
 
-Account: 2,807 followers. 30 d: 44,779 views, 7,220 viewers, 44.3% non-followers, 1,043 profile visits. 90 d: 67,529 views, 9,406 viewers, 37.6% non-followers, 1,638 profile visits. Follower gains/losses are not on IG web (app only; still missing).
+Account: 2,807 followers. 30 d: 44,779 views, 7,220 viewers, 44.3% non-followers, 1,043 profile visits. 90 d: 67,529 views, 9,406 viewers, 37.6% non-followers, 1,638 profile visits. Followers 19 Nov-18 Dec (app, Jasmine screenshot): +36 follows, -31 unfollows, net +5 (+0.2%). Two-week target proposed 2026-12-20: about 100 follows, net +70 or more (not yet confirmed by Jasmine).
 The 14 posts in 90 days brought 21 follows in total, all from Reels. Samples are tiny (0-5 per post): direction only. Views include Facebook.
 
 | Post | Date | Views | Follows | Shares | Saves |
