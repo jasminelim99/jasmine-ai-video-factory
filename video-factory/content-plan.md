@@ -28,6 +28,12 @@ Posts (about one every 2 days):
    Script v3 (Jasmine approved 2026-12-20; lines 2-4 in her own words; about 185 characters, about 32-35 s at her Day 3 pace of 5.9 characters/s; the example is a question to viewers, not her own story):
    钩子 开店的老板，客人晚上 11 点问你价钱，你早上才回，他还在吗？/ 承诺 3 个方法，教你睡觉也不会漏掉客人。/ 痛点 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal。/ 反转 有时候客人不是不跟你买，是你 reply 太慢了。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI 先回。(one ask only, 2026-12-20: Jasmine found an added follow line about the 27 Dec winners off-topic; the follow ask goes in the caption)
    Shots: hook to camera at night (low light); phone with night WhatsApp notifications, names hidden; Day 3 AI flow footage; CTA to camera.
+   When someone comments 「回客人」 (draft 2026-12-20, no prices):
+   - Reply under the comment: 已经 DM 你了，看一下 inbox 🤍
+   - DM 1: 你好！谢谢你留言～我帮你看看哪些问题可以先交给 AI 回 😊 可以告诉我 3 件事吗？1. 你做什么生意？2. 客人最常问你哪 3 个问题？3. 你通常多久才回到客人？
+   - DM 2 (after they answer): 我看了一下，这几个可以让 AI 先回：___。这个最好你自己回：___。如果每天这些问题占你很多时间，我可以帮你设置 AI 先回，你只处理重要的。要不要我跟你讲讲怎样做？
+   - AI can answer first: fixed answers (address, opening hours, services, price range, how to book, stock if kept updated). Owner answers: bargaining, complaints, special requests, closing the sale.
+   - If they are interested: move to WhatsApp or a call.
 2. Carousel #3：你真的需要网站吗？(final v2 text below; mainly existing followers; pushes the challenge)
 3. 你做哪一行？你的网站可以长这样 (5 demo sites; replaces 回砂拉越 Part 2, Jasmine approved 2026-12-20: she wants posts that lead to paid work, and Part 2 builds liking but rarely brings clients)
    Script v1 (ig-reel skill + 8-step structure; about 30 s at 5.9 characters/s, no beat over 4 s; hook formula Callout, own rating 8.5/10):
