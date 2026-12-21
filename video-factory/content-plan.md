@@ -231,6 +231,16 @@ Based on three Reels she sent (same creator): something ordinary → given to AI
   7. the shop's Google reviews → "what customers love / complain about most"
 - Use real shops where possible (her contacts or the challenge winners, with permission), so each one also becomes a case.
 
+## Second account: AIGC cat (Jasmine's plan, 2026-12-20/21; later, not part of the two-week plan)
+- Why: views, brand deals, and a portfolio that shows owners she can make promo videos for them.
+- Tool: Dreamina (cheaper). Try free credits first; check the watermark, whether paid output may be used commercially, and how many credits a video uses.
+- Format: one recurring cat with a fixed look, name and personality; each video a stand-alone short story (no EP1/EP2 that new viewers cannot follow). Use the same reference image every time so the cat looks the same.
+- Angle: a Sarawak cat in local places and products (ordering kopi-o at a kopitiam, eating kek lapis, a day as a cake-shop manager): different from other AI cats, local viewers share it, and owners think 「我的产品也可以这样拍」.
+- Link to the main account: now and then on the main account, 「我另外一个账号的猫，全部是我用 AI 做的」 as proof; show the cat videos to owners when selling AI promo videos.
+- Rules: ask the owner before showing a real shop name or product; mark paid posts as ads or partnerships; label videos as AI-generated where the platform asks; do not copy well-known AI cat characters.
+- Brand deals come only after steady posting and engagement; some brands are wary of AI content (pet products, tech and apps are more open).
+- Steps: until 3 Jan design the cat and test 2-3 five-second clips with one reference image (check the look stays the same) and send them to Claude; after 3 Jan post 2-3 a week.
+
 ## Carousel #3 text (final v2, Jasmine approved 2026-12-19; 8-step copy structure)
 1. Cover (her face): 开店的老板 👋 / 你真的需要网站吗？/ 中了这 3 个，就一定要 👇
 2. 痛点 + 反转 + 承诺: 很多老板以为：有 FB、IG 就够了。/ 其实客人不是不想买，是找不到他要的资料，就去问下一家了。/ 看完这 3 个情况，你就知道自己需不需要。
@@ -284,4 +294,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Wider positioning 「帮小生意用 AI 做生意」; content mix from 3 Jan (35% replies/automation, 30% websites, 35% AIGC for owners); education/team topics for later | Jasmine (chat) |
 | 2026-12-20 | Day 7 CTA: one ask only (留言「回客人」); no follow line at the end | Jasmine (chat) |
 | 2026-12-20 | #3 5-demo-sites script v2: new hook 「同一个问题，不用再回十次」, promise that connects, example lines checked on the live sites | Jasmine (chat) |
+| 2026-12-21 | New section: second account, AIGC cat (Dreamina; one recurring Sarawak cat; views, brand deals and a portfolio for owners) | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
