@@ -53,10 +53,10 @@ const FLOW='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-22_da
 const LEAD=0.35, VOICE=23.37, END=LEAD+VOICE+0.55;
 const pad=(n,k)=>String(n).padStart(k,'0'), ease=t=>t<0?0:t>1?1:t*t*(3-2*t), lerp=(a,b,t)=>a+(b-a)*t;
 // segments: [start, clip, clip start s, frames in clip, zoom]
-const SEG=[[0,'6892',3.4,207,1.06],[2.69,'8710',2.9,156,1.0],[4.89,'7553',3.0,312,1.04],[8.58,'alone',0.2,101,1.06],[11.07,'8873',1.0,307,1.0],
- [12.86,'TYPE'],[15.24,'FLOW2'],[17.0,'6017',0.3,147,1.04],[18.57,'FLOWALL'],[21.53,'7714',2.0,365,1.0]];
-const CAPS=[[2.69,'三个方法'],[3.24,'教你睡觉'],[3.87,'也不会漏掉客人'],[4.89,'在这个时代'],[5.46,'客人会同时'],[6.06,'问三间'],[6.87,'谁最快reply'],[7.58,'他就跟谁deal'],
- [8.58,'有时候客人'],[9.13,'不是不跟你买'],[9.88,'而是你'],[10.17,'reply太慢了'],[11.07,''],[18.57,'我Day 3做的'],[19.36,'AI流程就是这样'],[20.39,'半夜也会'],[20.91,'回复客人'],[21.53,'']];
+const SEG=[[0,'ipad',0,96,1.0],[2.69,'8710',2.9,156,1.08],[4.89,'7553',3.0,312,1.0],[8.58,'alone',0.2,101,1.08],[11.07,'8873',1.0,307,1.0],
+ [12.86,'TYPE'],[15.24,'FLOW2'],[17.0,'6017',0.3,147,1.08],[18.57,'WA1'],[20.07,'WA2'],[21.53,'7714',2.0,365,1.0]];
+const CAPS=[[2.69,'三个方法'],[3.24,'教你睡觉'],[3.87,'也不会'],[4.19,'漏掉客人'],[4.89,'在这个时代'],[5.46,'客人会同时'],[6.06,'问三间'],[6.87,'谁最快reply'],[7.58,'他就跟谁deal'],
+ [8.58,'有时候客人'],[9.13,'不是不跟你买'],[9.88,'而是你'],[10.17,'reply太慢了'],[11.07,''],[12.86,'第一'],[13.24,'先写下'],[13.79,'客人'],[14.34,'最常问的问题'],[15.24,'第二'],[15.73,'让AI先回复'],[17.0,'第三'],[17.51,'重要的'],[17.86,'才交给你'],[18.57,'我Day 3做的'],[19.36,'AI流程'],[19.77,'就是这样'],[20.39,'半夜也会'],[20.91,'回复客人'],[21.53,'']];
 const LIST=[12.86,15.24,17.0];
 const $=id=>document.getElementById(id);
 async function setSrc(el,src){if(el.getAttribute('src')!==src)el.src=src;if(!el.complete||!el.naturalWidth)await el.decode().catch(()=>{});}
@@ -66,7 +66,10 @@ async function render(t0){
   let k=0; for(let i=0;i<SEG.length;i++) if(t>=SEG[i][0]) k=i;
   const S=SEG[k], s0=S[0], s1=(SEG[k+1]||[END])[0], u=(t-s0)/(s1-s0);
   let pip=false, capPos='b';
-  if(S[1]==='TYPE'){ show('Lcard'); pip=true; await setSrc($('cimg'),TY+'f'+pad(Math.min(114,40+Math.round((t-s0)*30)),3)+'.jpg');
+  const tall=(S[1]==='WA1'||S[1]==='WA2'); $('card').style.top=(tall?470:640)+'px'; $('card').style.height=(tall?940:640)+'px';
+  if(tall){ show('Lcard'); pip=true; const n=S[1]==='WA1'?54:45; await setSrc($('cimg'),CL+S[1].toLowerCase()+'/f'+pad(Math.min(n,1+Math.round((t-s0)*30)),4)+'.jpg');
+    $('cimg').style.width='1000px'; $('cimg').style.transform='translate(0,-151px)';
+  } else if(S[1]==='TYPE'){ show('Lcard'); pip=true; await setSrc($('cimg'),TY+'f'+pad(Math.min(114,40+Math.round((t-s0)*30)),3)+'.jpg');
     $('cimg').style.width='1060px'; $('cimg').style.transform=`translate(-30px,-90px) scale(${lerp(1.0,1.06,u)})`;
   } else if(S[1]==='FLOW2'){ show('Lcard'); pip=true; await setSrc($('cimg'),FLOW);
     // zoom into "AI Node 2" (around x 470-940, y 330-700 of the 1774x887 image)
@@ -74,15 +77,16 @@ async function render(t0){
   } else if(S[1]==='FLOWALL'){ show('Lcard'); pip=true; await setSrc($('cimg'),FLOW);
     const sc=lerp(0.60,0.72,ease(u)); $('cimg').style.width='1774px'; $('cimg').style.transform=`translate(${lerp(-32,-130,ease(u))}px,${lerp(54,10,ease(u))}px) scale(${sc})`;
   } else { show('Lvid'); const f=Math.max(1,Math.min(S[3],Math.round((S[2]+t-s0)*30)+1)); await setSrc($('vid'),CL+S[1]+'/f'+pad(f,4)+'.jpg');
-    $('vid').style.transform=`scale(${lead?lerp(1.18,S[4],ease(t0/LEAD)):lerp(S[4],S[4]+0.03,u)})`; }
+    $('vid').style.transform=`scale(${lead?lerp(1.18,S[4],ease(t0/LEAD)):S[4]})`; }
+  if(S[1]==='ipad'&&!lead) pip=true;
   $('pip').style.display=pip?'block':'none';
   if(pip) await setSrc($('pipimg'),CL+'8669/f'+pad(1+Math.floor((t*30)%200),4)+'.jpg');
   // hook title
   const hook=t<2.69&&!lead; $('title').style.display=hook?'block':'none';
   if(hook){ capPos='none'; const T1='茉莉AI创业 DAY 7'; const n=Math.min(T1.length,Math.floor(t/0.05)+1);
     $('t1').innerHTML=T1.slice(0,n)+'<span style="visibility:hidden">'+T1.slice(n)+'</span>';
-    const a=ease((t-0.30)/0.28), b=ease((t-1.81)/0.25);
-    $('t2').style.opacity=t<0.30?0:a; $('t2').style.transform=`scale(${lerp(0.82,1,a)})`;
+    const a=ease((t-0.02)/0.28), b=ease((t-1.81)/0.25);
+    $('t2').style.opacity=t<0.02?0:a; $('t2').style.transform=`scale(${lerp(0.82,1,a)})`;
     $('t3').style.opacity=t<1.81?0:b; $('t3').style.transform=`scale(${lerp(0.82,1,b)})`; }
   if(lead){ $('title').style.display='none'; capPos='none'; }
   // gold line
@@ -92,7 +96,7 @@ async function render(t0){
     $('g2').style.opacity=t<11.99?0:b; $('g2').style.transform=`scale(${lerp(0.82,1,b)})`; }
   // 3 methods
   const ls=t>=12.86-0.05&&t<18.57; $('list').style.display=ls?'block':'none';
-  if(ls) capPos='none';
+  if(ls) capPos=pip?'m':'b';
   for(let i=0;i<3;i++){ const a=ease((t-LIST[i])/0.22); $('i'+i).style.opacity=t<LIST[i]?0:a; $('i'+i).style.transform=`translateX(${lerp(-30,0,a)}px)`; }
   // end card
   const ct=t>=21.53; $('cta').style.display=ct?'block':'none';
@@ -102,7 +106,7 @@ async function render(t0){
   if(pip&&capPos==='b') capPos='t';
   let txt=''; for(const[s,x] of CAPS){ if(t>=s-0.02) txt=x; }
   if(capPos==='none') txt='';
-  const c=$('cap'); c.textContent=txt; c.style.fontSize=(txt.length>8?78:86)+'px'; c.style.top=(capPos==='t'?330:1480)+'px';
+  const c=$('cap'); c.textContent=txt; c.style.fontSize=(txt.length>8?78:86)+'px'; c.style.top=(capPos==='t'?330:capPos==='m'?1310:1480)+'px';
 }
 window.render=render; window.END=END;
 </script></body></html>

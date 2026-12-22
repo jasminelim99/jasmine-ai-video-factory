@@ -32,3 +32,9 @@
   - Picture as planned above. Walking selfie IMG_8710 starts at 2.9 s (her face, not her outfit). Face circle from IMG_8669 over the iPad and AI-flow shots. 「3 个方法」 list builds at 第一/第二/第三. Gold line and CTA as big cards.
   - Audio `working/build_mix.sh` (Day 6 v12 recipe): opening hit h01 compressed +26 dB, typing + click at 第一, clicks at 第二/第三, 啵 on both halves of the gold line, 叮 at Day 3 proof and the CTA. -14.0 LUFS, peak -1.8 dBFS.
   - Output: `output/2026-12-22_day-7-reply-at-night_reels_v1.mp4`.
+- v2 (2026-12-22): Jasmine: no music for now, follow her latest editing method (brand-sheet F9/F10, Day 6 v12); the pool selfie does not fit "客人半夜询问"; use her two new clips for the Day 3 flow.
+  - New sources (copied from her uploads): `sources/2026-11-27_broll-ipad-whatsapp-autoreply-bed_IMG_8995.mov` (phone filming the iPad on her bed, WhatsApp chats) and `sources/2026-12-13_screen-whatsapp-beauty-booking-flow.mov` (screen recording: Jasmine Beauty Center auto-reply, booking form, confirmation).
+  - Opening: the iPad-on-bed clip (0-3.2 s) with face circle, instead of the pool selfie.
+  - 证据 (我 Day 3 做的 AI 流程): her booking-flow recording on a tall card, the auto-reply menu (2.3-4.1 s), then the WhatsApp "appointment confirmed" message (25.6-27.1 s); replaces the AI-flow image.
+  - F10 fixes: typing sound under the title, 啵 when 「他还在吗？」 pops, hook line shows when she starts speaking, captions keep running under the 3-methods list (y 1310 under the screen card), all captions 2-6 characters, static alternating 1.0/1.08 punch-in (no drift).
+  - No music (`NOMUSIC=1 build_mix.sh`). -14.3 LUFS, peak -1.8 dBFS. 24.2 s. Output `output/2026-12-22_day-7-reply-at-night_reels_v2_no-music.mp4`.
