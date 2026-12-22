@@ -4,7 +4,7 @@
 # usage: build_mix.sh voice_raw.wav out_mix.wav    (SFX times are voice seconds; LEAD 0.35 s added)
 set -e
 VR=$1; OUT=$2; A=/home/user/jasmine-ai-video-factory/video-factory/assets; S=$A/sfx/day-n; H=$A/sfx/hook; W=/tmp/claude-0/s/674802076030/scratchpad/d7
-M=$A/music/2026-12-19_day-6-bgm-happy_from-jasmine.m4a; LEAD=0.35; L=350
+M=${MUSIC:-$A/music/2026-12-19_day-6-bgm-happy_from-jasmine.m4a}; LEAD=0.35; L=350  # MUSIC=<file> picks another track
 D=$(python3 -c "print($(ffprobe -v error -show_entries format=duration -of csv=p=0 $VR)+$LEAD+0.55)"); FO=$(python3 -c "print($D-1.3)")
 ms(){ python3 -c "print(int(round($1*1000))+$L)"; }
 ffmpeg -v error -y -i $VR -af "highpass=f=80,afftdn=nr=10:nf=-40,loudnorm=I=-14:TP=-1.5:LRA=11,volume=${VOICEGAIN:-1.8}dB,adelay=$L:all=1,apad" -ar 48000 -ac 2 -t $D $W/voice.wav
