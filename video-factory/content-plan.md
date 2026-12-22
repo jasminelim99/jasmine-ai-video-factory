@@ -52,7 +52,6 @@ Posts (about one every 2 days):
 4. Carousel：Day 3 模板「新客人进来，先问这 4 件事」(repurposes Day 3 做 Sales 不要每次从 0 开始, the top post for follows). A save-worthy checklist: the questions to collect before quoting (需要什么、预算、地点、什么时候要), plus how AI can ask them first. Cover hook from Day 3's problem: 每个新客人都要从 0 问起？ CTA: 收藏起来 + 留言「模板」. Slide text to be written with the 8-step structure before posting. If a Reel says 「关注我，明天发这个模板」, post the carousel the very next day.
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
 6. 开店老板每天被问最多的 5 个问题 (shareable)
-7. 27 Dec：公布 3 位老板 (proof)
 
 Every Reel: opening = an owner problem in their words; ending = a reason to follow now (「关注我，下一支教你 ___」) plus 「转给一个开店的朋友」; 15-40 s.
 Daily 15 min: answer every comment and DM; leave real comments on 5-10 local business accounts.
@@ -290,3 +289,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-22 | Day 7 v4: summary = the 3 promised methods, short proof line after it, short CTA | Jasmine (chat) |
 | 2026-12-22 | Day 7 v5: example line dropped; proof line 「我 Day 3 做的 AI 流程，就是这样，半夜也会回。」 | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
+| 2026-12-22 | Two-week #7 (27 Dec: announce the 3 owners) removed: no owner has joined the challenge yet | Jasmine (chat) |
