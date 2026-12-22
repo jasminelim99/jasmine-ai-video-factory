@@ -54,10 +54,13 @@ Posts (about one every 2 days):
 6. 开店老板每天被问最多的 5 个问题 (shareable)
 
 Personal growth / relatable posts (Jasmine chose 2026-12-22: the plan felt like only websites and automation). About 1 in 3 posts. Order with the list above:
-Carousel #3 (~24 Dec) → **P1 dad Reel** (~26 Dec) → 5 demo sites (~28 Dec) → Day 3 template carousel (~30 Dec) → **P2 letter carousel** (1 Jan) → replacement TBD (~3 Jan) → **P3 sales carousel** (~5 Jan) → 5 questions (~7 Jan).
+Carousel #3 (~24 Dec) → **P1 dad Reel** (~26 Dec) → 5 demo sites (~28 Dec) → Day 3 template carousel (~30 Dec) → **P2 letter carousel** (1 Jan) → **F1 funny Q&A Reel** (~3 Jan) → **P3 sales carousel** (~5 Jan) → 5 questions (~7 Jan).
 - P1 Reel：我爸爸教我的一句做生意的话 (Part G dad formula; about once every 2 weeks; last dad post 18 Dec). Needs from Jasmine: the real sentence, when he said it, how it shows up in her work now.
 - P2 Carousel：给 3 年前还在 KL 加班的自己一封信 (New Year post, save and share). Needs: what her days in KL were like, what she was worried about then, what she would tell herself now.
 - P3 Carousel：做 sales 那几年，最累的不是被拒绝，是____ (relatable for sales people and owners). Needs: her own answer for the blank and 2-3 real moments.
+- F1 Reel (funny Q&A, 干话, about 15 s): 「Budget 只有___，可以做网站吗？」 Jasmine 2026-12-22: her AI teacher says traffic comes from 好看 / 好玩 / 生活美好 posts; she will use funny Q&A **only once in a while (1-2), not every post**. Format idea from a viral car-shop video (budget Q&A); use her own lines, never copy theirs. Never say or promise a price for her services; the joke lets viewers see the budget is too small. Draft (own score 8.5):
+  问：Budget 只有 500 块，可以做网站吗？答：可以啊，500 块先请我喝 50 杯 kopi，喝完我们再来谈。/ 问：那 100 块呢？答：100 块……我送你一个建议：先把 WhatsApp 头像换好看一点。/ 问：0 块呢？答：0 块也可以。你先 follow 我，我每天教你免费的方法。
+  Later variants (still occasional): 「Budget 只有___，可以做 AI 自动回复吗？」, 「客人说太贵了，我应该怎样回？」.
 - All three use her real stories only (never invented) and the 8-step copy structure; soft ending (follow / share), no sales ask.
 
 Every Reel: opening = an owner problem in their words; ending = a reason to follow now (「关注我，下一支教你 ___」) plus 「转给一个开店的朋友」; 15-40 s.
@@ -299,3 +302,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-22 | Two-week #7 (27 Dec: announce the 3 owners) removed: no owner has joined the challenge yet | Jasmine (chat) |
 | 2026-12-22 | Added personal growth posts P1 dad saying Reel, P2 letter to herself 3 years ago (1 Jan), P3 sales carousel, about 1 in 3 posts | Jasmine (chat) |
 | 2026-12-22 | Two-week #5 「我考虑一下」 removed (Jasmine: not needed); ~3 Jan slot open | Jasmine (chat) |
+| 2026-12-22 | ~3 Jan slot: F1 funny Q&A Reel 「Budget 只有___，可以做网站吗？」; funny posts only once in a while, never a price | Jasmine (chat) |
