@@ -23,5 +23,5 @@
 
 - Face PiP: circle from b-roll (lips do not match the voice, as in Day 5).
 - No WhatsApp notification footage (none filmed); no fake phone screens.
-- Music: none in the render (she adds IG music at 20-30), unless she sends a track.
+- Music: her Day 5 track from assets/music at 0.55 (F6), unless she wants another.
 - Cover: her selfie with the title (F9).
