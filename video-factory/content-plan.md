@@ -53,6 +53,13 @@ Posts (about one every 2 days):
 5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
 6. 开店老板每天被问最多的 5 个问题 (shareable)
 
+Personal growth / relatable posts (Jasmine chose 2026-12-22: the plan felt like only websites and automation). About 1 in 3 posts. Order with the list above:
+Carousel #3 (~24 Dec) → **P1 dad Reel** (~26 Dec) → 5 demo sites (~28 Dec) → Day 3 template carousel (~30 Dec) → **P2 letter carousel** (1 Jan) → 「我考虑一下」 (~3 Jan) → **P3 sales carousel** (~5 Jan) → 5 questions (~7 Jan).
+- P1 Reel：我爸爸教我的一句做生意的话 (Part G dad formula; about once every 2 weeks; last dad post 18 Dec). Needs from Jasmine: the real sentence, when he said it, how it shows up in her work now.
+- P2 Carousel：给 3 年前还在 KL 加班的自己一封信 (New Year post, save and share). Needs: what her days in KL were like, what she was worried about then, what she would tell herself now.
+- P3 Carousel：做 sales 那几年，最累的不是被拒绝，是____ (relatable for sales people and owners; leads into 「我考虑一下」). Needs: her own answer for the blank and 2-3 real moments.
+- All three use her real stories only (never invented) and the 8-step copy structure; soft ending (follow / share), no sales ask.
+
 Every Reel: opening = an owner problem in their words; ending = a reason to follow now (「关注我，下一支教你 ___」) plus 「转给一个开店的朋友」; 15-40 s.
 Daily 15 min: answer every comment and DM; leave real comments on 5-10 local business accounts.
 This list replaces posts 3-11 above for these two weeks; the rest wait until after 3 Jan.
@@ -290,3 +297,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-22 | Day 7 v5: example line dropped; proof line 「我 Day 3 做的 AI 流程，就是这样，半夜也会回。」 | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
 | 2026-12-22 | Two-week #7 (27 Dec: announce the 3 owners) removed: no owner has joined the challenge yet | Jasmine (chat) |
+| 2026-12-22 | Added personal growth posts P1 dad saying Reel, P2 letter to herself 3 years ago (1 Jan), P3 sales carousel, about 1 in 3 posts | Jasmine (chat) |
