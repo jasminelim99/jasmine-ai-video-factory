@@ -50,14 +50,14 @@ Posts (about one every 2 days):
    - Not a fixed keyword, so a keyword auto-DM cannot catch every comment; reply by hand, or set the trigger to common trades.
    - Same follow-up rule as Day 7: nudge once after 1-2 days, then stop.
 4. Carousel：Day 3 模板「新客人进来，先问这 4 件事」(repurposes Day 3 做 Sales 不要每次从 0 开始, the top post for follows). A save-worthy checklist: the questions to collect before quoting (需要什么、预算、地点、什么时候要), plus how AI can ask them first. Cover hook from Day 3's problem: 每个新客人都要从 0 问起？ CTA: 收藏起来 + 留言「模板」. Slide text to be written with the 8-step structure before posting. If a Reel says 「关注我，明天发这个模板」, post the carousel the very next day.
-5. 客人说「我考虑一下」，怎样跟进才不会跑掉 (owner sales method, like Day 3)
+5. (removed 2026-12-22, Jasmine: not needed) 客人说「我考虑一下」; slot ~3 Jan is open, replacement to be chosen
 6. 开店老板每天被问最多的 5 个问题 (shareable)
 
 Personal growth / relatable posts (Jasmine chose 2026-12-22: the plan felt like only websites and automation). About 1 in 3 posts. Order with the list above:
-Carousel #3 (~24 Dec) → **P1 dad Reel** (~26 Dec) → 5 demo sites (~28 Dec) → Day 3 template carousel (~30 Dec) → **P2 letter carousel** (1 Jan) → 「我考虑一下」 (~3 Jan) → **P3 sales carousel** (~5 Jan) → 5 questions (~7 Jan).
+Carousel #3 (~24 Dec) → **P1 dad Reel** (~26 Dec) → 5 demo sites (~28 Dec) → Day 3 template carousel (~30 Dec) → **P2 letter carousel** (1 Jan) → replacement TBD (~3 Jan) → **P3 sales carousel** (~5 Jan) → 5 questions (~7 Jan).
 - P1 Reel：我爸爸教我的一句做生意的话 (Part G dad formula; about once every 2 weeks; last dad post 18 Dec). Needs from Jasmine: the real sentence, when he said it, how it shows up in her work now.
 - P2 Carousel：给 3 年前还在 KL 加班的自己一封信 (New Year post, save and share). Needs: what her days in KL were like, what she was worried about then, what she would tell herself now.
-- P3 Carousel：做 sales 那几年，最累的不是被拒绝，是____ (relatable for sales people and owners; leads into 「我考虑一下」). Needs: her own answer for the blank and 2-3 real moments.
+- P3 Carousel：做 sales 那几年，最累的不是被拒绝，是____ (relatable for sales people and owners). Needs: her own answer for the blank and 2-3 real moments.
 - All three use her real stories only (never invented) and the 8-step copy structure; soft ending (follow / share), no sales ask.
 
 Every Reel: opening = an owner problem in their words; ending = a reason to follow now (「关注我，下一支教你 ___」) plus 「转给一个开店的朋友」; 15-40 s.
@@ -298,3 +298,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
 | 2026-12-22 | Two-week #7 (27 Dec: announce the 3 owners) removed: no owner has joined the challenge yet | Jasmine (chat) |
 | 2026-12-22 | Added personal growth posts P1 dad saying Reel, P2 letter to herself 3 years ago (1 Jan), P3 sales carousel, about 1 in 3 posts | Jasmine (chat) |
+| 2026-12-22 | Two-week #5 「我考虑一下」 removed (Jasmine: not needed); ~3 Jan slot open | Jasmine (chat) |
