@@ -43,3 +43,4 @@
 - 2026-12-22: Jasmine chose v4b (Day 6 track: "有紧迫感，会更加适合那个主题"; the Day 5 track felt too vlog). Final: `output/2026-12-22_day-7-reply-at-night_reels_v4b_Day6开心音乐.mp4`.
 - Cover v1 (2026-12-22): IMG_8669 frame at 5.8 s (white shirt, smiling at the camera), "茉莉AI创业 DAY 7" small + "客人半夜询问 / 他还在吗？" big on a soft dark shade, Day 6 cover style (F10). `output/2026-12-22_day-7-reply-at-night_cover_v1.png`.
 - Cover v2 (2026-12-22): Jasmine preferred photo C (working alone in the sales gallery) for the cover, as it fits the topic. Frame at 2.2 s of the sales-gallery clip (largest, sharpest), same text and style as v1. Note: F10 prefers her looking at the camera; she chose this on purpose. `output/2026-12-22_day-7-reply-at-night_cover_v2.png`.
+- Cover v3 (2026-12-22): Jasmine: "茉莉AI创业" bigger, the main line smaller. Series title 78 → 104 px, main line 138 → 112 px, 25 px more gap. `output/2026-12-22_day-7-reply-at-night_cover_v3.png`.
