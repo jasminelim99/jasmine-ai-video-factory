@@ -26,7 +26,7 @@ Posts (about one every 2 days):
 (Old #1 "做 sales 拿奖的人，为什么转做 AI？" dropped 2026-12-20: Jasmine says Top Performers is not related, and Day 1 already told why she moved to AI.)
 1. Day 7：客人半夜问，你早上才回 (owner problem, Day 3 format)
    Script v3 (Jasmine approved 2026-12-20; lines 2-4 in her own words; about 185 characters, about 32-35 s at her Day 3 pace of 5.9 characters/s; the example is a question to viewers, not her own story):
-   钩子 开店的老板，客人晚上 11 点问你价钱，你早上才回，他还在吗？/ 承诺 3 个方法，教你睡觉也不会漏掉客人。/ 痛点 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal。/ 反转 有时候客人不是不跟你买，是你 reply 太慢了。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI 先回。(one ask only, 2026-12-20: Jasmine found an added follow line about the 27 Dec winners off-topic; the follow ask goes in the caption)
+   钩子 客人半夜询问，你早上才 reply，他还在吗？(Jasmine's wording 2026-12-22; shorter) / 承诺 3 个方法，教你睡觉也不会漏掉客人。/ 痛点 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal。/ 反转 有时候客人不是不跟你买，是你 reply 太慢了。/ 例子 你有没有试过，早上回客人，他已经找了别人？/ 金句 你在睡觉，客人在比价。/ 证据 所以 Day 3 我做了 AI 流程：客人一问，AI 先回，先问好需求、预算、地点。/ 总结 写下常被问的问题，让 AI 先回，重要的再交给你。/ CTA 留言「回客人」，我免费帮你看哪些问题可以交给 AI 先回。(one ask only, 2026-12-20: Jasmine found an added follow line about the 27 Dec winners off-topic; the follow ask goes in the caption)
    Shots: hook to camera at night (low light); phone with night WhatsApp notifications, names hidden; Day 3 AI flow footage; CTA to camera.
    When someone comments 「回客人」 (draft 2026-12-20, no prices):
    - Reply under the comment: 已经 DM 你了，看一下 inbox 🤍
@@ -285,4 +285,5 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-20 | Day 7 CTA: one ask only (留言「回客人」); no follow line at the end | Jasmine (chat) |
 | 2026-12-20 | #3 5-demo-sites script v2: new hook 「同一个问题，不用再回十次」, promise that connects, example lines checked on the live sites | Jasmine (chat) |
 | 2026-12-21 | Removed the AIGC cat account section: Jasmine keeps that account's planning in her separate AIGC chat, not in this content plan | Jasmine (chat) |
+| 2026-12-22 | Day 7: shorter hook in Jasmine's words; she will send a voice recording instead of talking-head clips (F9 voice-over format, face from existing clips) | Jasmine (chat) |
 | 2026-12-19 | Account 30-day insights added: 1,103 profile visits vs 8 link taps; audience KL, Miri, Singapore, Kuching | Jasmine (screenshots) |
