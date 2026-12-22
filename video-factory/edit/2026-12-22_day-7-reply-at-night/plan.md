@@ -25,3 +25,10 @@
 - No WhatsApp notification footage (none filmed); no fake phone screens.
 - Music: her Day 5 track from assets/music at 0.55 (F6), unless she wants another.
 - Cover: her selfie with the title (F9).
+
+## Log
+- v1 (2026-12-22): Jasmine confirmed 「比价」. She did not pick the music, so I used the happier Day 6 track (assets/music/2026-12-19_day-6-bgm-happy_from-jasmine.m4a) at 0.36, static; swap it if she prefers Day 5.
+  - Voice: pauses >= 0.15 s cut to about 0.10 s (`working/pauses.py`, `build_cuts.py` -> `audio/cuts_v1.json`), then 1.2x: 23.4 s voice, 24.2 s video.
+  - Picture as planned above. Walking selfie IMG_8710 starts at 2.9 s (her face, not her outfit). Face circle from IMG_8669 over the iPad and AI-flow shots. 「3 个方法」 list builds at 第一/第二/第三. Gold line and CTA as big cards.
+  - Audio `working/build_mix.sh` (Day 6 v12 recipe): opening hit h01 compressed +26 dB, typing + click at 第一, clicks at 第二/第三, 啵 on both halves of the gold line, 叮 at Day 3 proof and the CTA. -14.0 LUFS, peak -1.8 dBFS.
+  - Output: `output/2026-12-22_day-7-reply-at-night_reels_v1.mp4`.
