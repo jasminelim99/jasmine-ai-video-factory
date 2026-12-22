@@ -30,7 +30,8 @@ Posts (about one every 2 days):
    Shots: hook to camera at night (low light); phone with night WhatsApp notifications, names hidden; Day 3 AI flow footage; CTA to camera.
    When someone comments 「回客人」 (draft 2026-12-20, no prices):
    - Reply under the comment: 已经 DM 你了，看一下 inbox 🤍
-   - DM 1: 你好！谢谢你留言～我帮你看看哪些问题可以先交给 AI 回 😊 可以告诉我 3 件事吗？1. 你做什么生意？2. 客人最常问你哪 3 个问题？3. 你通常多久才回到客人？
+   - DM 1 (auto-DM text, Jasmine approved 2026-12-22): 你好！谢谢你留言 😊 想先知道 2 件事：1. 你做什么生意？2. 客人最常问你哪些问题？回我，我帮你看哪些可以交给 AI 先回 🤍 想深入了解，可以填这个免费生意评估 👇 https://jasmine-ai-solutions.vercel.app/#assessment
+   - Two paths: people who answer get her personal check plus 「5 个常见问题 + AI 回复范本」 (their 5 most-asked questions with a ready reply each); people who fill the assessment (7 questions, opens WhatsApp) are the most serious, so set a time to talk. The form is in English; a Chinese version would help later.
    - DM 2 (after they answer): 我看了一下，这几个可以让 AI 先回：___。这个最好你自己回：___。如果每天这些问题占你很多时间，我可以帮你设置 AI 先回，你只处理重要的。要不要我跟你讲讲怎样做？
    - AI can answer first: fixed answers (address, opening hours, services, price range, how to book, stock if kept updated). Owner answers: bargaining, complaints, special requests, closing the sale.
    - If they are interested: move to WhatsApp or a call.
