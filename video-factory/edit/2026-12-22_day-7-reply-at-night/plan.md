@@ -1,0 +1,27 @@
+# Plan: 茉莉AI创业 Day 7 (客人半夜询问)
+
+- Language: Chinese. Target length: about 20-24 s (F9: pauses cut to 0.10 s, voice 1.2x; raw voice 32.1 s).
+- Format: brand-sheet F9 (Day N voice-over), captions F4, SFX F8, audio F6. Jasmine chose voice-over instead of talking head (2026-12-22) and asked Claude to match the footage.
+- Script: content-plan.md, two-week #1, v5. Source: sources/2026-12-22_day-7-voiceover.m4a (one clean take).
+- Transcript: transcript/ (Local Whisper base, zh). Captions follow what she said, with Whisper's homophone errors fixed by hand (评问→询问, 闪减→三间, 随隧→谁最, 跟隧与→跟谁 deal, 露掉→漏掉, 对去→Day 3, 会客人→「回客人」).
+  - She says 「让AI先回复」 and 「半夜也会回复客人」 (slightly longer than the script); captions follow her.
+  - To confirm: 金句 heard by Whisper as 「客人在比较」; script says 「比价」.
+
+## Picture plan (proposed, waiting for Jasmine)
+| Voice | Time (raw) | Picture |
+|---|---|---|
+| 客人半夜询问，你早上才 reply，他还在吗？ | 0-3.4 | Night selfie (2024-03-20_broll-night-selfie-pool) full screen; title 「茉莉AI创业 DAY 7」 types in; hook text big; opening hit SFX |
+| 三个方法，教你睡觉也不会漏掉客人 | 3.7-6.2 | Walking selfie (2025-01-09 IMG_8710) |
+| 在这个时代，客人会同时问三间，谁最快 reply，他就跟谁 deal | 6.4-10.8 | Property booth with clients (2026-07-17 IMG_7553), faces kept small/blurred as in the dad Reel |
+| 有时候客人不是不跟你买，而是你 reply 太慢了 | 11.2-14.3 | Working alone in the sales gallery (2024-05-29) |
+| 你在睡觉，客人在比价 | 15.0-17.0 | Mirror selfie (2025-01-13 IMG_8873); 金句 as a big card, 啵 |
+| 第一，先写下客人最常问的问题 | 17.3-20.1 | iPad typing screen recording (2026-12-15), cropped to the input box; 打字 SFX |
+| 第二，让 AI 先回复 | 20.5-22.5 | Her real AI flow image from jasmine-ai-solutions.vercel.app (ai-flow-canvas.jpg), slow zoom; face circle PiP |
+| 第三，重要的才交给你 | 23.0-25.0 | Showroom wave (2026-07-30 IMG_6017) |
+| 我 Day 3 做的 AI 流程就是这样，半夜也会回复客人 | 25.0-29.0 | AI flow image, zoom to another part; face circle PiP; 叮 |
+| 留言「回客人」，我免费帮你看 | 29.3-31.4 | Wine toast (2024-12-19 IMG_7714); end card 「留言「回客人」」 low, over her body |
+
+- Face PiP: circle from b-roll (lips do not match the voice, as in Day 5).
+- No WhatsApp notification footage (none filmed); no fake phone screens.
+- Music: none in the render (she adds IG music at 20-30), unless she sends a track.
+- Cover: her selfie with the title (F9).
