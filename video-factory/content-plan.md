@@ -60,8 +60,8 @@ Carousel #3 (~24 Dec) → **P1 dad Reel** (~26 Dec) → 5 demo sites (~28 Dec) �
 - P3 Carousel：做 sales 那几年，最累的不是被拒绝，是____ (relatable for sales people and owners). Needs: her own answer for the blank and 2-3 real moments.
 - F1 Reel (funny Q&A, 干话, about 15 s): 「Budget 只有___，可以做网站吗？」 Jasmine 2026-12-22: her AI teacher says traffic comes from 好看 / 好玩 / 生活美好 posts; she will use funny Q&A **only once in a while (1-2), not every post**. Format idea from a viral car-shop video (budget Q&A); use her own lines, never copy theirs. Never say or promise a price for her services; the joke lets viewers see the budget is too small. Final (Jasmine's own lines, 2026-12-22; own score 9): the question stays as text at the top, she answers once on camera, upbeat and confident (not acted back and forth).
   Top text: 「Budget 只有 500，可以做网站吗？」
-  她：可以啊！500 块，我帮你分好：200 块，去吃海底捞，先犒劳自己。200 块，去买多多，希望靠这个 500 块的网站发财。剩下 100 块……收在枕头底下，许愿。🙏
-  End on 「许愿」; the follow ask is on-screen text only: 「关注我，下一题更离谱 😂」. For Douyin / 小红书, swap 多多 (lottery mentions can limit reach) for 「刮刮卡」 or 「拜财神」.
+  她：可以啊！500 块，我帮你分好：200 块，去吃海底捞，先犒劳自己。200 块，去买 toto，希望靠这个 500 块的网站发财。剩下 100 块……收在枕头底下，许愿。🙏
+  End on 「许愿」; the follow ask is on-screen text only: 「关注我，下一题更离谱 😂」. For Douyin / 小红书, swap toto (lottery mentions can limit reach) for 「刮刮卡」 or 「拜财神」.
   Later variants (still occasional): 「Budget 只有___，可以做 AI 自动回复吗？」, 「客人说太贵了，我应该怎样回？」.
 - All three use her real stories only (never invented) and the 8-step copy structure; soft ending (follow / share), no sales ask.
 
@@ -305,5 +305,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-22 | Added personal growth posts P1 dad saying Reel, P2 letter to herself 3 years ago (1 Jan), P3 sales carousel, about 1 in 3 posts | Jasmine (chat) |
 | 2026-12-22 | Two-week #5 「我考虑一下」 removed (Jasmine: not needed); ~3 Jan slot open | Jasmine (chat) |
 | 2026-12-22 | ~3 Jan slot: F1 funny Q&A Reel 「Budget 只有___，可以做网站吗？」; funny posts only once in a while, never a price | Jasmine (chat) |
-
-| 2026-12-22 | F1 funny Q&A final: question as top text, one upbeat answer in her words (海底捞 / 多多 / 枕头底下许愿) | Jasmine (chat) |
+| 2026-12-22 | F1 funny Q&A final: question as top text, one upbeat answer in her words (海底捞 / toto / 枕头底下许愿) | Jasmine (chat) |
