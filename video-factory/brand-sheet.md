@@ -293,6 +293,13 @@ Jasmine: "如果我要做挑战还是什么影片，那个影片的节奏跟做�
 
 **IG caption**: `edit/2026-12-19_website-challenge/ig-caption.md`: title line, the offer in 2 lines, the rules numbered, the date, hashtags.
 
+## F11. Day N cover format (approved by Jasmine, 2026-12-22: "如果改天你做封面，你就跟着这个 format")
+Replaces the cover rules in F9 and F10. Template: `edit/2026-12-22_day-7-reply-at-night/output/2026-12-22_day-7-reply-at-night_cover_v5.png`, matching her Day 3 cover (2,306 views).
+- 1080x1920, a photo or frame from her own footage. It may tell the story (Day 7: her working alone, eyes down), not only a smile at the camera; she chooses.
+- "茉莉AI创业 DAY N" is the big line: Noto Sans SC Black, 110 px, white, 8 px black outline, soft shadow, centred, top at about y 1060 (just above the middle of the lower half). It must not touch the frame edges.
+- One small line under it, one line only: the hook (Day 7: "客人半夜询问，他还在吗？"), 58 px, 6 px outline, top at about y 1255, so there is clear space between the two lines (v4 at y 1215 was too close).
+- No dark band behind the text; inside the 3:4 grid area (y 240-1680).
+
 # Part G: Family / dad story Reels (approved by Jasmine, 2026-12-18)
 
 Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，剪辑方式、音乐，还有那个语音的 speed". Template: `edit/2026-12-17_home-with-dad/` v10 (renderer `working/render/index.html`, cuts `working/cuts_v9.json`, audio steps in `plan.md`).
@@ -355,3 +362,4 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 | 2026-12-18 | Part E marked as rarely used (face-on videos do better); three formulas listed | Jasmine |
 | 2026-12-19 | F10: talking-head Day N / challenge Reel formula (Day 6 v10 + cover v3: heavy 叮 h01 opening, 2-6 character captions, pictures for every information line, own site for process, map for places, static music blend, smiling-at-camera cover with a 2-line title) | Jasmine |
 | 2026-12-19 | F8: the opening attention sound of every Reel is as loud as her voice (Day 6 v12 level) | Jasmine |
+| 2026-12-22 | F11: Day N cover format (her Day 3 cover style: big series title, one small hook line, clear gap, no dark band) | Jasmine |
