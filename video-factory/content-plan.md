@@ -265,6 +265,24 @@ Based on three Reels she sent (same creator): something ordinary → given to AI
 ## Stories (no fixed schedule; her choice)
 Pick 2-3 a day from: process, finished work (with the website link), reactions (names blurred), herself or home life, and one interactive sticker. Mix life (dinner, family, gratitude, Sarawak food) with work so it is not all AI. Story idea: 在家做工 vs 在 KL 租房做工，一样一个人，感觉完全不一样 (Jasmine: a Story, not a post). Every day: her face once, one sticker, and the link on finished work.
 
+## Topic bank: one category x 6 angles (Jasmine asked to add it, 2026-12-24)
+
+Source: 小红书 不吃米饭 「一个品类写几十条选题」 (reference-analysis/xiaohongshu-buchimifan_one-category-six-angles.md). Idea: do not only recommend; look at the same category from different angles, so topics never run out and followers see her as the expert.
+Her category: 小生意老板的 AI 帮手 (websites + AI 回客人). ⭐ = already in this plan. Ideas only; each still needs the 8-step structure, real facts, no prices, a score of 8.5-9 before posting.
+
+| Angle | What it does | Topics |
+|---|---|---|
+| 1 痛点 | Easiest way to get people relating | ⭐ Day 7 客人半夜问，你早上才回 (posted) / 同一个问题，每天回十次 / 客人已读不回，是不是我讲错话？ |
+| 2 对比 & 挑选 | Many saves; for people about to decide | ⭐ 你真的需要网站吗？/ 网站 vs 只用 FB 专页，差在哪？/ 自己做网站 vs 找人做 (no prices) |
+| 3 场景用法 | Same tool, a different trade each time; easy to run as a series | 蛋糕店怎样用 AI / 美容院怎样用 AI / 冷气师傅怎样用 AI / 地产 agent 怎样用 AI (one trade per post; use her demo sites as 示范) |
+| 4 真实体验 | Her own use; builds trust | Day N series / 我自己设置 AI 自动回复 (film the real setup from zero; she does not use it yet, so this is the real "first time") |
+| 5 合集盘点 | Lots of content for little effort | ⭐ 你做哪一行？你的网站可以长这样 (5 demo sites) / ⭐ 开店老板每天被问最多的 5 个问题 / 老板必备 5 个免费 AI 工具 (only tools she has tested) |
+| 6 干货技巧 | Draws the right followers | ⭐ Day 3 模板「新客人进来，先问这 4 件事」 / 拍一张产品照，AI 变一支广告 / 老板专用 AI 指令 (/产品广告 /菜单海报 /开幕海报; results must be real) |
+
+Gaps in the current plan: angle 3 (use cases) and angle 4 (real experience). Angle 3 is the easiest series (the owner of that trade feels 「这是在讲我」); angle 4 builds the most trust.
+CTA that fits all angles (already her style): 留言你做什么生意，我帮你想 ___. One ask per post.
+Do not copy: the reference's 「5天涨粉5800」 hook; use a number only when it is her own real one.
+
 ## Rules
 - Every post shows her face, carousel covers too. No faceless AI-tool Reels.
 - Rotate CTA types (lead keyword, vote, follow for the next episode). Don't repeat "留言送东西" twice in a row.
@@ -306,3 +324,4 @@ Pick 2-3 a day from: process, finished work (with the website link), reactions (
 | 2026-12-22 | Two-week #5 「我考虑一下」 removed (Jasmine: not needed); ~3 Jan slot open | Jasmine (chat) |
 | 2026-12-22 | ~3 Jan slot: F1 funny Q&A Reel 「Budget 只有___，可以做网站吗？」; funny posts only once in a while, never a price | Jasmine (chat) |
 | 2026-12-22 | F1 funny Q&A final: question as top text, one upbeat answer in her words (海底捞 / toto / 枕头底下许愿) | Jasmine (chat) |
+| 2026-12-24 | Topic bank added: one category x 6 angles (痛点 / 对比挑选 / 场景用法 / 真实体验 / 合集盘点 / 干货技巧), from a 小红书 reference | Jasmine (chat) |
