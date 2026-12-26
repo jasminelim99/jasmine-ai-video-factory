@@ -1,7 +1,7 @@
 # Dad Reel: 我爸常讲的 3 句话 (P1 personal post)
 
 - Language: Chinese (mixed with some English, as she speaks)
-- Target length: about 50 s (voice memo at 1.1x)
+- Target length: about 40 s (voice memo at 1.1x)
 - Format: brand-sheet Part G (family / dad story): voice memo, her face in moving footage, heartbeat + 噔 hook, one transition, no filter, her music low
 - Status: script final (Jasmine approved 2026-12-26). Waiting for her voice memo and clips (with dad: same shot to open and close; her working: websites, filming, computer).
 
@@ -27,12 +27,7 @@
 
 (the only transition)
 以前还没出社会，听了没什么感觉。
-越长大，在社会大学走一圈，
-才慢慢体会到，这三句话有多真。
-现在我自己出来创业，
-做网站、拍影片、学 AI，
-一天做一点，一天看不出什么，
-可是时间会告诉你。
+越长大，才越体会到，这三句话有多真。
 
 (closing on the shot with dad)
 你爸爸最常跟你讲的一句话是什么？
@@ -48,5 +43,5 @@ On screen: a big 1 / 2 / 3 for each saying.
 ## Notes
 - The three sayings are her dad's real words as Jasmine told them (2026-12-26). Sentence 1 softened at her request so nobody feels targeted.
 - Order by how 扎心 each one is (Jasmine 2026-12-26): 规划 → 存钱 → 演戏, so it builds to the third.
-- Turn line in her words (2026-12-26): before entering society she felt nothing; growing up in 社会大学 she came to feel all three.
+- Turn line in her words (2026-12-26): before entering society she felt nothing; growing up she came to feel all three. Shortened at her request: the 创业 lines removed, only her feeling kept.
 - Ending asks viewers a question (comment), one ask only.
