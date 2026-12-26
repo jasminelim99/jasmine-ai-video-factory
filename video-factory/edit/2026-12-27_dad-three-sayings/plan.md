@@ -26,7 +26,10 @@
 你每天在做什么，时间会告诉你。」
 
 (the only transition)
-现在我自己出来创业，越来越明白这句话。
+以前还没出社会，听了没什么感觉。
+越长大，在社会大学走一圈，
+才慢慢体会到，这三句话有多真。
+现在我自己出来创业，
 做网站、拍影片、学 AI，
 一天做一点，一天看不出什么，
 可是时间会告诉你。
@@ -45,4 +48,5 @@ On screen: a big 1 / 2 / 3 for each saying.
 ## Notes
 - The three sayings are her dad's real words as Jasmine told them (2026-12-26). Sentence 1 softened at her request so nobody feels targeted.
 - Order by how 扎心 each one is (Jasmine 2026-12-26): 规划 → 存钱 → 演戏, so it builds to the third.
+- Turn line in her words (2026-12-26): before entering society she felt nothing; growing up in 社会大学 she came to feel all three.
 - Ending asks viewers a question (comment), one ask only.
