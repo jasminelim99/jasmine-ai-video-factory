@@ -49,6 +49,14 @@ script installs them globally.
   italic serif text (`cover-star`, `huge-strike`, serif `backdrop-word`). Never run its
   `scripts/words.py`; take word timings from `tools/local-whisper` JSON.
 
+## Copy style (Jasmine asked, 2026-12-26)
+
+- Before writing any script, carousel or caption, read `copy-style.md` and write the first draft
+  in her style (rules in its section 1).
+- Every time Jasmine changes a line, record it yourself in `copy-style.md` section 2 (my draft →
+  her change → why) and commit it in the same turn. Do not wait to be asked. If a new pattern
+  shows, add it to the rules.
+
 ## Production workflow
 
 Nothing in this workflow requires a video to exist before folders or plans are created.
