@@ -12,13 +12,13 @@
 ## Voice memo script (her words; captions follow what she actually says)
 我爸很常跟我讲 3 句话，很扎心，尤其是第三句。
 
-第一句：年轻的时候赚到钱，要懂得存起来，而不是挥霍。
-因为他看过太多例子：年轻的时候挥霍，
-二十年后没体力再拼，日子反而比年轻时更辛苦。
-
-第二句：做什么都要规划。
+第一句：做什么都要规划。
 事业、生活，连伴侣也是。
 今天的结果，都是规划出来的，不是 go with the flow。
+
+第二句：年轻的时候赚到钱，要懂得存起来，而不是挥霍。
+因为他看过太多例子：年轻的时候挥霍，
+二十年后没体力再拼，日子反而比年轻时更辛苦。
 
 第三句：
 (pause half a beat)
@@ -44,4 +44,5 @@ On screen: a big 1 / 2 / 3 for each saying.
 
 ## Notes
 - The three sayings are her dad's real words as Jasmine told them (2026-12-26). Sentence 1 softened at her request so nobody feels targeted.
+- Order by how 扎心 each one is (Jasmine 2026-12-26): 规划 → 存钱 → 演戏, so it builds to the third.
 - Ending asks viewers a question (comment), one ask only.
