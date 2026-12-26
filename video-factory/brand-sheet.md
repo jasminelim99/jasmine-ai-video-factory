@@ -363,3 +363,28 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 | 2026-12-19 | F10: talking-head Day N / challenge Reel formula (Day 6 v10 + cover v3: heavy 叮 h01 opening, 2-6 character captions, pictures for every information line, own site for process, map for places, static music blend, smiling-at-camera cover with a 2-line title) | Jasmine |
 | 2026-12-19 | F8: the opening attention sound of every Reel is as loud as her voice (Day 6 v12 level) | Jasmine |
 | 2026-12-22 | F11: Day N cover format (her Day 3 cover style: big series title, one small hook line, clear gap, no dark band) | Jasmine |
+
+
+# Edit feedback log (Jasmine's editing changes; logged automatically, approved 2026-12-26)
+
+Apply every row to first cuts of the same series (or all series where marked "all").
+
+| Series | What she said | What changed |
+|---|---|---|
+| all | Her voice is slow | Pause cuts about 0.22 s; speed 1.2x for Day N; 1.1x for dad stories (1.2 felt too fast) |
+| all | Face-only stretches are dull | Add pictures (her real clips, a map, her own site) over long talking parts |
+| all | Show her own site, not the demo, when she talks about her work | Use jasmine-ai-solutions.vercel.app scroll |
+| all | A shot felt too fast | Screen clips at about real speed; hold the top 0.35 s before scrolling |
+| all | Faceless tool Reel got under 1,000 views | Her face in every Reel |
+| Day N | Opening 叮 too soft ("可以开到 80-100 volume") | h01 compressed and raised so the strike is as loud as her voice |
+| Day N | Cut the spoken 「茉莉AI创业」 before the topic line | Title stays on screen; voice starts on the topic |
+| Day N | No music for now; follow her latest method | Day 7: no music, F9/F10 |
+| Day N | A clip did not fit the line (pool selfie for 客人半夜询问) | Match every clip to the meaning of the line |
+| Day N cover | 「茉莉AI创业」 bigger, hook smaller, lines not too close | F11 |
+| Day N / challenge | Wanted happier music from a reference, "其他东西你不要加先" | Change only what she asks |
+| Dad | Too many transitions ("king king king，很烦"); water drop and 咔嚓 did not match | Only one transition (11_transition + white flash) at the story's turn |
+| Dad | Colour grade looked grey ("我不要") | No colour filter |
+| Dad | Fewer still photos at the end | Moving clips throughout; photos only if nothing else |
+| Dad | Hook sound: heartbeat + 噔 (her reference) | 0.6 s lead-in, h04 噔 -12 dB, h02 heartbeat -9 dB, title builds character by character |
+| Dad | Open and end on her waving with dad | Same shot (IMG_7742) opens and closes; use a different shot next time so it doesn't repeat |
+| AI tool | Captions need time to read | Hold 13-16 s sections, slower start |

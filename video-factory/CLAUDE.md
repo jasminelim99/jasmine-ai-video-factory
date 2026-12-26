@@ -57,6 +57,23 @@ script installs them globally.
   her change → why) and commit it in the same turn. Do not wait to be asked. If a new pattern
   shows, add it to the rules.
 
+## Editing style (Jasmine asked, 2026-12-26)
+
+- Before editing any video, find its series and start from that series' approved format and
+  template build, not from scratch. Copy the template's latest approved settings (speed, pause
+  cuts, caption style, sfx and levels, music, transitions, cover):
+  | Series | Format | Template build |
+  |---|---|---|
+  | 茉莉AI创业 Day N (voice-over) | brand-sheet F9, F11 cover | `edit/2026-12-22_day-7-reply-at-night/` latest version |
+  | Day N talking head / challenge | brand-sheet F10, F11 cover | `edit/2026-12-19_website-challenge/` v12 |
+  | Dad / family story | brand-sheet Part G | `edit/2026-12-17_home-with-dad/` v10 |
+  | AI tool sharing (rare) | brand-sheet Part E | `edit/2026-12-14_claude-skills-website/` v12 |
+- Read the "Edit feedback log" at the end of `brand-sheet.md` and apply every point to the first cut.
+- Every time Jasmine gives editing feedback, record it yourself in the same turn, without being
+  asked: the version note in that video's `plan.md`, and a row in the brand-sheet feedback log
+  (series, what she said, what changed). She approved this logging on 2026-12-26; changing a
+  formula rule itself still needs her OK.
+
 ## Production workflow
 
 Nothing in this workflow requires a video to exist before folders or plans are created.
