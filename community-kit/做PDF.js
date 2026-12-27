@@ -33,7 +33,7 @@ const docs = [
   ['1_安装指南', '安装指南.md'], ['2_每个部分要装什么', '每个部分要装什么.md'], ['3_我的技能包', 'PACK'], ['4_常见问题', '常见问题.md'], ['5_进阶_云端设定', '云端设定.md'],
 ];
 const pack = {
-  intro: `# 我的技能包\n\n**这一份主要是给 Claude 读的。** 你不用看懂，跟着「1 安装指南」第 5 步，把它拖进 Claude 就好。\n\n**只用网页版的人：** 找到下面「写文案」那一段，把虚线框里的字复制，贴进 Project 的 Instructions。\n\n里面有：4 个技能、3 份风格表格、2 份公式。`,
+  intro: `# 我的技能包\n\n**这一份主要是给 Claude 读的。** 你不用看懂，跟着「1 安装指南」第 5 步，把它拖进 Claude 就好。\n\n**只用网页版的人：** 开 New project 的时候，把这份 PDF 拖进 Context 就好（看「1 安装指南」最后一段）。\n\n里面有：4 个技能、3 份风格表格、2 份公式。`,
   skills: [['skills/copy-in-my-style/SKILL.md','写文案'],['skills/carousel-designer/SKILL.md','轮播图设计'],['skills/business-poster/SKILL.md','生意 poster'],['skills/video-in-my-style/SKILL.md','剪影片（只能电脑版）']],
   rest: ['templates/我的品牌资料.md','templates/我的文案风格.md','templates/我的剪辑风格.md','formulas/文案8步公式.md','formulas/影片公式.md'],
 };
