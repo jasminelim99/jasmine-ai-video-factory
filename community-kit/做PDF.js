@@ -30,27 +30,26 @@ blockquote { margin: 3mm 0; padding: 2mm 4mm; border-left: 3px solid #B4643C; ba
 .foot { color:#6B655C; font-size: 9pt; margin-top: 8mm; }
 `;
 const docs = [
-  ['1_先看这里', 'README.md'], ['2_安装指南', '安装指南.md'], ['3_每个部分要装什么', '每个部分要装什么.md'],
-  ['4_技能_写文案', 'skills/copy-in-my-style/SKILL.md', '写文案'],
-  ['5_技能_轮播图设计', 'skills/carousel-designer/SKILL.md', '轮播图设计'],
-  ['6_技能_生意poster', 'skills/business-poster/SKILL.md', '生意 poster'],
-  ['7_技能_剪影片', 'skills/video-in-my-style/SKILL.md', '剪影片', true],
-  ['8_表格_我的品牌资料', 'templates/我的品牌资料.md'], ['9_表格_我的文案风格', 'templates/我的文案风格.md'],
-  ['10_表格_我的剪辑风格', 'templates/我的剪辑风格.md'],
-  ['11_公式_文案8步', 'formulas/文案8步公式.md'], ['12_公式_3种Reels', 'formulas/影片公式.md'],
+  ['1_安装指南', '安装指南.md'], ['2_每个部分要装什么', '每个部分要装什么.md'], ['3_我的技能包', 'PACK'],
 ];
+const pack = {
+  intro: `# 我的技能包\n\n**这一份主要是给 Claude 读的。** 你不用看懂，跟着「1 安装指南」第 5 步，把它拖进 Claude 就好。\n\n**只用网页版的人：** 找到下面「写文案」那一段，把虚线框里的字复制，贴进 Project 的 Instructions。\n\n里面有：4 个技能、3 份风格表格、2 份公式。`,
+  skills: [['skills/copy-in-my-style/SKILL.md','写文案'],['skills/carousel-designer/SKILL.md','轮播图设计'],['skills/business-poster/SKILL.md','生意 poster'],['skills/video-in-my-style/SKILL.md','剪影片（只能电脑版）']],
+  rest: ['templates/我的品牌资料.md','templates/我的文案风格.md','templates/我的剪辑风格.md','formulas/文案8步公式.md','formulas/影片公式.md'],
+};
 (async () => {
   const browser = await chromium.launch(); const page = await browser.newPage();
-  for (const [name, rel, skillTitle, desktop] of docs) {
-    const md = fs.readFileSync(path.join(kit, rel), 'utf8');
+  for (const [name, rel] of docs) {
     let body;
-    if (skillTitle) {
-      const how = desktop
-        ? `<p><b>这个技能要用 Claude 电脑版（Code）。</b>把这份 PDF 拖进 Code 的对话，跟它讲：<b>Install this skill for me</b>（帮我装这个 skill）。装好后关掉 Claude 再打开。</p>`
-        : `<p><b>怎样用：</b>把下面虚线框里的字<b>全部复制</b>（从「复制这里开始」到「复制到这里结束」），贴进 Claude Project 的 <b>Instructions</b>，按 Save。</p><p>用 Claude 电脑版的话，也可以把这份 PDF 拖进 Code，跟它讲：<b>Install this skill for me</b>。</p>`;
-      body = `<h1>技能：${skillTitle}</h1><div class="how">${how}</div>
-        <div class="mark">✂ 复制这里开始</div><div class="copy">${esc(md.trim())}</div><div class="mark">✂ 复制到这里结束</div>`;
-    } else body = marked.parse(md);
+    if (rel === 'PACK') {
+      const parts = [marked.parse(pack.intro)];
+      for (const [f, t] of pack.skills) {
+        const md = fs.readFileSync(path.join(kit, f), 'utf8');
+        parts.push(`<h2 style="page-break-before:always">技能：${t}</h2><div class="mark">✂ 复制这里开始</div><div class="copy">${esc(md.trim())}</div><div class="mark">✂ 复制到这里结束</div>`);
+      }
+      for (const f of pack.rest) parts.push(`<div style="page-break-before:always"></div>` + marked.parse(fs.readFileSync(path.join(kit, f), 'utf8')));
+      body = parts.join('\n');
+    } else body = marked.parse(fs.readFileSync(path.join(kit, rel), 'utf8'));
     const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><base href="file://${path.resolve(kit)}/"><style>${css}</style></head><body>${body}<div class="foot">Jasmine AI 工具包 · @jasminelim_99</div></body></html>`;
     const f = path.join(out, name + '.html'); fs.writeFileSync(f, html);
     await page.goto('file://' + f); await page.evaluate(() => document.fonts.ready);
