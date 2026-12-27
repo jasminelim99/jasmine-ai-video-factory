@@ -30,7 +30,7 @@ blockquote { margin: 3mm 0; padding: 2mm 4mm; border-left: 3px solid #B4643C; ba
 .foot { color:#6B655C; font-size: 9pt; margin-top: 8mm; }
 `;
 const docs = [
-  ['1_安装指南', '安装指南.md'], ['2_每个部分要装什么', '每个部分要装什么.md'], ['3_我的技能包', 'PACK'],
+  ['1_安装指南', '安装指南.md'], ['2_每个部分要装什么', '每个部分要装什么.md'], ['3_我的技能包', 'PACK'], ['4_常见问题', '常见问题.md'], ['5_进阶_云端设定', '云端设定.md'],
 ];
 const pack = {
   intro: `# 我的技能包\n\n**这一份主要是给 Claude 读的。** 你不用看懂，跟着「1 安装指南」第 5 步，把它拖进 Claude 就好。\n\n**只用网页版的人：** 找到下面「写文案」那一段，把虚线框里的字复制，贴进 Project 的 Instructions。\n\n里面有：4 个技能、3 份风格表格、2 份公式。`,
