@@ -20,6 +20,7 @@ code { background:#F5F1EA; padding: 0 1mm; border-radius: 2px; font-family: 'Not
 pre { background:#F5F1EA; padding: 3mm; border-radius: 2mm; white-space: pre-wrap; word-break: break-word; font-family: 'Noto Sans SC', monospace; font-size: 10pt; }
 pre code { background: none; padding: 0; }
 td code { word-break: break-all; font-size: 8.5pt; }
+th:first-child, td:first-child { white-space: nowrap; }
 blockquote { margin: 3mm 0; padding: 2mm 4mm; border-left: 3px solid #B4643C; background:#F5F1EA; }
 .how { background:#EDE6DA; padding: 4mm 5mm; border-radius: 2mm; margin-bottom: 5mm; }
 .mark { color:#B4643C; font-weight:700; text-align:center; margin: 4mm 0 2mm; }
@@ -43,8 +44,8 @@ const docs = [
     let body;
     if (skillTitle) {
       const how = desktop
-        ? `<p><b>这个技能要用 Claude 电脑版（Code）。</b>把这份 PDF 拖进 Code 的对话，跟它讲：「把这份 PDF 变成我的 skill，放进我的 skills 文件夹」。</p>`
-        : `<p><b>怎样用：</b>把下面虚线框里的字<b>全部复制</b>（从「复制这里开始」到「复制到这里结束」），贴进 Claude Project 的 <b>Instructions</b>，按 Save。</p><p>用 Claude 电脑版的话，也可以把这份 PDF 拖进 Code，跟它讲：「把这份 PDF 变成我的 skill」。</p>`;
+        ? `<p><b>这个技能要用 Claude 电脑版（Code）。</b>把这份 PDF 拖进 Code 的对话，跟它讲：<b>Install this skill for me</b>（帮我装这个 skill）。装好后关掉 Claude 再打开。</p>`
+        : `<p><b>怎样用：</b>把下面虚线框里的字<b>全部复制</b>（从「复制这里开始」到「复制到这里结束」），贴进 Claude Project 的 <b>Instructions</b>，按 Save。</p><p>用 Claude 电脑版的话，也可以把这份 PDF 拖进 Code，跟它讲：<b>Install this skill for me</b>。</p>`;
       body = `<h1>技能：${skillTitle}</h1><div class="how">${how}</div>
         <div class="mark">✂ 复制这里开始</div><div class="copy">${esc(md.trim())}</div><div class="mark">✂ 复制到这里结束</div>`;
     } else body = marked.parse(md);
