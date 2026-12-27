@@ -21,6 +21,7 @@ pre { background:#F5F1EA; padding: 3mm; border-radius: 2mm; white-space: pre-wra
 pre code { background: none; padding: 0; }
 td code { word-break: break-all; font-size: 8.5pt; }
 th:first-child, td:first-child { white-space: nowrap; }
+img { border: 1px solid #CFC7BA; border-radius: 6px; margin: 2mm 0; page-break-inside: avoid; }
 a { color: #B4643C; text-decoration: underline; }
 blockquote { margin: 3mm 0; padding: 2mm 4mm; border-left: 3px solid #B4643C; background:#F5F1EA; }
 .how { background:#EDE6DA; padding: 4mm 5mm; border-radius: 2mm; margin-bottom: 5mm; }
@@ -50,7 +51,7 @@ const docs = [
       body = `<h1>技能：${skillTitle}</h1><div class="how">${how}</div>
         <div class="mark">✂ 复制这里开始</div><div class="copy">${esc(md.trim())}</div><div class="mark">✂ 复制到这里结束</div>`;
     } else body = marked.parse(md);
-    const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${body}<div class="foot">Jasmine AI 工具包 · @jasminelim_99</div></body></html>`;
+    const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><base href="file://${path.resolve(kit)}/"><style>${css}</style></head><body>${body}<div class="foot">Jasmine AI 工具包 · @jasminelim_99</div></body></html>`;
     const f = path.join(out, name + '.html'); fs.writeFileSync(f, html);
     await page.goto('file://' + f); await page.evaluate(() => document.fonts.ready);
     await page.pdf({ path: path.join(out, name + '.pdf'), format: 'A4', printBackground: true, margin: { top: '18mm', bottom: '18mm', left: '16mm', right: '16mm' } });
