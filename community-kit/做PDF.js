@@ -21,6 +21,7 @@ pre { background:#F5F1EA; padding: 3mm; border-radius: 2mm; white-space: pre-wra
 pre code { background: none; padding: 0; }
 td code { word-break: break-all; font-size: 8.5pt; }
 th:first-child, td:first-child { white-space: nowrap; }
+a { color: #B4643C; text-decoration: underline; }
 blockquote { margin: 3mm 0; padding: 2mm 4mm; border-left: 3px solid #B4643C; background:#F5F1EA; }
 .how { background:#EDE6DA; padding: 4mm 5mm; border-radius: 2mm; margin-bottom: 5mm; }
 .mark { color:#B4643C; font-weight:700; text-align:center; margin: 4mm 0 2mm; }
