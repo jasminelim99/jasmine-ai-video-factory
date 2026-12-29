@@ -59,7 +59,7 @@ script installs them globally.
 
 ## Editing style (Jasmine asked, 2026-12-26)
 
-- **First read `剪辑规则.md`** (Jasmine asked, 2026-12-29): every editing detail she has corrected, by series, in one checklist. Follow it item by item. Never add an effect or element she did not ask for; ask first. Every new piece of editing feedback goes into its section and its log table in the same turn.
+- **First read the rules file for the video's kind** (Jasmine asked, 2026-12-29; finalised): `剪辑规则.md` for her IP videos (her face or voice: Day N, challenge, dad, AI tool, AI 30 秒变身); `AIGC剪辑规则.md` for fully AI-generated videos (e.g. the AIGC cat account; its details still to come from her). In `剪辑规则.md`: every editing detail she has corrected, by series, in one checklist. Follow it item by item. Never add an effect or element she did not ask for; ask first. Every new piece of editing feedback goes into its section and its log table in the same turn.
 
 - Before editing any video, find its series and start from that series' approved format and
   template build, not from scratch. Copy the template's latest approved settings (speed, pause
