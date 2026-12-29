@@ -68,7 +68,7 @@ script installs them globally.
   |---|---|---|
   | 茉莉AI创业 Day N (voice-over) | brand-sheet F9, F11 cover | `edit/2026-12-22_day-7-reply-at-night/` latest version |
   | Day N talking head / challenge | brand-sheet F10, F11 cover | `edit/2026-12-19_website-challenge/` v12 |
-  | Dad / family story | brand-sheet Part G | `edit/2026-12-17_home-with-dad/` v10 |
+  | Dad / family story | 剪辑规则.md section 4, brand-sheet Part G | `edit/2026-12-27_dad-three-sayings/` FINAL (v8, approved 2026-12-29) |
   | AI tool sharing (rare) | brand-sheet Part E | `edit/2026-12-14_claude-skills-website/` v12 |
 - Read the "Edit feedback log" at the end of `brand-sheet.md` and apply every point to the first cut.
 - Every time Jasmine gives editing feedback, record it yourself in the same turn, without being

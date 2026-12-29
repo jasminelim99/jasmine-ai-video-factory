@@ -96,3 +96,11 @@ On screen: a big 1 / 2 / 3 for each saying.
 - v7 (43.2 s): Jasmine: the talking is faster than the music and doesn't match, slow it down; music too quiet → tempo 1.1 (cuts_v7.json), bgm -15 → -10 dB (music alone -23 LUFS vs mix -14), audio/mix_v7.wav. build_mix.py takes the bgm dB as a 3rd argument.
 - v8: Jasmine: after the 叮 the picture looks paused; remove the 叮, start straight on 「我爸很常跟我讲的三句话」, no sound effect → lead 0, no h01 (build_mix.py `nohit`), cuts_v8.json, audio/mix_v8.wav; first shot moves from frame 1. Transition swoosh at 「以前还没出社会」 kept (asked her).
 - FINAL (2026-12-29): Jasmine asked for the final version = v8, copied as output/我爸爸很常讲的3句话_FINAL.mp4 (42.8 s). 1/2/3 without a click sound (she agreed with my advice).
+- 2026-12-29: Jasmine approved the FINAL (「这个 finalized version 可以」); saved as the dad-series template in 剪辑规则.md.
+- Cover v1 (output/我爸爸很常讲的3句话_封面_v1.png): photo IMG_7748 (canyon selfie with dad; the last dad cover used IMG_7908). The photo is landscape, so it is shown whole across the width (y 330-1140) over a blurred, darkened copy of itself; full-bleed would crop to their faces with no room for the title. Title 「我爸爸很常讲的 / 3 句话」 under it, inside the 3:4 area.
+
+## IG caption (final draft, 2026-12-29)
+我爸爸很常讲的 3 句话，第 3 句我记到现在：
+「结果不会陪你演戏，你每天在做什么，时间会告诉你答案。」
+以前听了没感觉，越长大越懂。
+你爸爸最常跟你讲的一句话是什么？留言告诉我 🤍
