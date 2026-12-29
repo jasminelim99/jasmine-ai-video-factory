@@ -94,3 +94,4 @@ On screen: a big 1 / 2 / 3 for each saying.
 - v5 (stopped before finishing): title changed to 「我爸爸很常讲的三句话」 on one line.
 - v6: Jasmine: use the digit 3, two lines, place lower (IG covers the top) → 「我爸爸很常讲的 / 3 句话」 at y 400, 104 px. A point line under each big number (number on top, point below): 做什么事情都要规划 / 赚到钱要存起来 / 结果不会陪你演戏; numbers 220 px at y 360.
 - v7 (43.2 s): Jasmine: the talking is faster than the music and doesn't match, slow it down; music too quiet → tempo 1.1 (cuts_v7.json), bgm -15 → -10 dB (music alone -23 LUFS vs mix -14), audio/mix_v7.wav. build_mix.py takes the bgm dB as a 3rd argument.
+- v8: Jasmine: after the 叮 the picture looks paused; remove the 叮, start straight on 「我爸很常跟我讲的三句话」, no sound effect → lead 0, no h01 (build_mix.py `nohit`), cuts_v8.json, audio/mix_v8.wav; first shot moves from frame 1. Transition swoosh at 「以前还没出社会」 kept (asked her).
