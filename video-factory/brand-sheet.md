@@ -395,3 +395,5 @@ Apply every row to first cuts of the same series (or all series where marked "al
 | Dad (2026-12-29) | Opening needs an effect like 叮 | Day N h01 opening hit, as loud as her voice |
 | Dad (2026-12-29) | Transition at 「以前还没出社会」: sound and timing wrong | Transition sound sits in the breath before the line, its peak on the picture change, not over her voice |
 | AI tool | Captions need time to read | Hold 13-16 s sections, slower start |
+| Dad (2026-12-29) | Title: 「我爸爸很常讲的三句话」, use the digit 3, two lines, lower (too high gets covered on IG) | 「我爸爸很常讲的 / 3 句话」, top about y 400 |
+| Dad (2026-12-29) | A point line under each number | Big number on top, one-line point below |
