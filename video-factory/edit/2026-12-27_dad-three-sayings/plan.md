@@ -18,8 +18,8 @@
 他说，今天的结果，都是规划出来的，不是 go with the flow 的。
 
 第二，年轻的时候有赚到钱，要懂得存起来，不要乱花。
-因为他看过太多例子了：年轻的时候乱花，
-二十年后没体力再拼，日子反而比年轻的时候更辛苦。
+因为他看过太多人，年轻的时候乱花，
+老了没体力再拼，日子反而过得更辛苦。
 
 第三，
 (pause half a beat)
@@ -36,6 +36,7 @@
 留言告诉我 👇
 
 - 2026-12-29: 「第一句/第二句/第三句」 → 「第一，第二，第三」 (Jasmine: saying 句 each time sounds odd).
+- 2026-12-29: saying 2 ending smoothed (Jasmine: 「二十年后…」 did not follow on); her words 「老了反而辛苦」.
 ⚠️ 「也很真实」: her voice note said 「很正式」, likely a mishearing; confirm with Jasmine.
 
 ## Voice memo script v1 (final 2026-12-26, superseded by v2)

@@ -15,7 +15,7 @@ Add a row to the edit log each time she changes a line.
 | Concrete over abstract | Specific images and numbers she can stand behind | 少走二十年的弯路；以前一支影片改十多次，现在改三次 |
 | Feeling over achievements | In personal posts, a list of results creates distance | 「5 个网站、5 个自动化、AIGC」 → 「我也怕：回去会不会可惜？」 |
 | Soft, never pointing at people | Rephrases anything that could offend | 不要大吃大用 → 要懂得存起来，而不是挥霍 |
-| Lines must flow | Each slide or line picks up the one before; she notices when it does not | Added 「我放下的第一件，是……」 and a link line on each slide |
+| Lines must flow | Each slide or line picks up the one before; she notices when it does not (pairs like 年轻 ↔ 老了 read better than a number jump like 二十年后) | Added 「我放下的第一件，是……」 and a link line on each slide |
 | 我 first, 你 last | Story told with 我; only the last line turns to the viewer | Carousel slide 3 changed 你 → 我; ending 你呢？ |
 | One ask | Ending is one question + 留言在底下告诉我; no share asks that feel forced | 「转给一个今年也很累的朋友」 removed (奇怪) |
 | Her own lines win | Her rewrites are usually the best line; offer 3-4 options with one recommendation, never invent her feelings or facts | 我是做着做着才变得会的；少走二十年的弯路 |
@@ -55,6 +55,7 @@ Structure still follows the 8-step copy formula in `content-plan.md` (钩子 →
 | Hook v2 (2026-12-29) | 我爸很常跟我讲 3 句话，很扎心，尤其是第三句。 | 诶，我爸很常跟我讲 3 句话，很扎心，很真实(⚠️)，尤其是第三句。如果你今天也是二十几岁，记得把这个影片看完。 | More spoken (诶 opener); names who should watch (twenties) |
 | Whole script v2 | 挥霍 / 伴侣 / written connectors | Asked for more 口语化: 乱花, 另一半, 他说, 真的, 那你呢？ | Sound like talking, not reading |
 | Labels (2026-12-29) | 第一句：/ 第二句：/ 第三句： | 第一，/ 第二，/ 第三， | Saying 句 every time sounds odd when spoken |
+| Saying 2 ending (2026-12-29) | 年轻的时候乱花，二十年后没体力再拼，日子反而比年轻的时候更辛苦 | 年轻的时候乱花，老了没体力再拼，日子反而过得更辛苦 (from her 「老了反而辛苦」) | Lines did not connect; 年轻 ↔ 老了 pairs cleanly |
 
 ### Earlier (see `content-plan.md` change log for details)
 | Post | Her change |
