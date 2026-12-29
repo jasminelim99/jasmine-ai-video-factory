@@ -308,7 +308,7 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 - She writes the story in her own words; I only tidy it into how she talks (casual, "嘛/啦/啊", short lines). Her first try at my more written version "念起来很不顺".
 - She records a voice memo (no talking head needed). Captions follow what she actually said, not the script.
 - Pauses cut to about 0.22 s (gentler than Day N), with a longer breath kept after the dad's words (0.45 s) and before the ending line (0.40 s).
-- Voice speed **1.1x** (she tried 1.2x and found it too fast for a story; 1.0x felt slow).
+- Voice speed **1.1x** (she tried 1.2x and found it too fast for a story; 1.0x felt slow). **Updated 2026-12-29 (Jasmine): follow Day N instead: 1.2x, pauses about 0.10 s, captions 2-6 characters; see the Edit feedback log.**
 - About 60 s is fine for this type.
 
 ## G2. Pictures
@@ -387,4 +387,6 @@ Apply every row to first cuts of the same series (or all series where marked "al
 | Dad | Fewer still photos at the end | Moving clips throughout; photos only if nothing else |
 | Dad | Hook sound: heartbeat + 噔 (her reference) | 0.6 s lead-in, h04 噔 -12 dB, h02 heartbeat -9 dB, title builds character by character |
 | Dad | Open and end on her waving with dad | Same shot (IMG_7742) opens and closes; use a different shot next time so it doesn't repeat |
+| Dad (2026-12-29) | Voice not sped up; captions should follow Day N | Dad stories now use Day N pacing: 1.2x, pauses about 0.10 s, captions 2-6 characters following her speech (replaces Part G's 1.1x and long caption lines) |
+| all (2026-12-29) | Captions and pictures stay on one thing too long | Change the picture about every 2-3 s (split long shots, or alternate a static 1.0/1.08 punch-in on each new line) |
 | AI tool | Captions need time to read | Hold 13-16 s sections, slower start |
