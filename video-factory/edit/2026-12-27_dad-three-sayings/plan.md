@@ -14,7 +14,7 @@
 如果你今天也是二十几岁，记得把这个影片看完。
 
 第一，做什么都要规划。
-事业、生活，连另一半也是。
+事业、生活，连找另一半也是。
 他说，今天的结果，都是规划出来的，不是 go with the flow 的。
 
 第二，年轻的时候有赚到钱，要懂得存起来，不要乱花。
@@ -37,6 +37,7 @@
 
 - 2026-12-29: 「第一句/第二句/第三句」 → 「第一，第二，第三」 (Jasmine: saying 句 each time sounds odd).
 - 2026-12-29: saying 2 ending smoothed (Jasmine: 「二十年后…」 did not follow on); her words 「老了反而辛苦」.
+- 2026-12-29: 连另一半也是 → 连找另一半也是 (Jasmine weighed 婚姻; chose 找另一半, fits viewers in their twenties).
 ⚠️ 「也很真实」: her voice note said 「很正式」, likely a mishearing; confirm with Jasmine.
 
 ## Voice memo script v1 (final 2026-12-26, superseded by v2)

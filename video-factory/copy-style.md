@@ -56,6 +56,7 @@ Structure still follows the 8-step copy formula in `content-plan.md` (钩子 →
 | Whole script v2 | 挥霍 / 伴侣 / written connectors | Asked for more 口语化: 乱花, 另一半, 他说, 真的, 那你呢？ | Sound like talking, not reading |
 | Labels (2026-12-29) | 第一句：/ 第二句：/ 第三句： | 第一，/ 第二，/ 第三， | Saying 句 every time sounds odd when spoken |
 | Saying 2 ending (2026-12-29) | 年轻的时候乱花，二十年后没体力再拼，日子反而比年轻的时候更辛苦 | 年轻的时候乱花，老了没体力再拼，日子反而过得更辛苦 (from her 「老了反而辛苦」) | Lines did not connect; 年轻 ↔ 老了 pairs cleanly |
+| Saying 1 (2026-12-29) | 连另一半也是 | 连找另一半也是 (she asked about 婚姻, chose 找另一半) | Fits the twenties audience; clear what to plan |
 
 ### Earlier (see `content-plan.md` change log for details)
 | Post | Her change |
