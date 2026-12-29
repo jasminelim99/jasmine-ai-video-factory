@@ -3,7 +3,7 @@ import json,sys
 TEMPO=float(sys.argv[2]) if len(sys.argv)>2 else 1.2; OUT=sys.argv[1] if len(sys.argv)>1 else 'cuts_v1.json'
 START=0.58; SRC_END=48.8
 RUNS=[(8.46,8.66),(10.36,10.56),(17.92,18.16),(18.42,18.6),(22.22,22.38),(24.02,24.34),(25.5,25.82),(27.12,27.38),(28.84,29.6),(30.26,30.44),(31.9,32.14),(33.34,33.5),(34.92,35.4),(41.6,41.88),(43.8,44.02)]
-KEEP_PAUSE={(28.84,29.6):0.30,(34.92,35.4):0.25}  # breath before 第三 and before the turn
+KEEP_PAUSE={(28.84,29.6):0.30,(34.92,35.4):0.48}  # breath before 第三 and before the turn
 EDGE=0.05  # Day N: pauses cut to about 0.10 s
 keep=[];cur=START
 for a,b in RUNS:
@@ -21,8 +21,8 @@ CAPS=[(0.58,'我爸爸很常|跟我讲的|三句话'),(2.58,'很扎心|又真实
 VIS=[(0.0,'v','8999',0.0,0.75),(5.2,'v','8873',0.5,1),(8.5,'v','3990',0.0,1),(12.1,'v','8710',0.0,1),(13.55,'v','8184',0.0,1),
 (18.0,'v','7714',0.0,1),(22.3,'v','4152',0.0,1),(25.7,'v','4252',0.0,1),
 (29.4,'v','work0',0.0,1),(32.0,'v','8995',2.0,1),
-(35.3,'v','6892',0.0,1),(38.3,'v','1681',0.0,1),(41.7,'v','8754',4.3,1),(44.1,'v','8999',0.0,0.75),(44.9,'v','7742',0.8,1),(47.3,'v','8999',2.2,0.75)]
-NUMS=[(8.5,'1'),(18.0,'2'),(29.4,'3'),(35.3,'')]   # big number for each saying
+(35.15,'v','6892',0.0,1),(38.3,'v','1681',0.0,1),(41.7,'v','8754',4.3,1),(44.1,'v','8999',0.0,0.75),(44.9,'v','7742',0.8,1),(47.3,'v','8999',2.2,0.75)]
+NUMS=[(8.5,'1'),(18.0,'2'),(29.4,'3'),(35.15,'')]   # big number for each saying
 W=[]
 for sg in json.load(open('../transcript/2026-12-29_voiceover-dad-three-sayings.json'))['segments']:
     for w in sg['words']:
@@ -37,7 +37,7 @@ for i,(t0,txt) in enumerate(CAPS):
         CH.append((round(wc[min(len(wc)-1,round(c*len(wc)/tot))],2) if c else t0,p));c+=len(p)
 PHR=[t for t,_ in CAPS]  # original line starts: punch-in alternates on each
 CAPS=CH
-json.dump({'phr':PHR,'keep':keep,'tempo':TEMPO,'caps':CAPS,'vis':VIS,'nums':NUMS,'src_end':SRC_END,'lead':0.6,'flash_src':[35.3],'title_until_src':8.5},open(OUT,'w'),ensure_ascii=False,indent=1)
+json.dump({'phr':PHR,'keep':keep,'tempo':TEMPO,'caps':CAPS,'vis':VIS,'nums':NUMS,'src_end':SRC_END,'lead':0.35,'flash_src':[35.15],'title_until_src':8.5},open(OUT,'w'),ensure_ascii=False,indent=1)
 def O(t):
     acc=0
     for a,b in keep:

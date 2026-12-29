@@ -59,6 +59,8 @@ script installs them globally.
 
 ## Editing style (Jasmine asked, 2026-12-26)
 
+- **First read `剪辑规则.md`** (Jasmine asked, 2026-12-29): every editing detail she has corrected, by series, in one checklist. Follow it item by item. Never add an effect or element she did not ask for; ask first. Every new piece of editing feedback goes into its section and its log table in the same turn.
+
 - Before editing any video, find its series and start from that series' approved format and
   template build, not from scratch. Copy the template's latest approved settings (speed, pause
   cuts, caption style, sfx and levels, music, transitions, cover):

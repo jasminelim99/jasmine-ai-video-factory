@@ -367,6 +367,8 @@ Jasmine: "改天就是关于爸爸的 video，就是走这样子的 formula，�
 
 # Edit feedback log (Jasmine's editing changes; logged automatically, approved 2026-12-26)
 
+From 2026-12-29 the one checklist to follow is `剪辑规则.md` (Chinese, by series); keep both in step.
+
 Apply every row to first cuts of the same series (or all series where marked "all").
 
 | Series | What she said | What changed |
@@ -388,5 +390,8 @@ Apply every row to first cuts of the same series (or all series where marked "al
 | Dad | Hook sound: heartbeat + 噔 (her reference) | 0.6 s lead-in, h04 噔 -12 dB, h02 heartbeat -9 dB, title builds character by character |
 | Dad | Open and end on her waving with dad | Same shot (IMG_7742) opens and closes; use a different shot next time so it doesn't repeat |
 | Dad (2026-12-29) | Voice not sped up; captions should follow Day N | Dad stories now use Day N pacing: 1.2x, pauses about 0.10 s, captions 2-6 characters following her speech (replaces Part G's 1.1x and long caption lines) |
-| all (2026-12-29) | Captions and pictures stay on one thing too long | Change the picture about every 2-3 s (split long shots, or alternate a static 1.0/1.08 punch-in on each new line) |
+| all (2026-12-29) | Captions and pictures stay on one thing too long | Change the picture about every 2-3 s (split long shots; no punch-in effect) |
+| all (2026-12-29) | "我没有叫你加的东西，你不要加" (the punch-in zoom) | Never add effects she did not ask for; ask first |
+| Dad (2026-12-29) | Opening needs an effect like 叮 | Day N h01 opening hit, as loud as her voice |
+| Dad (2026-12-29) | Transition at 「以前还没出社会」: sound and timing wrong | Transition sound sits in the breath before the line, its peak on the picture change, not over her voice |
 | AI tool | Captions need time to read | Hold 13-16 s sections, slower start |
