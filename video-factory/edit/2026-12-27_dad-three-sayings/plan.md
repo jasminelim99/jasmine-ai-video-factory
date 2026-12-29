@@ -98,6 +98,7 @@ On screen: a big 1 / 2 / 3 for each saying.
 - FINAL (2026-12-29): Jasmine asked for the final version = v8, copied as output/我爸爸很常讲的3句话_FINAL.mp4 (42.8 s). 1/2/3 without a click sound (she agreed with my advice).
 - 2026-12-29: Jasmine approved the FINAL (「这个 finalized version 可以」); saved as the dad-series template in 剪辑规则.md.
 - Cover v1 (output/我爸爸很常讲的3句话_封面_v1.png): photo IMG_7748 (canyon selfie with dad; the last dad cover used IMG_7908). The photo is landscape, so it is shown whole across the width (y 330-1140) over a blurred, darkened copy of itself; full-bleed would crop to their faces with no room for the title. Title 「我爸爸很常讲的 / 3 句话」 under it, inside the 3:4 area.
+- Cover v2: Jasmine: v1 "不美", the opening looks better → sharpest frames of IMG_8999 (source 2.1 s waving, 2.8 s both smiling), full-bleed, title at y 1400-1680 over her top (at y 330 it covered her dad's face). Files: output/我爸爸很常讲的3句话_封面_v2_笑.png, _v2_挥手.png; working/cover/cover2.html + cover2.js.
 
 ## IG caption (final draft, 2026-12-29)
 我爸爸很常讲的 3 句话，第 3 句我记到现在：

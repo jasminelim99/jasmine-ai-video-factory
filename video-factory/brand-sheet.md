@@ -399,3 +399,4 @@ Apply every row to first cuts of the same series (or all series where marked "al
 | Dad (2026-12-29) | A point line under each number | Big number on top, one-line point below |
 | Dad (2026-12-29 v7) | Speech faster than the music, doesn't match; music too quiet | Dad series back to 1.1x (pauses still 0.10 s); her bgm at -10 dB, voice about 10 dB over music |
 | Dad (2026-12-29 v8) | The picture seems to pause after the 叮; remove the 叮, start straight on her voice, no sound effect | Dad series: no opening hit or SFX; voice and moving picture from frame 1 (replaces the h01 row above for dad) |
+| Dad cover (2026-12-29) | Canyon photo shown small over a blurred fill: "不美"; the opening shot looks better as the cover | Cover = sharpest frame of the opening shot, full-bleed, title over her top (about y 1400), never over a face (replaces G5's "not a video frame" for this series) |
