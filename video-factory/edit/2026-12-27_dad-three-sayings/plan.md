@@ -77,3 +77,14 @@ On screen: a big 1 / 2 / 3 for each saying.
 - Order by how 扎心 each one is (Jasmine 2026-12-26): 规划 → 存钱 → 演戏, so it builds to the third.
 - Turn line in her words (2026-12-26): before entering society she felt nothing; growing up she came to feel all three. Shortened at her request: the 创业 lines removed, only her feeling kept.
 - Ending asks viewers a question (comment), one ask only.
+
+## Edit log
+- 2026-12-29: voice memo received (sources/2026-12-29_voiceover-dad-three-sayings.m4a, 49.7 s). Local Whisper (base, zh) in transcript/. Captions follow what she said (she ad-libbed 「做什么事情」, 「不管是在事业、生活」, 「而不是顺其自然」 for go with the flow, 「时间会告诉你答案」), Whisper homophones fixed by hand. Unsure by ear (base model): 「我爸爸很常跟我讲的三句话」, 「很扎心又真实」, 「就要懂得存起来」.
+- v1 (output/2026-12-27_dad-three-sayings_reels_v1.mp4, 44.7 s), Part G from home-with-dad v10:
+  - Pauses about 0.22 s (0.40 before 第三, 0.35 before the turn), 1.1x. working/build_cuts.py → cuts_v1.json; working/build_mix.py → audio/mix_v1.wav (-14.8 LUFS).
+  - 0.6 s lead-in: h04 噔 -12 dB + h02 heartbeat -9 dB; title 「我爸常讲的 3 句话 / 第 3 句最扎心」 builds in character by character until 第一.
+  - Big 1 / 2 / 3 at the top for each saying (plan idea), fade + settle in.
+  - One transition (11_transition + white flash) at the turn 「以前还没出社会」.
+  - Music: her dad-Reel track (home-with-dad working/audio/bgm) at -15 dB, fades 0.8 / 1.9 s.
+  - Pictures: hook + ending IMG_8999 (her and dad waving in the shop, 0.75x; different from last dad Reel's 7742) → 3990 walking to work (事业) → 8710 (找另一半) → 8184 hoodies with dad (他说) → 7714 wine (赚到钱/乱花) → 4152 party (年轻乱花) → 4252 dad walking at dusk (老了) → 2024-05-29 working alone (第三) → 8995 iPad auto-reply (每天在做什么 / 时间会告诉你) → 6892 night selfie (以前还没出社会) → 1681 dad karaoke (越长大) → 8754 family boat (少走二十年弯路) → 8999.
+  - Not used: 4265 lift (shaky, dad mostly out of frame).
