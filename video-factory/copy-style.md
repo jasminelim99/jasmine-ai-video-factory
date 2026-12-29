@@ -11,7 +11,7 @@ Add a row to the edit log each time she changes a line.
 | Hook = number + feeling + suspense | Promise a count, name the feeling, tease the best one | 我爸很常跟我讲 3 句话，很扎心，尤其是第三句 |
 | Build up | Order items from mild to strongest; best last | 规划 → 存钱 → 演戏 |
 | Short | Cuts extra lines; keeps only her own feeling | Dad Reel 55 s → 40 s |
-| Spoken Malaysian Chinese | Natural speech mixed with the English she really uses; no written or "AI / 官方" lines, no 啰嗦 | go with the flow, asset, post, coding; "I received your enquiry for the Wangsa Maju property, right?" |
+| Spoken Malaysian Chinese | Opens like talking (诶，…); natural speech mixed with the English she really uses; no written or "AI / 官方" lines, no 啰嗦 | go with the flow, asset, post, coding; "I received your enquiry for the Wangsa Maju property, right?" |
 | Concrete over abstract | Specific images and numbers she can stand behind | 少走二十年的弯路；以前一支影片改十多次，现在改三次 |
 | Feeling over achievements | In personal posts, a list of results creates distance | 「5 个网站、5 个自动化、AIGC」 → 「我也怕：回去会不会可惜？」 |
 | Soft, never pointing at people | Rephrases anything that could offend | 不要大吃大用 → 要懂得存起来，而不是挥霍 |
@@ -52,6 +52,8 @@ Structure still follows the 8-step copy formula in `content-plan.md` (钩子 →
 | Closing feeling | 这三句话有多真 | 原来长辈的几句话，可以让你少走二十年的弯路 (her line) | 「有多真」 sounded odd |
 | Ending | 爸，你讲的，我有在听 | 你爸爸最常跟你讲的一句话是什么？留言在底下告诉我 | Ask viewers back |
 | Time | | About 12 minutes, 8 rounds | |
+| Hook v2 (2026-12-29) | 我爸很常跟我讲 3 句话，很扎心，尤其是第三句。 | 诶，我爸很常跟我讲 3 句话，很扎心，很真实(⚠️)，尤其是第三句。如果你今天也是二十几岁，记得把这个影片看完。 | More spoken (诶 opener); names who should watch (twenties) |
+| Whole script v2 | 挥霍 / 伴侣 / written connectors | Asked for more 口语化: 乱花, 另一半, 他说, 真的, 那你呢？ | Sound like talking, not reading |
 
 ### Earlier (see `content-plan.md` change log for details)
 | Post | Her change |

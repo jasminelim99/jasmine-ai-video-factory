@@ -9,7 +9,35 @@
 我爸常讲的 3 句话
 第 3 句最扎心
 
-## Voice memo script (her words; captions follow what she actually says)
+## Voice memo script v2 (2026-12-29, more spoken; Jasmine's new hook; replaces v1 below)
+诶，我爸很常跟我讲 3 句话，很扎心，也很真实，尤其是第三句。
+如果你今天也是二十几岁，记得把这个影片看完。
+
+第一句：做什么都要规划。
+事业、生活，连另一半也是。
+他说，今天的结果，都是规划出来的，不是 go with the flow 的。
+
+第二句：年轻的时候有赚到钱，要懂得存起来，不要乱花。
+因为他看过太多例子了：年轻的时候乱花，
+二十年后没体力再拼，日子反而比年轻的时候更辛苦。
+
+第三句：
+(pause half a beat)
+「结果不会陪你演戏。
+你每天在做什么，时间会告诉你。」
+
+(the only transition)
+以前还没出社会，听了真的没什么感觉。
+可是越长大越体会到，原来长辈的几句话，
+可以让你少走二十年的弯路。
+
+(closing on the shot with dad)
+那你呢？你爸爸最常跟你讲的一句话是什么？
+留言告诉我 👇
+
+⚠️ 「也很真实」: her voice note said 「很正式」, likely a mishearing; confirm with Jasmine.
+
+## Voice memo script v1 (final 2026-12-26, superseded by v2)
 我爸很常跟我讲 3 句话，很扎心，尤其是第三句。
 
 第一句：做什么都要规划。
