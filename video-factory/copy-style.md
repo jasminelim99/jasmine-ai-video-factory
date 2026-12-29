@@ -54,6 +54,7 @@ Structure still follows the 8-step copy formula in `content-plan.md` (钩子 →
 | Time | | About 12 minutes, 8 rounds | |
 | Hook v2 (2026-12-29) | 我爸很常跟我讲 3 句话，很扎心，尤其是第三句。 | 诶，我爸很常跟我讲 3 句话，很扎心，很真实(⚠️)，尤其是第三句。如果你今天也是二十几岁，记得把这个影片看完。 | More spoken (诶 opener); names who should watch (twenties) |
 | Whole script v2 | 挥霍 / 伴侣 / written connectors | Asked for more 口语化: 乱花, 另一半, 他说, 真的, 那你呢？ | Sound like talking, not reading |
+| Labels (2026-12-29) | 第一句：/ 第二句：/ 第三句： | 第一，/ 第二，/ 第三， | Saying 句 every time sounds odd when spoken |
 
 ### Earlier (see `content-plan.md` change log for details)
 | Post | Her change |
