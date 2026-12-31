@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/tmp/claude-0/s/674802076030/scratchpad/d5/cap900.css">
+<style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#111;font-family:Cap}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#bgblur{filter:blur(28px) brightness(.45);transform:scale(1.1)}
+.cap{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;line-height:1.15;color:#fff;
+ -webkit-text-stroke:9px #111;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.45);letter-spacing:2px}
+#cap{font-size:86px}
+/* demo phone (mock chat, for the demo only) */
+#phone{position:absolute;left:190px;top:560px;width:700px;height:1080px;border-radius:56px;background:#efe7dd;border:14px solid #1b1b1b;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#phead{height:120px;background:#075e54;color:#fff;font-family:sans-serif;font-size:38px;font-weight:700;display:flex;align-items:center;padding-left:40px}
+.bub{position:absolute;left:30px;max-width:560px;background:#fff;border-radius:22px;padding:22px 30px 18px;font-family:sans-serif;font-size:44px;color:#111;box-shadow:0 2px 3px rgba(0,0,0,.15)}
+.bub small{display:block;font-size:24px;color:#0a7cff;margin-bottom:6px}
+#badge{position:absolute;right:150px;top:520px;min-width:150px;height:150px;border-radius:75px;background:#e53935;color:#fff;font-family:sans-serif;font-weight:800;font-size:80px;display:flex;align-items:center;justify-content:center;border:8px solid #fff}
+#shop{position:absolute;left:110px;top:640px;width:860px;height:640px;border:6px dashed rgba(255,255,255,.7);border-radius:30px;color:#fff;font-family:sans-serif;font-size:52px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.4;background:rgba(255,255,255,.06)}
+#card{position:absolute;left:90px;top:560px;width:900px;border-radius:26px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
+#card img{display:block;width:900px}
+#pip{position:absolute;right:50px;bottom:300px;width:320px;height:320px;border-radius:50%;overflow:hidden;border:8px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#pip img{width:320px;height:320px;object-fit:cover;object-position:50% 30%}
+#end{position:absolute;left:70px;width:940px;top:1240px;border-radius:40px;background:rgba(0,0,0,.62);padding:46px 20px 52px}
+#end .a{font-size:76px}#end .b{font-size:64px;margin-top:18px}
+#end div{position:static}
+</style></head><body><div id="stage">
+<img id="bgblur" class="full"><img id="bg" class="full">
+<div id="phone"><div id="phead">客人讯息</div></div>
+<div id="shop">📷 这里换成：<br>店面 / 老板在忙的画面<br><span style="font-size:36px;opacity:.75">（demo 先用框代替）</span></div>
+<div id="badge">1</div>
+<div id="card"><img id="cardimg"></div>
+<div id="pip"><img id="pipimg"></div>
+<div class="cap" id="cap"></div>
+<div id="end"><div class="cap a" style="position:static;width:auto">Tag 一个</div><div class="cap b" style="position:static;width:auto">每天回 WhatsApp<br>回到累的老板</div></div>
+</div>
+<script>
+const FR='/tmp/claude-0/s/674802076030/scratchpad/q5/frames/';
+const NF={face1:201,face2:72,face3:207,wa:144,pip:144};
+const END=24.0; window.END=END;
+// sections: [start, end, kind, clip, clipOffset]
+const SEC=[[0,3.0,'face','face1',0],[3.0,7.8,'phone','face1',3.0],[7.8,11.2,'shop','face3',0],[11.2,13.4,'face','face2',0],[13.4,18.0,'screen','face1',0],[18.0,20.8,'face','face3',2.0],[20.8,END,'face','face1',0.4]];
+// captions: [t, text, pos] pos: 'low' over face, 'top' over screens
+const CAPS=[[0.05,'开店的老板','low'],[0.75,'你是不是','low'],[1.35,'每天都被问','low'],[2.1,'这 5 个问题？','low'],
+ [3.0,'「在哪里？」','top'],[3.96,'「几点开？」','top'],[4.92,'「还有吗？」','top'],[5.88,'「多少钱？」','top'],[6.84,'「可以送吗？」','top'],
+ [7.8,'同样的问题','top'],[8.5,'一天回十次','top'],[9.4,'回到你','top'],[9.95,'没时间做生意','top'],
+ [11.2,'其实这些问题','low'],[12.1,'不用你','low'],[12.6,'自己回','low'],
+ [13.4,'让 AI 先回','top'],[14.5,'重要的','top'],[15.1,'才交给你','top'],[16.2,'半夜也会回','top'],
+ [18.0,'你开店','low'],[18.6,'是为了做生意','low'],[19.6,'不是为了','low'],[20.1,'当客服','low'],[20.8,'','low']];
+const Q=['在哪里？','几点开？','还有吗？','多少钱？','可以送吗？'],QN=['客人 A','客人 B','客人 C','客人 D','客人 E'];
+const pad=n=>String(n).padStart(3,'0');const $=id=>document.getElementById(id);
+async function setSrc(el,src){if(el.getAttribute('src')!==src)el.src=src;if(!el.complete||!el.naturalWidth)await el.decode().catch(()=>{});}
+const fr=(c,u)=>FR+c+'/f'+pad(Math.max(1,Math.min(NF[c],Math.round(u*30)+1)))+'.jpg';
+const ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};
+for(let k=0;k<5;k++){const b=document.createElement('div');b.className='bub';b.id='b'+k;b.innerHTML='<small>'+QN[k]+'</small>'+Q[k];b.style.top=(160+k*180)+'px';$('phone').appendChild(b);}
+window.render=async function(t){
+  let s=SEC[0];for(const x of SEC)if(t>=x[0])s=x;const u=t-s[0];
+  const kind=s[2];
+  // background
+  if(kind==='face'){await setSrc($('bg'),fr(s[3],s[4]+u));$('bg').style.display='block';$('bgblur').style.display='none';}
+  else{$('bg').style.display='none';$('bgblur').style.display='block';await setSrc($('bgblur'),fr(s[3],s[4]+u));}
+  // opening: first frame snaps 1.18 -> 1 with the 叮 (Day N)
+  $('bg').style.transform= t<0.3?`scale(${1.18-0.18*ease(t/0.3)})`:'scale(1)';
+  // phone with questions (mock, demo only)
+  $('phone').style.display=kind==='phone'?'block':'none';
+  for(let k=0;k<5;k++){const a=ease((t-(3.0+k*0.96))/0.2);const b=$('b'+k);b.style.opacity=a;b.style.transform=`translateY(${(1-a)*40}px) scale(${0.9+0.1*a})`;}
+  // shop placeholder + unread badge climbing
+  $('shop').style.display=kind==='shop'?'flex':'none';
+  $('badge').style.display=kind==='shop'?'flex':'none';
+  if(kind==='shop'){const n=Math.min(99,Math.floor(1+Math.pow(u/2.4,2)*99));$('badge').textContent=u>2.4?'99+':String(n);}
+  // real screen recording card + face circle
+  $('card').style.display=kind==='screen'?'block':'none';$('pip').style.display=kind==='screen'?'block':'none';
+  if(kind==='screen'){await setSrc($('cardimg'),fr('wa',u));await setSrc($('pipimg'),fr('pip',u));
+    const z=u<0.3?1:1+0.06*ease((u-0.3)/4);$('card').style.transform=`scale(${z})`;}
+  // end card
+  const e=ease((t-20.85)/0.25);$('end').style.display=t>=20.8?'block':'none';$('end').style.opacity=e;$('end').style.transform=`scale(${0.9+0.1*e})`;
+  // captions
+  let c=CAPS[0];for(const x of CAPS)if(t>=x[0]-0.01)c=x;
+  $('cap').textContent=c[1];$('cap').style.top=(c[2]==='top'?300:1480)+'px';
+  $('cap').style.fontSize=(c[1].length>8?78:86)+'px';
+};
+</script></body></html>

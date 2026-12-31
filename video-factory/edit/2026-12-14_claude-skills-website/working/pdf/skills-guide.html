@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><title>Jasmine 的 7 个 Claude Skills + 网站 Prompt</title>
+<style>
+@font-face{font-family:"JCY";src:url("../../../../assets/fonts/JiangChengYuanTi-700W.ttf");font-weight:700}
+@font-face{font-family:"JCY";src:url("file:///tmp/claude-0/s/674802076030/scratchpad/fonts/jiang-cheng-yuan-ti/package/江城圆体 400W.ttf");font-weight:400}
+@page{size:A4;margin:16mm 15mm 16mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"JCY",sans-serif;font-weight:400;color:#333;font-size:10.5pt;line-height:1.6;background:#fff}
+h1,h2,h3,.b{font-weight:700}
+.cover{background:#F3F1ED;border-radius:14px;padding:16px 24px 14px;margin-bottom:10px}
+.kick{font-size:9pt;letter-spacing:.18em;color:#777}
+h1{font-size:21pt;line-height:1.22;margin:4px 0 6px}
+h1 u{text-decoration:none;background:linear-gradient(transparent 62%,#9BF634 62%,#9BF634 94%,transparent 94%)}
+.thanks{font-size:12pt}
+h2{break-after:avoid;font-size:13.5pt;margin:14px 0 6px;display:flex;align-items:center;gap:10px}
+h2 .n{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#9BF634;color:#1d1d1d;font-size:12pt}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin:6px 0 4px}
+.sk{border:1px solid #e6e3dd;border-radius:10px;padding:5px 12px;break-inside:avoid}
+.sk .nm{font-weight:700;font-size:10.5pt}
+.sk .nm i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#9BF634;margin-right:8px;vertical-align:1px}
+.sk .d{font-size:9pt;color:#666;line-height:1.5}
+ol.steps{margin:6px 0 0;padding-left:0;list-style:none}
+ol.steps li{margin:4px 0;padding-left:34px;position:relative}
+ol.steps li b{position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:#333;color:#fff;text-align:center;line-height:24px;font-size:10pt}
+.note{font-size:9pt;color:#777;margin-top:6px}
+.box{border:1.5px solid #333;border-radius:12px;margin-top:8px;break-inside:avoid;overflow:hidden}
+.box .lab{background:#333;color:#fff;font-weight:700;font-size:9.5pt;padding:6px 14px;display:flex;justify-content:space-between}
+.box .lab span:last-child{color:#9BF634}
+.box pre{margin:0;padding:10px 16px;white-space:pre-wrap;font-family:"JCY",sans-serif;font-size:9.6pt;line-height:1.7;background:#FAFAF8}
+.pb{break-before:page}
+.end{margin-top:22px;text-align:center;background:#F3F1ED;border-radius:14px;padding:16px}
+.end .h{font-weight:700;font-size:14pt}
+.pill{display:inline-flex;align-items:center;gap:10px;margin-top:8px;padding:6px 18px 6px 8px;border-radius:999px;background:#333;color:#fff;font-weight:700;font-size:12pt}
+.pill i{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#9BF634;color:#1d1d1d;font-style:normal;align-items:center;justify-content:center;font-size:15pt;line-height:1}
+</style></head><body>
+
+<div class="cover">
+  <div class="kick">@JASMINELIM_99</div>
+  <h1>我的 7 个 Claude Skills<br>+ <u>网站 Prompt</u></h1>
+  <div class="thanks">谢谢你的关注和留言！这份是我做网站时用的全部 Skills 和 Prompt，照着 3 步做就可以。</div>
+</div>
+
+<h2><span class="n">1</span>7 个 Skills 是什么</h2>
+<div class="skills">
+  <div class="sk"><div class="nm"><i></i>design-taste-frontend</div><div class="d">提升整体设计品味，避免模板感</div></div>
+  <div class="sk"><div class="nm"><i></i>gpt-taste</div><div class="d">版面变化和页面结构（要点名才会启动）</div></div>
+  <div class="sk"><div class="nm"><i></i>impeccable</div><div class="d">检查和打磨界面细节</div></div>
+  <div class="sk"><div class="nm"><i></i>frontend-design</div><div class="d">定视觉风格、字体和配色</div></div>
+  <div class="sk"><div class="nm"><i></i>landing-page-design</div><div class="d">首页结构和 CTA 按钮怎么放</div></div>
+  <div class="sk"><div class="nm"><i></i>responsive-design</div><div class="d">手机、平板、电脑都好看</div></div>
+  <div class="sk"><div class="nm"><i></i>ui-ux-pro-max</div><div class="d">UI/UX 设计规则和检查</div></div>
+</div>
+
+<h2><span class="n">2</span>怎么用（3 步）</h2>
+<ol class="steps">
+  <li><b>1</b>先订阅 Claude Pro，然后打开 Claude Code，新建一个空文件夹放你的网站。</li>
+  <li><b>2</b>把下面的「安装指令」整段复制，贴给 Claude，它会自己把 7 个 Skills 装好。</li>
+  <li><b>3</b>把「网站 Prompt」填好你的资料，再贴给 Claude，它就会开始帮你做网站。</li>
+</ol>
+
+<h2><span class="n">3</span>安装指令</h2>
+<div class="box"><div class="lab"><span>整段复制，贴进 Claude Code</span><span>第 2 步</span></div><pre>请帮我把下面 7 个 Claude Skills 安装到这个项目的 .claude/skills/ 文件夹。每个 skill 放一个子文件夹，用前面的名字命名，并且复制整个文件夹里的所有文件（不只是 SKILL.md）：
+
+1. design-taste-frontend → github.com/leonxlnx/taste-skill 的 skills/taste-skill
+2. gpt-taste → github.com/Leonxlnx/taste-skill-classics 的 skills/gpt-tasteskill
+3. impeccable → github.com/pbakaus/impeccable 的 .claude/skills/impeccable
+4. frontend-design → github.com/anthropics/skills 的 skills/frontend-design
+5. landing-page-design → github.com/inference-sh/skills 的 guides/design/landing-page-design
+6. responsive-design → github.com/wshobson/agents 的 plugins/ui-design/skills/responsive-design
+7. ui-ux-pro-max → github.com/nextlevelbuilder/ui-ux-pro-max-skill 的 .claude/skills/ui-ux-pro-max
+
+装好后列出 7 个 skill 的名字，确认都能用。</pre></div>
+
+<h2 class="pb"><span class="n">4</span>网站 Prompt</h2>
+<div class="box"><div class="lab"><span>先填好「我的资料」，再整段贴进 Claude Code</span><span>第 3 步</span></div><pre>请用 design-taste-frontend、gpt-taste、impeccable、frontend-design、landing-page-design、responsive-design 和 ui-ux-pro-max 这 7 个 skills，帮我做一个专业的商业网站。
+
+我的资料：
+- 品牌名称：
+- 我是做什么的（一句话）：
+- 我的客户是谁：
+- 我提供的服务（3–5 项）：
+- 我和别人不一样的地方：
+- 联系方式（WhatsApp / Email / IG）：
+- 喜欢的颜色或风格（可留空）：
+- 网站语言：中文 / 英文 / 双语
+
+网站要有：
+1. 首页：一句清楚的大标题、简短说明、主要按钮（例如「预约咨询」）
+2. 服务介绍：每项服务能帮客户解决什么问题
+3. 合作流程：从联系到完成，分 3–4 步
+4. 关于我：我的故事，留照片位置
+5. 常见问题（FAQ）
+6. 联系区：WhatsApp 按钮和联系表格
+
+要求：
+- 先给我 2–3 个设计方向让我选，再开始做
+- 不要模板感，配色和字体要有自己的风格
+- 手机、平板、电脑都要好看
+- 我没给的资料不要乱编（例如客户评价、数字），先留位置让我补
+- 做好后在本地打开给我预览，并告诉我怎么上线</pre></div>
+<div class="note">小提醒：Claude 给你设计方向时，选一个最像你品牌的；不满意可以直接跟它说哪里要改。</div>
+
+<div class="end"><div class="h">关注我，一起学习 AI</div><div class="pill"><i>+</i>@jasminelim_99</div></div>
+</body></html>

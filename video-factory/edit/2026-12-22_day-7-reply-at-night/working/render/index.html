@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/tmp/claude-0/s/674802076030/scratchpad/d5/cap900.css">
+<style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#efe7f6}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;display:none}
+#vid{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 760px}
+#card{position:absolute;left:40px;top:640px;width:1000px;height:640px;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(60,30,90,.22);background:#fff}
+#cimg{position:absolute;left:0;top:0;transform-origin:0 0}
+#pip{position:absolute;left:716px;top:1452px;width:320px;height:320px;border-radius:50%;overflow:hidden;border:9px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.28);display:none;background:#ddd}
+#pip img{position:absolute;width:454px;height:806px;left:-67px;top:-190px}
+.cap{position:absolute;left:0;width:1080px;text-align:center;font-family:Cap;font-weight:900;font-size:86px;line-height:1.15;color:#fff;
+ -webkit-text-stroke:9px #111;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.45);letter-spacing:2px}
+.big{font-family:Cap;font-weight:900;color:#fff;paint-order:stroke fill;text-align:center;position:absolute;left:0;width:1080px}
+#title{position:absolute;left:0;width:1080px;top:1060px;display:none}
+#gold{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none;background:radial-gradient(ellipse 75% 22% at 50% 66%,rgba(0,0,0,.42),rgba(0,0,0,0) 100%)}
+#list{position:absolute;left:110px;top:150px;width:860px;display:none;background:rgba(255,255,255,.94);border-radius:30px;padding:26px 40px 18px;box-sizing:border-box;box-shadow:0 18px 44px rgba(0,0,0,.22)}
+#list .h{font-family:Cap;font-weight:900;font-size:50px;color:#111;margin-bottom:8px}
+#list .it{font-family:Cap;font-weight:900;font-size:54px;color:#111;line-height:1.5;opacity:0}
+#list .it b{display:inline-block;width:64px;height:64px;border-radius:50%;background:#111;color:#fff;font-size:40px;text-align:center;line-height:64px;margin-right:18px;vertical-align:6px}
+#cta{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none;background:radial-gradient(ellipse 70% 20% at 50% 70%,rgba(0,0,0,.45),rgba(0,0,0,0) 100%)}
+</style></head><body>
+<div id="stage">
+  <div class="layer" id="Lvid" style="display:block"><img id="vid"></div>
+  <div class="layer" id="Lcard"><div id="card"><img id="cimg"></div></div>
+  <div id="pip"><img id="pipimg"></div>
+  <div id="title">
+    <div style="position:absolute;left:0;top:-80px;width:1080px;height:560px;background:radial-gradient(ellipse at center,rgba(0,0,0,.34),rgba(0,0,0,0) 70%)"></div>
+    <div class="big" id="t1" style="position:relative;font-size:104px;-webkit-text-stroke:10px #111;text-shadow:0 8px 18px rgba(0,0,0,.5);min-height:130px">茉莉AI创业 DAY 7</div>
+    <div class="big" id="t2" style="position:relative;font-size:80px;margin-top:30px;-webkit-text-stroke:9px #111;text-shadow:0 6px 14px rgba(0,0,0,.5)">客人半夜询问</div>
+    <div class="big" id="t3" style="position:relative;font-size:96px;margin-top:18px;-webkit-text-stroke:10px #111;text-shadow:0 6px 14px rgba(0,0,0,.5)">他还在吗？</div>
+  </div>
+  <div id="gold">
+    <div class="big" id="g1" style="top:1150px;font-size:110px;-webkit-text-stroke:11px #111;text-shadow:0 8px 20px rgba(0,0,0,.5)">你在睡觉</div>
+    <div class="big" id="g2" style="top:1310px;font-size:120px;-webkit-text-stroke:11px #111;text-shadow:0 8px 20px rgba(0,0,0,.5)">客人在比价</div>
+  </div>
+  <div id="list"><div class="h">3 个方法 👇</div>
+    <div class="it" id="i0"><b>1</b>写下常问的问题</div>
+    <div class="it" id="i1"><b>2</b>让 AI 先回复</div>
+    <div class="it" id="i2"><b>3</b>重要的才交给你</div>
+  </div>
+  <div id="cta">
+    <div class="big" id="k1" style="top:1190px;font-size:110px;-webkit-text-stroke:11px #111;text-shadow:0 8px 20px rgba(0,0,0,.5)">留言「回客人」</div>
+    <div class="big" id="k2" style="top:1360px;font-size:96px;-webkit-text-stroke:10px #111;text-shadow:0 8px 20px rgba(0,0,0,.5)">我免费帮你看</div>
+  </div>
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+// Times are output seconds of the voice (cut, 1.2x; working/audio/cuts_v1.json); LEAD adds a short zoom before she speaks.
+const CL='/tmp/claude-0/s/674802076030/scratchpad/d7/clips/', TY='/tmp/claude-0/s/674802076030/scratchpad/d5/frames/typing/';
+const FLOW='/home/user/jasmine-ai-video-factory/video-factory/edit/2026-12-22_day-7-reply-at-night/working/render/ai-flow-canvas.jpg';
+const LEAD=0.35, VOICE=23.37, END=LEAD+VOICE+0.55;
+const pad=(n,k)=>String(n).padStart(k,'0'), ease=t=>t<0?0:t>1?1:t*t*(3-2*t), lerp=(a,b,t)=>a+(b-a)*t;
+// segments: [start, clip, clip start s, frames in clip, zoom]
+const SEG=[[0,'alone',0.3,101,1.08],[2.69,'8710',2.9,156,1.08],[4.89,'7553',3.0,312,1.0],[8.58,'think',0,1,1.0],[11.07,'8873',1.0,307,1.0],
+ [12.86,'TYPE'],[15.24,'FLOW2'],[17.0,'6017',0.3,147,1.08],[18.57,'WA1'],[20.07,'WA2'],[21.53,'7714',2.0,365,1.0]];
+const CAPS=[[2.69,'三个方法'],[3.24,'教你睡觉'],[3.87,'也不会'],[4.19,'漏掉客人'],[4.89,'在这个时代'],[5.46,'客人会同时'],[6.06,'问三间'],[6.87,'谁最快reply'],[7.58,'他就跟谁deal'],
+ [8.58,'有时候客人'],[9.13,'不是不跟你买'],[9.88,'而是你'],[10.17,'reply太慢了'],[11.07,''],[12.86,'第一'],[13.24,'先写下'],[13.79,'客人'],[14.34,'最常问的问题'],[15.24,'第二'],[15.73,'让AI先回复'],[17.0,'第三'],[17.51,'重要的'],[17.86,'才交给你'],[18.57,'我Day 3做的'],[19.36,'AI流程'],[19.77,'就是这样'],[20.39,'半夜也会'],[20.91,'回复客人'],[21.53,'']];
+const LIST=[12.86,15.24,17.0];
+const $=id=>document.getElementById(id);
+async function setSrc(el,src){if(el.getAttribute('src')!==src)el.src=src;if(!el.complete||!el.naturalWidth)await el.decode().catch(()=>{});}
+function show(id){for(const L of ['Lvid','Lcard'])$(L).style.display=(L===id)?'block':'none';}
+async function render(t0){
+  const lead=t0<LEAD, t=Math.max(0,t0-LEAD);
+  let k=0; for(let i=0;i<SEG.length;i++) if(t>=SEG[i][0]) k=i;
+  const S=SEG[k], s0=S[0], s1=(SEG[k+1]||[END])[0], u=(t-s0)/(s1-s0);
+  let pip=false, capPos='b';
+  const tall=(S[1]==='WA1'||S[1]==='WA2'); $('card').style.top=(tall?470:640)+'px'; $('card').style.height=(tall?940:640)+'px';
+  if(tall){ show('Lcard'); pip=true; const n=S[1]==='WA1'?54:45; await setSrc($('cimg'),CL+S[1].toLowerCase()+'/f'+pad(Math.min(n,1+Math.round((t-s0)*30)),4)+'.jpg');
+    $('cimg').style.width='1000px'; $('cimg').style.transform='translate(0,-151px)';
+  } else if(S[1]==='TYPE'){ show('Lcard'); pip=true; await setSrc($('cimg'),TY+'f'+pad(Math.min(114,40+Math.round((t-s0)*30)),3)+'.jpg');
+    $('cimg').style.width='1060px'; $('cimg').style.transform=`translate(-30px,-90px) scale(${lerp(1.0,1.06,u)})`;
+  } else if(S[1]==='FLOW2'){ show('Lcard'); pip=true; await setSrc($('cimg'),FLOW);
+    // zoom into "AI Node 2" (around x 470-940, y 330-700 of the 1774x887 image)
+    const sc=lerp(1.35,1.55,ease(u)); $('cimg').style.width='1774px'; $('cimg').style.transform=`translate(${-430*sc+40}px,${-240*sc}px) scale(${sc})`;
+  } else if(S[1]==='FLOWALL'){ show('Lcard'); pip=true; await setSrc($('cimg'),FLOW);
+    const sc=lerp(0.60,0.72,ease(u)); $('cimg').style.width='1774px'; $('cimg').style.transform=`translate(${lerp(-32,-130,ease(u))}px,${lerp(54,10,ease(u))}px) scale(${sc})`;
+  } else { show('Lvid'); const f=Math.max(1,Math.min(S[3],Math.round((S[2]+t-s0)*30)+1)); await setSrc($('vid'),CL+S[1]+'/f'+pad(f,4)+'.jpg');
+    $('vid').style.transform=`scale(${lead?lerp(1.18,S[4],ease(t0/LEAD)):S[4]})`; }
+  $('pip').style.display=pip?'block':'none';
+  if(pip) await setSrc($('pipimg'),CL+'8669/f'+pad(1+Math.floor((t*30)%200),4)+'.jpg');
+  // hook title
+  const hook=t<2.69&&!lead; $('title').style.display=hook?'block':'none';
+  if(hook){ capPos='none'; const T1='茉莉AI创业 DAY 7'; const n=Math.min(T1.length,Math.floor(t/0.05)+1);
+    $('t1').innerHTML=T1.slice(0,n)+'<span style="visibility:hidden">'+T1.slice(n)+'</span>';
+    const a=ease((t-0.02)/0.28), b=ease((t-1.81)/0.25);
+    $('t2').style.opacity=t<0.02?0:a; $('t2').style.transform=`scale(${lerp(0.82,1,a)})`;
+    $('t3').style.opacity=t<1.81?0:b; $('t3').style.transform=`scale(${lerp(0.82,1,b)})`; }
+  if(lead){ $('title').style.display='none'; capPos='none'; }
+  // gold line
+  const gd=t>=11.07&&t<12.86; $('gold').style.display=gd?'block':'none';
+  if(gd){ capPos='none'; const a=ease((t-11.07)/0.25), b=ease((t-11.99)/0.25);
+    $('g1').style.opacity=a; $('g1').style.transform=`scale(${lerp(0.82,1,a)})`;
+    $('g2').style.opacity=t<11.99?0:b; $('g2').style.transform=`scale(${lerp(0.82,1,b)})`; }
+  // 3 methods
+  const ls=t>=12.86-0.05&&t<18.57; $('list').style.display=ls?'block':'none';
+  if(ls) capPos=pip?'m':'b';
+  for(let i=0;i<3;i++){ const a=ease((t-LIST[i])/0.22); $('i'+i).style.opacity=t<LIST[i]?0:a; $('i'+i).style.transform=`translateX(${lerp(-30,0,a)}px)`; }
+  // end card
+  const ct=t>=21.53; $('cta').style.display=ct?'block':'none';
+  if(ct){ capPos='none'; const a=ease((t-21.53)/0.28), b=ease((t-22.28)/0.28);
+    $('k1').style.opacity=a; $('k1').style.transform=`scale(${lerp(0.82,1,a)})`;
+    $('k2').style.opacity=t<22.28?0:b; $('k2').style.transform=`scale(${lerp(0.82,1,b)})`; }
+  if(pip&&capPos==='b') capPos='t';
+  let txt=''; for(const[s,x] of CAPS){ if(t>=s-0.02) txt=x; }
+  if(capPos==='none') txt='';
+  const c=$('cap'); c.textContent=txt; c.style.fontSize=(txt.length>8?78:86)+'px'; c.style.top=(capPos==='t'?330:capPos==='m'?1310:1480)+'px';
+}
+window.render=render; window.END=END;
+</script></body></html>

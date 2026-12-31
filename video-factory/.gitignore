@@ -1,0 +1,45 @@
+# Keep large video and audio files out of Git. They stay on your machine.
+# Folders are kept in Git through their .gitkeep files.
+
+# Video
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.mts
+*.MTS
+*.mxf
+
+# Audio
+*.wav
+*.WAV
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.flac
+*.aiff
+*.aif
+
+# Render scratch, partial downloads, caches and editor temp files
+*.tmp
+*.part
+**/node_modules/
+**/.cache/
+.DS_Store
+video-factory/edit/2026-12-15_day-5-website/working/site/scroll_home/
+
+# Jasmine's own photos in sources/ stay local, like her videos (personal footage)
+sources/*.jpg
+sources/*.jpeg
+sources/*.JPG
+sources/*.JPEG
+sources/*.png
+sources/*.PNG
+sources/*.heic
+sources/*.HEIC
